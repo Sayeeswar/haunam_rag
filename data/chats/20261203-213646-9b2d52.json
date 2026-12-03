@@ -1,0 +1,730 @@
+{
+ "id": "20261203-213646-9b2d52",
+ "title": "What is surrender (sharanagati)?",
+ "created": "2026-12-03T21:36:46",
+ "updated": "2026-12-03T21:48:05.700821",
+ "messages": [
+  {
+   "role": "user",
+   "content": "What is surrender (sharanagati)?",
+   "query": "What is surrender (sharanagati)?",
+   "corrected": "What is surrender (sharanagati)?"
+  },
+  {
+   "role": "user",
+   "content": "What is surrender (sharanagati)?",
+   "query": "What is surrender (sharanagati)?",
+   "corrected": "What is surrender (sharanagati)?"
+  },
+  {
+   "role": "assistant",
+   "content": "Sharanagati (surrender) is an extraordinary, great, powerful and totally complete (pari poorna) prayer [Q3, p.9]. It is not merely saying “I surrender” with the lips while keeping one’s own likes, dislikes and desires; it is a razor’s‑edge affair that demands the total absence of ‘I‑ness’ and any wanting [Q2, p.9]. You must be free of likes and dislikes, and the feeling “God’s will is my will” must take root until the state “let Thy will be done” becomes complete (sampoorna) [Q2, p.9].\n\nPractically, you put your entire burden on God with full, steady faith, recognizing that in all times and circumstances God’s will alone prevails and that individuals cannot act according to their own will [Q3, p.9]. You stay silent, hand over every thought of difficulty, suffering and fear, and pray gratefully: “O Lord, I am grateful to you for taking all my burdens. You do whatever is good for me” [Q346, p.155]. If anxiety returns or you brood on how life will continue or end, you have not surrendered; you are not trusting God’s love nor entrusting your life to Him [Q346, p.155]. When you completely offer yourself, God becomes the torchbearer, carries you on a path beyond imagination, and can work any miracle needed [Q346, p.155].\n\nSharanagati is inseparable from enquiry (vicharana). Without firm faith, you must enquire into the root source (moolam) of the illusory ego (mithya ‘I’) and merge it in the Atma; that total knowledge (pari poorna Jnana) born of enquiry makes surrender successful [Q3, p.9]. The enquiry ends in sharanagati — the ego dissolving into its source, the Atma, is the real surrender [Q3, p.9]. Turning the mind inward through enquiry or surrender, you suppress the ego in its source and hand it to Iswara’s power; that power then destroys the mind and remains alone [Q45, p.28].\n\nBefore any action, remember God and say, “Swami, I am your servant; utilize me whichever way you wish”; then no worry or anxiety arises, and attention on God is not lost [Q16, p.15]. Make it a habit to see every sight, deed and thought as occurring according to God’s will, leaving all life‑activities at His feet [Q482, p.304]. By such complete surrender you become Jivan Mukta [Q16, p.15], understand the God‑principle (tatva) and remain as God [Q346, p.155]. Grace, which is the very form (swarupa) of the Atma, overflows from within when the mind merges in its source [Q45, p.28]. The Guru’s grace is essential: with humility, obedience, complete faith, devotion and following the Guru’s words, the goal is accomplished [Q55, p.32].",
+   "sources": [
+    {
+     "ref_id": "q003",
+     "kind": "qa",
+     "label": "Q3",
+     "num": 3,
+     "title": null,
+     "question": "How must one understand the methods of 'surrender' and 'enquiry' ?",
+     "standalone_question": null,
+     "text": "As long as you feel you are separate from God, then praying to God is appropriate. But putting your entire burden on God, having full faith and surrender to him, then there is no need for prayer. Sharanagati (surrender) is an extraordinary, great (maho-ttara maina), powerful, and totally complete (pari poorna) prayer. In all times and all circumstances, God's will prevails, is the Truth. Individuals cannot do anything according to their will and wish. Staying silent recognizing God's will and when you firmly believe God is, God takes care of everything for you, to protect you is his responsibility, only then sharanagati is possible. If one does not have that firm steady faith, then leaving God alone, one needs to make effort to find out who they are. In this path there is no room for faith and belief. Directly searching the root source (moolam) of illusory self (ego, mithya 'I') and merging it in the Atma is the way. With pari poorna Jnana (total complete knowledge of Atma) one surrenders (sharanagati) only then it will be successful. That Jnana arises only from enquiry (vicharana). This vicharana ends with sharanagati. Ahamkar (ego) dissolving into its root source of Atma is the real sharanagati !",
+     "session": "2015-07-25T15:20",
+     "pdf_page": 9,
+     "topics": [
+      "Sharanagati"
+     ],
+     "score": 0.866986747578515,
+     "source": "vector+bm25+graph",
+     "reasons": [
+      "reranked: relevance 0.93",
+      "vector match 0.671",
+      "keyword match (BM25 13.2, 91% of best)",
+      "next question after Q2 (same session)",
+      "shares concept Sharanagati (surrender), Viswas (faith), Poornatva (completeness) with Q346",
+      "same index topic 'Sharanagati' as Q2",
+      "shares concept Sharanagati (surrender), Poornatva (completeness) with Q2",
+      "same index topic 'Sharanagati' as Q346"
+     ],
+     "cite": "[Q3, p.9]",
+     "found_for": []
+    },
+    {
+     "ref_id": "q002",
+     "kind": "qa",
+     "label": "Q2",
+     "num": 2,
+     "title": null,
+     "question": "Swami, what is Sharanagati (surrender)?",
+     "standalone_question": null,
+     "text": "By uttering with their lips 'I surrender to you' and putting their burden on God, many imagine that one can behave whichever way one likes. Because of that Sharanagati feels easy. If one examines this word deeply, sharanagati is indeed a difficult affair. Saying 'I surrendered to God' is like walking on razor's edge. Not only is it leaving the entire burden on God, but one needs to be free of likes and dislikes. Actually the 'I-ness' and any desires like 'I want' must not be there. A feeling of 'God's will is my will' needs to get rooted. When one gets to the state of 'let thy will be done' then sharanagati becomes complete (sampoorna).",
+     "session": "2015-07-25T15:20",
+     "pdf_page": 9,
+     "topics": [
+      "Sharanagati"
+     ],
+     "score": 0.8245602469875998,
+     "source": "vector+bm25+graph",
+     "reasons": [
+      "reranked: relevance 0.83",
+      "vector match 0.749",
+      "keyword match (BM25 14.0, 96% of best)",
+      "shares concept Sharanagati (surrender), Poornatva (completeness) with Q346",
+      "previous question before Q3 (same session)",
+      "same index topic 'Sharanagati' as Q346",
+      "same index topic 'Sharanagati' as Q3",
+      "shares concept Sharanagati (surrender), Poornatva (completeness) with Q3"
+     ],
+     "cite": "[Q2, p.9]",
+     "found_for": []
+    },
+    {
+     "ref_id": "q045",
+     "kind": "qa",
+     "label": "Q45",
+     "num": 45,
+     "title": null,
+     "question": "Swami, How to attain God's grace ?",
+     "standalone_question": null,
+     "text": "Grace is within you. It is not external. If it were so, then it will be of no use. Atma is grace. Grace is not a characteristic of Atma. Real form (swarupa) of Atma is grace. No one can escape the play of this power called grace. Because of the effect of this grace you are able to think of God. You will get the keen desire to know Atma. Grace is not something that is earned anew. You need to know its existence. Grace is ceaselessly flowing in you. You are not distinct from that grace. But you are unable to know the grace. If anyone does not know that grace is within them, the reason for that is their ego (ahamkar). All pervading grace cannot be known by mind due to its diverse nature. If by any method you are able to merge the mind in its source, immediately just like the water overflows from the water bubble, grace will overflow from right within you. By nature you are incapable. Hence, you need grace of Iswara. The power of Iswara that is within you is awaiting you. It is longing to reveal itself. It is constantly trying to pull you into its net. In support of this effort, you turn your mind inward through enquiry or surrender (sharanagati), suppress the ego (ahamkar) in its source and hand it to Iswar shakti. Then that shakti destroys the mind, and it alone remains!",
+     "session": "2015-10-26",
+     "pdf_page": 28,
+     "topics": [
+      "God"
+     ],
+     "score": 0.7992208846176317,
+     "source": "bm25",
+     "reasons": [
+      "reranked: relevance 0.93",
+      "keyword match (BM25 6.4, 44% of best)"
+     ],
+     "cite": "[Q45, p.28]",
+     "found_for": []
+    },
+    {
+     "ref_id": "q346",
+     "kind": "qa",
+     "label": "Q346",
+     "num": 346,
+     "title": null,
+     "question": "Swami, How to attain Sharanagati (surrender) ?",
+     "standalone_question": "How can one attain Sharanagati (surrender) in the context of understanding the difference between God and God's state?",
+     "text": "To attain Sharanagati the path Swami outlined is appropriate and very easy. Know it in his own words. 'The first question to the Sadhak, why this anxiety, agitation. Allow me to take interest in your affairs. One who needs to think about them is me. I am not looking for anything else except complete (sarvasya) surrender from you. Once you know how to do complete surrender to me then i will take interest in your affairs. Then you don't need to be afraid of anything. You can bid good bye to your sufferings and fears. But, your behavior shows that you do not have belief (faith) in me. Unlike that, you trust me completely. You surrendering to me means all your thoughts about your difficulties, problems, sufferings leave you. Put all of them in my hands and pray like this \"O Lord, I am grateful to you for taking all my burdens. You do whatever is good for me.\". Remember this. If you start thinking about it again, or feel bad that your difficulties persist, then know that it means, you have not surrendered to me, you are not believing in my love for you, and you are not willing to entrust your life to me. Never think about how your life continues and how it will end. In case if you thought like that, then you do not have faith in me. Do you want me to bear your burden or not? If you want me to bear your burden, you should not have anxiety about anything. When you have completely offered yourself to me, only then i will be the torchbearer. Then i will walk you through a special path beyond all your imaginations, i will carry you in my hands. No matter how many thoughts, difficulties, hopes bother you, i can do anything. Let it be worldly or spiritual, when you turn towards me and pray swami, all my burden is yours, when you have complete confidence in me, when you offer yourself to me, when you completely depend on me, then i can do anything, and I will. If you want me to do the way you desire, then it means you do not believe in me. It is like you are expressing your desires to me. e.g. To get well, a sick person goes to a doctor, and tries to tell the doctor on how to cure it, do not try to do that with me. Always pray, 'Swami! I am grateful to you for giving this problem. Please grant us the way to overcome this problem. You know very well what is good for me\". In some instances problems keep growing instead of reducing. Do not get disturbed by it. With complete confidence in me, close your eyes and pray as follows. \"Please resolve this. Grant us your grace, Swami!\" when you pray like this, if necessary, i can do any miracle to resolve it. I am always with you. I will help you. So, when do i do this? Only when you completely surrender yourself to me (sampoorna sharanagati). With that kind of Sharanagati, you will understand the God principle (tatva), you will remain as God.' This is the path of Sharanagati taught to me by my Rama. This path brought me the fame of \"Anjaneya lends hand to distressed\". I have taught you so many easy ways to earn that kind of sharanagati. Work on this path well and make yourself known on Earth as God's power.",
+     "session": "2018-02-20T17:35",
+     "pdf_page": 155,
+     "topics": [
+      "Sharanagati"
+     ],
+     "score": 0.6661982426044817,
+     "source": "vector+bm25+graph",
+     "reasons": [
+      "reranked: relevance 0.63",
+      "vector match 0.677",
+      "keyword match (BM25 14.5, 100% of best)",
+      "shares concept Sharanagati (surrender), Poornatva (completeness) with Q2",
+      "shares concept Sharanagati (surrender), Viswas (faith), Poornatva (completeness) with Q3",
+      "same index topic 'Sharanagati' as Q2",
+      "same index topic 'Sharanagati' as Q3",
+      "shares concept Sharanagati (surrender), Prema (love), Fear (+1 more) with Q482"
+     ],
+     "cite": "[Q346, p.155]",
+     "found_for": []
+    },
+    {
+     "ref_id": "q016",
+     "kind": "qa",
+     "label": "Q16",
+     "num": 16,
+     "title": null,
+     "question": "Swami, how to perform karmas? henceforth how to get Jivan Mukthi ?",
+     "standalone_question": "Given that prarabda determines the body's journey and Iswara controls the results of actions while we should surrender doership and put the burden on Iswara, how should one perform karmas, and how can one attain Jivan Mukthi?",
+     "text": "Based on the thoughts you get, the speech you utter, the actions you perform, vasanas are formed. Therefore, you need to be cautious about the thoughts you get and the actions you take. Prior to whatever action you engage in, you must enquire into the good-bad of those actions with your Buddhi. Karmas must be done, but while doing them if one keeps getting tossed up and down in the ocean of karma, one cannot attain Moksha-siddhi (liberation). You do work and expect, desire results. If results are in line with expectations you are elated, if not you grieve. That is, happiness and grief are born out of your interest and desire. One readily does the work one likes, but don't like to do the work one dislikes. But, the secret of karma is not that. The feeling that one must work, or not do the work, is bondage. According to Prarabda whatever needs to happen, only that will happen. If there is no destiny (vidhi) for you to do, then no matter how much you hunt for it, you cannot get it. If there is destiny to happen, you cannot escape no matter what the circumstances. Destiny will definitely make it happen. Letting go of thoughts and imaginations, without heeding the likes dislikes, believing every work is God's work, putting attention on God while performing actions with senses carefully, then that work is no longer work, but an offering and a prayer to God ! The work done with this kind of prayer to God does not bind you. It purifies you and takes you to an elevated state. You must include the God feeling in every work you undertake. Not for the sake of results, but must do actions with the feeling 'this is my good fortune'. Before you undertake any work, remember God and surrender by saying 'Swami i am your sevak (servant), utilize me whichever way you wish', then you would not have any worry or anxiety. Attention on God must not be lost under any circumstances. If you forget your attention and get involved in the karma, ahamkar (ego) will naturally rise and leads you into turmoil. Even though it is difficult to harmonize, one must not give up the effort. As one practices like this, the burden of karma does not fall on them, and new vasanas are not formed. In this world a Jiva cannot refrain from doing karma. Without karma, body sustenance and journey is not possible. According to prarabda, body will perform variety of unpreventable actions. Therefore, why does one say that they are doing the actions done by body? It means you are becoming one with body and feel that 'I am the doer'. You need to notice that work does not bind you, but the feeling 'I am doing' binds you. Every action done without seeking any result or fruit is equivalent to Yajna (sacrifice). By letting go of karma phala (fruit of action) and performing action one can attain the state of equanimity. As you keep performing karmas without seeking the results, God will give whatever you need. Must keep purity of mind as the goal. Without purity life does not become worthwhile (sarthakamu). By complete surrender (sharanagati) to God, one can become Jivan Muktha. What takes a man to higher state, and energizes is Nishkama karma (selfless seva). If you conduct your duties in a way you become dear to God, then that itself is Yoga. Paramatma who is Karma phala pradatha (bestows results), moksha pradatha (gives liberation) is not somewhere in Vaikuntha or Kailasa. The cause of animate and inanimate is in the depths of your heart. Just the way manushyatvam (humanness), mumukshatvam (desire for liberation), maha purush sampark (nearness or contact with saints) are attained due to grace of God, similarly the feeling and conviction of oneness (advaita bhaav) is attained by God's grace (iswara anugraham). God, the director of Karma's principle (tatva) is understood when the feeling of oneness sprouts in you. The Jivatma that takes the life form according to the prior lives karmas, does not have to suffer in the cycle of birth and death. Devoid of ahamkar ('Iness') and mamakar ('my-ness' or mine-ness), and performing actions selflessly, one must seek freedom from rebirth. Results of karmas are impermanent (anityam), trivial (alpamu), and should not become cause for suffering. Do not get stuck in wheel of birth and death. When Karmas that can give permanent, and simple bliss are performed as an offering to God, then that Jiva is indeed free (mukthi).",
+     "session": "2015-08-24T22:15",
+     "pdf_page": 15,
+     "topics": [
+      "Karma Yoga"
+     ],
+     "score": 0.6604150752280258,
+     "source": "bm25+graph",
+     "reasons": [
+      "reranked: relevance 0.72",
+      "keyword match (BM25 6.7, 46% of best)",
+      "shares concept Sharanagati (surrender), Death, Seva (selfless service) (+2 more) with Q482"
+     ],
+     "cite": "[Q16, p.15]",
+     "found_for": []
+    },
+    {
+     "ref_id": "q482",
+     "kind": "qa",
+     "label": "Q482",
+     "num": 482,
+     "title": null,
+     "question": "Swami, what kind is a Guru? What do we need to imbibe from Guru?",
+     "standalone_question": null,
+     "text": "One Swamiji's disciples and devotees used to believe that he rose to higher spiritual stages. They did not know what his spiritual state was, and his experiences were. But among devotees some believed that Swamiji had vision of God (sakshatkar). He never used to converse anything about sadhana or what his experiences were. In spite of that, devotees disciples wanted to hear directly from him about what is spiritual life? Why? How? Among them some were curious. Others were around him to know about the various and different aspects of human life. For some devotees who had keen subtle perception, he was an embodiment of love, causeless ocean of compassion. He did not differentiate rich-poor, learned-illiterate, selfish-selfless, jnani-ajnani, religious differences, and he was devoted to selfless seva (service). He loved and served everyone. Disciples and devotees understood this much about the sadhu (swami). Interesting thing is none of them wanted to become like that Mahatma - embodiment of love and kindness. They could not feel that loving everyone is the measuring yardstick for individual spiritual state. They used to think that he is constantly diving into some non-worldly bliss and they used to pine for that kind of experience. They tried to be around him all the time so that he might tell them an easy way to attain that experience. He did not have desire, liking for life, nor dislike or hate towards death. He did not exhibit any effort or anxiety to obtain happiness through objects or changes in them. He did not show through his actions that he had any desire for attracting, or turning them towards him. He used to say that he did not particularly have anyone who is his own. He used to elaborate further on it by saying 'everyone is his won'. It was difficult for them to describe or interpret him. After seeing his state, a devotee asked \"Swami ji! In fact is there a God?\" He answered immediately \"God alone is\". Devotee was surprised at the answer. Without fully understanding the reply he said \"Did you see God?\" He replied immediately \"I did not see anyone else except God\". That person again asked \"if you have seen God, could you elaborate on his form, his nature\". Swami ji replied \"Without understanding the two replies I gave, if you pose another question, that is a meaningless question. It only reveals your Ajnana (ignorance) and cannot give you Jnana.\" With that answer devotee slowly started transforming, restraining his desires, viewing creation as God's leela (sport), and was able to ascend to higher peaks in spiritual life. Later on many events started happening, coming and going. He merely observed them. Although did not get the sweet care from God but, by sacrificing the selfish needs, by staying detached (udasina) instead of getting perturbed by issues, by contemplating on God, by conducting in a way that pleases God, he realized how much happiness all these gave. In the end, \"If my suffering gives you happiness, let it stay. You gave me the disease. You also gave the desire to get that cured, and witnessing the fun. You are creating the fear of death by making me see deaths. To ward off that death, you are watching the hundreds of efforts I am making, and smiling away\" saying like this reached the state of surrender (Atma samarpan). This is just like scaring a child into crying by covering oneself with a bed sheet and making sounds of a devil or demon. This life is such kind of a play. Make it a habit that whatever you are seeing, doing, and thinking, all of it is occurring according to God's will. Leave your life activities at the feet of God. Adopt Sharanagati (surrender). That is why, every step of the way Anjaneya is energizing you by revealing such incidents, and clearly making you understand what you are giving up, letting go in your life!",
+     "session": "2018-07-22",
+     "pdf_page": 304,
+     "topics": [
+      "Disciple/ Shishya"
+     ],
+     "score": 0.4780184366100453,
+     "source": "vector+bm25",
+     "reasons": [
+      "reranked: relevance 0.45",
+      "vector match 0.507",
+      "keyword match (BM25 7.9, 54% of best)"
+     ],
+     "cite": "[Q482, p.304]",
+     "found_for": []
+    },
+    {
+     "ref_id": "q103",
+     "kind": "qa",
+     "label": "Q103",
+     "num": 103,
+     "title": null,
+     "question": "Swami, How to behave in the presence of Guru? What sadhana to do?",
+     "standalone_question": null,
+     "text": "Be silent. Stay closer to the Atma in you. If you were to say, \"I understood that yet i feel i need to do something. I am unable to stay in that state of Atma Nishta (steadfast in Atman) all the time. When i am not in that state, even i am unable to know i am in that state. in spite of you saying, turn yourself towards Atma, I am unable to do that\" then find out who is saying that 'I am not in that state'. Every time you get thoughts, you question yourself. Swami (SSS) said this to a Bhakta who always was clinging to Swami's feet. \"Do not always cling to this feet. Because some day these feet will disappear. Then you will get disappointed. Hang on to Atma tightly. Atma is the real feet of the Guru. They never go away. They are eternal. Atma is Guru. Stay in Atma.\" That you yourself will have to do. Atma is eternal light. It does not get extinguished like other lamps. Once you find it within yourself, you will know that it is always there with you. Overdoing the actions of touching Guru's feet, to act as if you have deep devotion is not right. Without the ego perishing, repeated complete body prostrations at Guru's feet is not right. It will not get you experience of Atma. Constant awareness of Atma, constant abiding in Atma (nitya anusandhanam) that is in you, is the experience of Atma. What is needed is inner vision (antarmukh drushti). What needs to be done is complete surrender (sampoorna sharanagati). I will share with you some episodes of the devotees who were with Swami (SSS). One overseas devotee after touching swami's feet, she fell into a peculiar inactive state. Swami said to her 'bangaru, you repeatedly doing this is taking you to an inactive (laya) state (achetana stithi, mano layam). It is not right. It wont be useful in any way. This is like sleep. Come out of it. There were some other devotees who used to do the same thing. Once a person, nearby Swami, would sit like this for hours and others were thinking that he reached to such a nice state of Dhyana. Swami scolded him, said 'this is like sleep state, it is not good, this is all waste of time'. In the past there was a Sadhu who used to be like this. Once he asked his disciple to get him a glass of water. Before his disciple got him the glass of water he got into Laya like samadhi. He stayed in that state for years. Many kings have died during that time. His disciple died. River changed its course. When he opened his eyes, the first thing he said is 'where is the glass of water?' Prior to his samadhi that thought was in him strongly, and when he came out of samadhi that same thought came out. Therefore these states are not useful to sadhana but instead they can be risky. If you were to ask, 'but when I sit for meditation, this state comes and what do I need to do to get rid of it?' Practice Atma vichara. To avoid state of Laya, this is the method. Mind has two habits – to perform actions with many thoughts, or to go to sleep. There are some who will get into the state of laya. Once one gets habituated to it, it becomes an addiction. Even if this state gives happiness, one must come out of that. When this Laya comes, be aware of it, engage in some activity, or go for a walk while doing Atma vichar, this way one can come out of that habit.",
+     "session": "2016-02-29T05:40",
+     "pdf_page": 51,
+     "topics": [
+      "Guru"
+     ],
+     "score": 0.35065830784618246,
+     "source": "bm25+graph",
+     "reasons": [
+      "reranked: relevance 0.28",
+      "keyword match (BM25 6.4, 44% of best)",
+      "shares concept Sharanagati (surrender), Poornatva (completeness) with Q2"
+     ],
+     "cite": "[Q103, p.51]",
+     "found_for": []
+    },
+    {
+     "ref_id": "q055",
+     "kind": "qa",
+     "label": "Q55",
+     "num": 55,
+     "title": null,
+     "question": "Swami, what kind of sadhana one must do to face the obstacles created by mind?",
+     "standalone_question": null,
+     "text": "Human being is essentially a spark of God (daivamsha sambhutudu). In every human being divinity is latent in them. Manifesting the hidden divinity is the ultimate and highest goal of human life. But, the divinity in an individual is covered up by the thought waves of mind, and stays hidden. When one stems the continuous flow of thoughts generated by mind, the divinity in man becomes distinct. When one realizes that they are the nitya (permanent), shuddha (pure), mukta (free) Atma, they become Jivan Muktha, and get freed from the birth and death cycle. Man's life from the time of waking till sleep is intertwined with the mind. It gets externalized and grabs external subjects and objects (vishaya). This is its natural characteristic. Hence it cannot turn inward and get hold of Atma. In formless worship mind must be turned inward. Turning inward means penetrating the five sheaths (koshas) and experiencing the 'Atma God'. Who is Atma Deva? It is all pervading Brahman. That state is Kaivalyam (oneness). That is Atma Ananda! That is Brahmananda! Mind is Atma's instrument. Altering mind is not in the realm of human possibility. It is possible only for God. Man must have firm faith in God. God will certainly help when we have firm faith in him. God is not limited to a form. He is an infinite power (shakti). That power can bring about any change, if you completely surrender! To get direct experience of God, you are making many efforts under many illusions. Entirety is within you. Everything that is seen outside is an imagination of the mind. Do not get deluded into thinking that is real. Worship, do puja, and take refuge in that Truth which does not change with time. That is real moksha. What is moksha? Moha kshaya (getting rid of delusion) is moksha. Must let go of the body related attachments. Jnana is being aware of common unity in everything. That is Atma Jnana devoid of name and form. Sadhanas based on Prakriti (nature) do not work for Atman Jnana. In the name of sadhana sitting with eyes closed, cross legged, folded hands, and searching for Jnana. These physical sadhanas give worldly results. All these are transient, impermanent, and illusory (asatyam). All these sadhanas are for temporary satisfaction of mind. But, what kind of sadhana you must do? Must do sadhana of letting go of illusions. Real sadhana is the one which makes one lose body consciousness and gives Atmic bliss (Atma ananda). Only enquiry of Atma can do that. This is possible only with sharanagati (surrender). In the progress of one's spirituality, role of a Guru is key. Guru's help is necessary to know what is unknown, to acquire Atma Vidya, and to destroy vasanas. If you have real keen interest for Atma Vidya, SadGuru residing in your heart will show the way to Guru's presence. With Guru's grace one can accomplish the goal, if one shows humility and obedience, complete faith and confidence, devotion and shradha towards Guru, and by following Guru's words with love. God who is in the depths of the hearts of entire humanity is ceaselessly teaching you (Brahmopadesh). To understand that teaching, external human Guru is necessary. It is a good fortune to find that Guru's nearness. Do not lose the good fortune. You may take this as my word of caution, or a reprimand, or a pleading. That's enough, I will come back again.",
+     "session": "2015-10-30T17:50",
+     "pdf_page": 32,
+     "topics": [
+      "Mind control"
+     ],
+     "score": 0.320654532439116,
+     "source": "bm25+graph",
+     "reasons": [
+      "reranked: relevance 0.19",
+      "keyword match (BM25 7.5, 51% of best)",
+      "shares concept Sharanagati (surrender), Viswas (faith), Prema (love) (+1 more) with Q346",
+      "shares concept Sharanagati (surrender), Viswas (faith), Mithya (unreal) with Q3",
+      "shares concept Sharanagati (surrender), Prema (love), Death (+3 more) with Q482"
+     ],
+     "cite": "[Q55, p.32]",
+     "found_for": []
+    }
+   ],
+   "parts": [
+    {
+     "question": "What is surrender (sharanagati)?",
+     "refs": [
+      "q003",
+      "q002",
+      "q045",
+      "q346",
+      "q016",
+      "q482",
+      "q103",
+      "q055"
+     ],
+     "draft": "Sharanagati (surrender) is an extraordinary, great, powerful and totally complete (pari poorna) prayer [Q3, p.9]. It is not merely saying “I surrender” with the lips while keeping one’s own likes, dislikes and desires; it is a razor’s‑edge affair that demands the total absence of ‘I‑ness’ and any wanting [Q2, p.9]. You must be free of likes and dislikes, and the feeling “God’s will is my will” must take root until the state “let Thy will be done” becomes complete (sampoorna) [Q2, p.9].\n\nPractically, you put your entire burden on God with full, steady faith, recognizing that in all times and circumstances God’s will alone prevails and that individuals cannot act according to their own will [Q3, p.9]. You stay silent, hand over every thought of difficulty, suffering and fear, and pray gratefully: “O Lord, I am grateful to you for taking all my burdens. You do whatever is good for me” [Q346, p.155]. If anxiety returns or you brood on how life will continue or end, you have not surrendered; you are not trusting God’s love nor entrusting your life to Him [Q346, p.155]. When you completely offer yourself, God becomes the torchbearer, carries you on a path beyond imagination, and can work any miracle needed [Q346, p.155].\n\nSharanagati is inseparable from enquiry (vicharana). Without firm faith, you must enquire into the root source (moolam) of the illusory ego (mithya ‘I’) and merge it in the Atma; that total knowledge (pari poorna Jnana) born of enquiry makes surrender successful [Q3, p.9]. The enquiry ends in sharanagati — the ego dissolving into its source, the Atma, is the real surrender [Q3, p.9]. Turning the mind inward through enquiry or surrender, you suppress the ego in its source and hand it to Iswara’s power; that power then destroys the mind and remains alone [Q45, p.28].\n\nBefore any action, remember God and say, “Swami, I am your servant; utilize me whichever way you wish”; then no worry or anxiety arises, and attention on God is not lost [Q16, p.15]. Make it a habit to see every sight, deed and thought as occurring according to God’s will, leaving all life‑activities at His feet [Q482, p.304]. By such complete surrender you become Jivan Mukta [Q16, p.15], understand the God‑principle (tatva) and remain as God [Q346, p.155]. Grace, which is the very form (swarupa) of the Atma, overflows from within when the mind merges in its source [Q45, p.28]. The Guru’s grace is essential: with humility, obedience, complete faith, devotion and following the Guru’s words, the goal is accomplished [Q55, p.32].",
+     "model": "nvidia / nvidia/nemotron-3-ultra-550b-a55b",
+     "error": null
+    }
+   ],
+   "model": "split: nvidia / nvidia/nemotron-3-ultra-550b-a55b · drafts: nvidia / nvidia/nemotron-3-ultra-550b-a55b · polished by nvidia / nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  {
+   "role": "user",
+   "content": "What is surrender (sharanagati)?",
+   "query": "What is surrender (sharanagati)?",
+   "corrected": "What is surrender (sharanagati)?"
+  },
+  {
+   "role": "user",
+   "content": "What is surrender (sharanagati)?",
+   "query": "What is surrender (sharanagati)?",
+   "corrected": "What is surrender (sharanagati)?"
+  },
+  {
+   "role": "assistant",
+   "content": "Sharanagati (surrender) is an extraordinary, great, powerful, and totally complete (pari poorna) prayer [Q3, p.9]. It is not merely uttering “I surrender” with the lips while behaving as you like [Q2, p.9]. It is a difficult affair, like walking on a razor’s edge [Q2, p.9].\n\n**What it requires**  \nYou must put your entire burden on God with full, firm, steady faith [Q3, p.9]. You must be free of likes and dislikes; the “I‑ness” and any desire “I want” must not be there [Q2, p.9]. The feeling “God’s will is my will” must get rooted; when the state “let thy will be done” becomes firm, surrender is complete (sampoorna) [Q2, p.9]. You must trust God completely, with no anxiety about anything — not even about how your life continues or ends [Q346, p.155]. You must not try to tell God how to run your life; wanting God to act as you desire shows you do not believe [Q346, p.155].\n\n**How to practice it**  \nStay silent, recognizing that in all times and circumstances God’s will prevails; individuals cannot do anything according to their own will [Q3, p.9]. Put all thoughts of your difficulties, problems, and sufferings into God’s hands and pray: “O Lord, I am grateful to you for taking all my burdens. You do whatever is good for me” [Q346, p.155]. Before any action, remember God and surrender: “Swami, I am your sevak (servant), utilize me whichever way you wish” — then no worry or anxiety arises [Q16, p.15]. Keep your attention on God at all times; if attention is lost, ahamkar (ego) rises and throws you into turmoil [Q16, p.15]. Make it a habit that whatever you see, do, or think is occurring according to God’s will; leave your life activities at the feet of God [Q482, p.304].\n\n**Its connection with enquiry (vicharana)**  \nEnquiry ends in sharanagati [Q3, p.9]. With total knowledge (pari poorna Jnana) of the Atma, surrender becomes successful [Q3, p.9]. The real sharanagati is the ego (ahamkar) dissolving into its root source, the Atma [Q3, p.9].",
+   "sources": [
+    {
+     "ref_id": "q003",
+     "kind": "qa",
+     "label": "Q3",
+     "num": 3,
+     "title": null,
+     "question": "How must one understand the methods of 'surrender' and 'enquiry' ?",
+     "standalone_question": null,
+     "text": "As long as you feel you are separate from God, then praying to God is appropriate. But putting your entire burden on God, having full faith and surrender to him, then there is no need for prayer. Sharanagati (surrender) is an extraordinary, great (maho-ttara maina), powerful, and totally complete (pari poorna) prayer. In all times and all circumstances, God's will prevails, is the Truth. Individuals cannot do anything according to their will and wish. Staying silent recognizing God's will and when you firmly believe God is, God takes care of everything for you, to protect you is his responsibility, only then sharanagati is possible. If one does not have that firm steady faith, then leaving God alone, one needs to make effort to find out who they are. In this path there is no room for faith and belief. Directly searching the root source (moolam) of illusory self (ego, mithya 'I') and merging it in the Atma is the way. With pari poorna Jnana (total complete knowledge of Atma) one surrenders (sharanagati) only then it will be successful. That Jnana arises only from enquiry (vicharana). This vicharana ends with sharanagati. Ahamkar (ego) dissolving into its root source of Atma is the real sharanagati !",
+     "session": "2015-07-25T15:20",
+     "pdf_page": 9,
+     "topics": [
+      "Sharanagati"
+     ],
+     "score": 0.866986747578515,
+     "source": "vector+bm25+graph",
+     "reasons": [
+      "reranked: relevance 0.93",
+      "vector match 0.671",
+      "keyword match (BM25 13.2, 91% of best)",
+      "next question after Q2 (same session)",
+      "shares concept Sharanagati (surrender), Viswas (faith), Poornatva (completeness) with Q346",
+      "same index topic 'Sharanagati' as Q2",
+      "shares concept Sharanagati (surrender), Poornatva (completeness) with Q2",
+      "same index topic 'Sharanagati' as Q346"
+     ],
+     "cite": "[Q3, p.9]",
+     "found_for": []
+    },
+    {
+     "ref_id": "q002",
+     "kind": "qa",
+     "label": "Q2",
+     "num": 2,
+     "title": null,
+     "question": "Swami, what is Sharanagati (surrender)?",
+     "standalone_question": null,
+     "text": "By uttering with their lips 'I surrender to you' and putting their burden on God, many imagine that one can behave whichever way one likes. Because of that Sharanagati feels easy. If one examines this word deeply, sharanagati is indeed a difficult affair. Saying 'I surrendered to God' is like walking on razor's edge. Not only is it leaving the entire burden on God, but one needs to be free of likes and dislikes. Actually the 'I-ness' and any desires like 'I want' must not be there. A feeling of 'God's will is my will' needs to get rooted. When one gets to the state of 'let thy will be done' then sharanagati becomes complete (sampoorna).",
+     "session": "2015-07-25T15:20",
+     "pdf_page": 9,
+     "topics": [
+      "Sharanagati"
+     ],
+     "score": 0.8245602469875998,
+     "source": "vector+bm25+graph",
+     "reasons": [
+      "reranked: relevance 0.83",
+      "vector match 0.749",
+      "keyword match (BM25 14.0, 96% of best)",
+      "shares concept Sharanagati (surrender), Poornatva (completeness) with Q346",
+      "previous question before Q3 (same session)",
+      "same index topic 'Sharanagati' as Q346",
+      "same index topic 'Sharanagati' as Q3",
+      "shares concept Sharanagati (surrender), Poornatva (completeness) with Q3"
+     ],
+     "cite": "[Q2, p.9]",
+     "found_for": []
+    },
+    {
+     "ref_id": "q045",
+     "kind": "qa",
+     "label": "Q45",
+     "num": 45,
+     "title": null,
+     "question": "Swami, How to attain God's grace ?",
+     "standalone_question": null,
+     "text": "Grace is within you. It is not external. If it were so, then it will be of no use. Atma is grace. Grace is not a characteristic of Atma. Real form (swarupa) of Atma is grace. No one can escape the play of this power called grace. Because of the effect of this grace you are able to think of God. You will get the keen desire to know Atma. Grace is not something that is earned anew. You need to know its existence. Grace is ceaselessly flowing in you. You are not distinct from that grace. But you are unable to know the grace. If anyone does not know that grace is within them, the reason for that is their ego (ahamkar). All pervading grace cannot be known by mind due to its diverse nature. If by any method you are able to merge the mind in its source, immediately just like the water overflows from the water bubble, grace will overflow from right within you. By nature you are incapable. Hence, you need grace of Iswara. The power of Iswara that is within you is awaiting you. It is longing to reveal itself. It is constantly trying to pull you into its net. In support of this effort, you turn your mind inward through enquiry or surrender (sharanagati), suppress the ego (ahamkar) in its source and hand it to Iswar shakti. Then that shakti destroys the mind, and it alone remains!",
+     "session": "2015-10-26",
+     "pdf_page": 28,
+     "topics": [
+      "God"
+     ],
+     "score": 0.7992208846176317,
+     "source": "bm25",
+     "reasons": [
+      "reranked: relevance 0.93",
+      "keyword match (BM25 6.4, 44% of best)"
+     ],
+     "cite": "[Q45, p.28]",
+     "found_for": []
+    },
+    {
+     "ref_id": "q346",
+     "kind": "qa",
+     "label": "Q346",
+     "num": 346,
+     "title": null,
+     "question": "Swami, How to attain Sharanagati (surrender) ?",
+     "standalone_question": "How can one attain Sharanagati (surrender) in the context of understanding the difference between God and God's state?",
+     "text": "To attain Sharanagati the path Swami outlined is appropriate and very easy. Know it in his own words. 'The first question to the Sadhak, why this anxiety, agitation. Allow me to take interest in your affairs. One who needs to think about them is me. I am not looking for anything else except complete (sarvasya) surrender from you. Once you know how to do complete surrender to me then i will take interest in your affairs. Then you don't need to be afraid of anything. You can bid good bye to your sufferings and fears. But, your behavior shows that you do not have belief (faith) in me. Unlike that, you trust me completely. You surrendering to me means all your thoughts about your difficulties, problems, sufferings leave you. Put all of them in my hands and pray like this \"O Lord, I am grateful to you for taking all my burdens. You do whatever is good for me.\". Remember this. If you start thinking about it again, or feel bad that your difficulties persist, then know that it means, you have not surrendered to me, you are not believing in my love for you, and you are not willing to entrust your life to me. Never think about how your life continues and how it will end. In case if you thought like that, then you do not have faith in me. Do you want me to bear your burden or not? If you want me to bear your burden, you should not have anxiety about anything. When you have completely offered yourself to me, only then i will be the torchbearer. Then i will walk you through a special path beyond all your imaginations, i will carry you in my hands. No matter how many thoughts, difficulties, hopes bother you, i can do anything. Let it be worldly or spiritual, when you turn towards me and pray swami, all my burden is yours, when you have complete confidence in me, when you offer yourself to me, when you completely depend on me, then i can do anything, and I will. If you want me to do the way you desire, then it means you do not believe in me. It is like you are expressing your desires to me. e.g. To get well, a sick person goes to a doctor, and tries to tell the doctor on how to cure it, do not try to do that with me. Always pray, 'Swami! I am grateful to you for giving this problem. Please grant us the way to overcome this problem. You know very well what is good for me\". In some instances problems keep growing instead of reducing. Do not get disturbed by it. With complete confidence in me, close your eyes and pray as follows. \"Please resolve this. Grant us your grace, Swami!\" when you pray like this, if necessary, i can do any miracle to resolve it. I am always with you. I will help you. So, when do i do this? Only when you completely surrender yourself to me (sampoorna sharanagati). With that kind of Sharanagati, you will understand the God principle (tatva), you will remain as God.' This is the path of Sharanagati taught to me by my Rama. This path brought me the fame of \"Anjaneya lends hand to distressed\". I have taught you so many easy ways to earn that kind of sharanagati. Work on this path well and make yourself known on Earth as God's power.",
+     "session": "2018-02-20T17:35",
+     "pdf_page": 155,
+     "topics": [
+      "Sharanagati"
+     ],
+     "score": 0.6661982426044817,
+     "source": "vector+bm25+graph",
+     "reasons": [
+      "reranked: relevance 0.63",
+      "vector match 0.677",
+      "keyword match (BM25 14.5, 100% of best)",
+      "shares concept Sharanagati (surrender), Poornatva (completeness) with Q2",
+      "shares concept Sharanagati (surrender), Viswas (faith), Poornatva (completeness) with Q3",
+      "same index topic 'Sharanagati' as Q2",
+      "same index topic 'Sharanagati' as Q3",
+      "shares concept Sharanagati (surrender), Prema (love), Fear (+1 more) with Q482"
+     ],
+     "cite": "[Q346, p.155]",
+     "found_for": []
+    },
+    {
+     "ref_id": "q016",
+     "kind": "qa",
+     "label": "Q16",
+     "num": 16,
+     "title": null,
+     "question": "Swami, how to perform karmas? henceforth how to get Jivan Mukthi ?",
+     "standalone_question": "Given that prarabda determines the body's journey and Iswara controls the results of actions while we should surrender doership and put the burden on Iswara, how should one perform karmas, and how can one attain Jivan Mukthi?",
+     "text": "Based on the thoughts you get, the speech you utter, the actions you perform, vasanas are formed. Therefore, you need to be cautious about the thoughts you get and the actions you take. Prior to whatever action you engage in, you must enquire into the good-bad of those actions with your Buddhi. Karmas must be done, but while doing them if one keeps getting tossed up and down in the ocean of karma, one cannot attain Moksha-siddhi (liberation). You do work and expect, desire results. If results are in line with expectations you are elated, if not you grieve. That is, happiness and grief are born out of your interest and desire. One readily does the work one likes, but don't like to do the work one dislikes. But, the secret of karma is not that. The feeling that one must work, or not do the work, is bondage. According to Prarabda whatever needs to happen, only that will happen. If there is no destiny (vidhi) for you to do, then no matter how much you hunt for it, you cannot get it. If there is destiny to happen, you cannot escape no matter what the circumstances. Destiny will definitely make it happen. Letting go of thoughts and imaginations, without heeding the likes dislikes, believing every work is God's work, putting attention on God while performing actions with senses carefully, then that work is no longer work, but an offering and a prayer to God ! The work done with this kind of prayer to God does not bind you. It purifies you and takes you to an elevated state. You must include the God feeling in every work you undertake. Not for the sake of results, but must do actions with the feeling 'this is my good fortune'. Before you undertake any work, remember God and surrender by saying 'Swami i am your sevak (servant), utilize me whichever way you wish', then you would not have any worry or anxiety. Attention on God must not be lost under any circumstances. If you forget your attention and get involved in the karma, ahamkar (ego) will naturally rise and leads you into turmoil. Even though it is difficult to harmonize, one must not give up the effort. As one practices like this, the burden of karma does not fall on them, and new vasanas are not formed. In this world a Jiva cannot refrain from doing karma. Without karma, body sustenance and journey is not possible. According to prarabda, body will perform variety of unpreventable actions. Therefore, why does one say that they are doing the actions done by body? It means you are becoming one with body and feel that 'I am the doer'. You need to notice that work does not bind you, but the feeling 'I am doing' binds you. Every action done without seeking any result or fruit is equivalent to Yajna (sacrifice). By letting go of karma phala (fruit of action) and performing action one can attain the state of equanimity. As you keep performing karmas without seeking the results, God will give whatever you need. Must keep purity of mind as the goal. Without purity life does not become worthwhile (sarthakamu). By complete surrender (sharanagati) to God, one can become Jivan Muktha. What takes a man to higher state, and energizes is Nishkama karma (selfless seva). If you conduct your duties in a way you become dear to God, then that itself is Yoga. Paramatma who is Karma phala pradatha (bestows results), moksha pradatha (gives liberation) is not somewhere in Vaikuntha or Kailasa. The cause of animate and inanimate is in the depths of your heart. Just the way manushyatvam (humanness), mumukshatvam (desire for liberation), maha purush sampark (nearness or contact with saints) are attained due to grace of God, similarly the feeling and conviction of oneness (advaita bhaav) is attained by God's grace (iswara anugraham). God, the director of Karma's principle (tatva) is understood when the feeling of oneness sprouts in you. The Jivatma that takes the life form according to the prior lives karmas, does not have to suffer in the cycle of birth and death. Devoid of ahamkar ('Iness') and mamakar ('my-ness' or mine-ness), and performing actions selflessly, one must seek freedom from rebirth. Results of karmas are impermanent (anityam), trivial (alpamu), and should not become cause for suffering. Do not get stuck in wheel of birth and death. When Karmas that can give permanent, and simple bliss are performed as an offering to God, then that Jiva is indeed free (mukthi).",
+     "session": "2015-08-24T22:15",
+     "pdf_page": 15,
+     "topics": [
+      "Karma Yoga"
+     ],
+     "score": 0.6604150752280258,
+     "source": "bm25+graph",
+     "reasons": [
+      "reranked: relevance 0.72",
+      "keyword match (BM25 6.7, 46% of best)",
+      "shares concept Sharanagati (surrender), Death, Seva (selfless service) (+2 more) with Q482"
+     ],
+     "cite": "[Q16, p.15]",
+     "found_for": []
+    },
+    {
+     "ref_id": "q482",
+     "kind": "qa",
+     "label": "Q482",
+     "num": 482,
+     "title": null,
+     "question": "Swami, what kind is a Guru? What do we need to imbibe from Guru?",
+     "standalone_question": null,
+     "text": "One Swamiji's disciples and devotees used to believe that he rose to higher spiritual stages. They did not know what his spiritual state was, and his experiences were. But among devotees some believed that Swamiji had vision of God (sakshatkar). He never used to converse anything about sadhana or what his experiences were. In spite of that, devotees disciples wanted to hear directly from him about what is spiritual life? Why? How? Among them some were curious. Others were around him to know about the various and different aspects of human life. For some devotees who had keen subtle perception, he was an embodiment of love, causeless ocean of compassion. He did not differentiate rich-poor, learned-illiterate, selfish-selfless, jnani-ajnani, religious differences, and he was devoted to selfless seva (service). He loved and served everyone. Disciples and devotees understood this much about the sadhu (swami). Interesting thing is none of them wanted to become like that Mahatma - embodiment of love and kindness. They could not feel that loving everyone is the measuring yardstick for individual spiritual state. They used to think that he is constantly diving into some non-worldly bliss and they used to pine for that kind of experience. They tried to be around him all the time so that he might tell them an easy way to attain that experience. He did not have desire, liking for life, nor dislike or hate towards death. He did not exhibit any effort or anxiety to obtain happiness through objects or changes in them. He did not show through his actions that he had any desire for attracting, or turning them towards him. He used to say that he did not particularly have anyone who is his own. He used to elaborate further on it by saying 'everyone is his won'. It was difficult for them to describe or interpret him. After seeing his state, a devotee asked \"Swami ji! In fact is there a God?\" He answered immediately \"God alone is\". Devotee was surprised at the answer. Without fully understanding the reply he said \"Did you see God?\" He replied immediately \"I did not see anyone else except God\". That person again asked \"if you have seen God, could you elaborate on his form, his nature\". Swami ji replied \"Without understanding the two replies I gave, if you pose another question, that is a meaningless question. It only reveals your Ajnana (ignorance) and cannot give you Jnana.\" With that answer devotee slowly started transforming, restraining his desires, viewing creation as God's leela (sport), and was able to ascend to higher peaks in spiritual life. Later on many events started happening, coming and going. He merely observed them. Although did not get the sweet care from God but, by sacrificing the selfish needs, by staying detached (udasina) instead of getting perturbed by issues, by contemplating on God, by conducting in a way that pleases God, he realized how much happiness all these gave. In the end, \"If my suffering gives you happiness, let it stay. You gave me the disease. You also gave the desire to get that cured, and witnessing the fun. You are creating the fear of death by making me see deaths. To ward off that death, you are watching the hundreds of efforts I am making, and smiling away\" saying like this reached the state of surrender (Atma samarpan). This is just like scaring a child into crying by covering oneself with a bed sheet and making sounds of a devil or demon. This life is such kind of a play. Make it a habit that whatever you are seeing, doing, and thinking, all of it is occurring according to God's will. Leave your life activities at the feet of God. Adopt Sharanagati (surrender). That is why, every step of the way Anjaneya is energizing you by revealing such incidents, and clearly making you understand what you are giving up, letting go in your life!",
+     "session": "2018-07-22",
+     "pdf_page": 304,
+     "topics": [
+      "Disciple/ Shishya"
+     ],
+     "score": 0.4780184366100453,
+     "source": "vector+bm25",
+     "reasons": [
+      "reranked: relevance 0.45",
+      "vector match 0.507",
+      "keyword match (BM25 7.9, 54% of best)"
+     ],
+     "cite": "[Q482, p.304]",
+     "found_for": []
+    },
+    {
+     "ref_id": "q103",
+     "kind": "qa",
+     "label": "Q103",
+     "num": 103,
+     "title": null,
+     "question": "Swami, How to behave in the presence of Guru? What sadhana to do?",
+     "standalone_question": null,
+     "text": "Be silent. Stay closer to the Atma in you. If you were to say, \"I understood that yet i feel i need to do something. I am unable to stay in that state of Atma Nishta (steadfast in Atman) all the time. When i am not in that state, even i am unable to know i am in that state. in spite of you saying, turn yourself towards Atma, I am unable to do that\" then find out who is saying that 'I am not in that state'. Every time you get thoughts, you question yourself. Swami (SSS) said this to a Bhakta who always was clinging to Swami's feet. \"Do not always cling to this feet. Because some day these feet will disappear. Then you will get disappointed. Hang on to Atma tightly. Atma is the real feet of the Guru. They never go away. They are eternal. Atma is Guru. Stay in Atma.\" That you yourself will have to do. Atma is eternal light. It does not get extinguished like other lamps. Once you find it within yourself, you will know that it is always there with you. Overdoing the actions of touching Guru's feet, to act as if you have deep devotion is not right. Without the ego perishing, repeated complete body prostrations at Guru's feet is not right. It will not get you experience of Atma. Constant awareness of Atma, constant abiding in Atma (nitya anusandhanam) that is in you, is the experience of Atma. What is needed is inner vision (antarmukh drushti). What needs to be done is complete surrender (sampoorna sharanagati). I will share with you some episodes of the devotees who were with Swami (SSS). One overseas devotee after touching swami's feet, she fell into a peculiar inactive state. Swami said to her 'bangaru, you repeatedly doing this is taking you to an inactive (laya) state (achetana stithi, mano layam). It is not right. It wont be useful in any way. This is like sleep. Come out of it. There were some other devotees who used to do the same thing. Once a person, nearby Swami, would sit like this for hours and others were thinking that he reached to such a nice state of Dhyana. Swami scolded him, said 'this is like sleep state, it is not good, this is all waste of time'. In the past there was a Sadhu who used to be like this. Once he asked his disciple to get him a glass of water. Before his disciple got him the glass of water he got into Laya like samadhi. He stayed in that state for years. Many kings have died during that time. His disciple died. River changed its course. When he opened his eyes, the first thing he said is 'where is the glass of water?' Prior to his samadhi that thought was in him strongly, and when he came out of samadhi that same thought came out. Therefore these states are not useful to sadhana but instead they can be risky. If you were to ask, 'but when I sit for meditation, this state comes and what do I need to do to get rid of it?' Practice Atma vichara. To avoid state of Laya, this is the method. Mind has two habits – to perform actions with many thoughts, or to go to sleep. There are some who will get into the state of laya. Once one gets habituated to it, it becomes an addiction. Even if this state gives happiness, one must come out of that. When this Laya comes, be aware of it, engage in some activity, or go for a walk while doing Atma vichar, this way one can come out of that habit.",
+     "session": "2016-02-29T05:40",
+     "pdf_page": 51,
+     "topics": [
+      "Guru"
+     ],
+     "score": 0.35065830784618246,
+     "source": "bm25+graph",
+     "reasons": [
+      "reranked: relevance 0.28",
+      "keyword match (BM25 6.4, 44% of best)",
+      "shares concept Sharanagati (surrender), Poornatva (completeness) with Q2"
+     ],
+     "cite": "[Q103, p.51]",
+     "found_for": []
+    },
+    {
+     "ref_id": "q055",
+     "kind": "qa",
+     "label": "Q55",
+     "num": 55,
+     "title": null,
+     "question": "Swami, what kind of sadhana one must do to face the obstacles created by mind?",
+     "standalone_question": null,
+     "text": "Human being is essentially a spark of God (daivamsha sambhutudu). In every human being divinity is latent in them. Manifesting the hidden divinity is the ultimate and highest goal of human life. But, the divinity in an individual is covered up by the thought waves of mind, and stays hidden. When one stems the continuous flow of thoughts generated by mind, the divinity in man becomes distinct. When one realizes that they are the nitya (permanent), shuddha (pure), mukta (free) Atma, they become Jivan Muktha, and get freed from the birth and death cycle. Man's life from the time of waking till sleep is intertwined with the mind. It gets externalized and grabs external subjects and objects (vishaya). This is its natural characteristic. Hence it cannot turn inward and get hold of Atma. In formless worship mind must be turned inward. Turning inward means penetrating the five sheaths (koshas) and experiencing the 'Atma God'. Who is Atma Deva? It is all pervading Brahman. That state is Kaivalyam (oneness). That is Atma Ananda! That is Brahmananda! Mind is Atma's instrument. Altering mind is not in the realm of human possibility. It is possible only for God. Man must have firm faith in God. God will certainly help when we have firm faith in him. God is not limited to a form. He is an infinite power (shakti). That power can bring about any change, if you completely surrender! To get direct experience of God, you are making many efforts under many illusions. Entirety is within you. Everything that is seen outside is an imagination of the mind. Do not get deluded into thinking that is real. Worship, do puja, and take refuge in that Truth which does not change with time. That is real moksha. What is moksha? Moha kshaya (getting rid of delusion) is moksha. Must let go of the body related attachments. Jnana is being aware of common unity in everything. That is Atma Jnana devoid of name and form. Sadhanas based on Prakriti (nature) do not work for Atman Jnana. In the name of sadhana sitting with eyes closed, cross legged, folded hands, and searching for Jnana. These physical sadhanas give worldly results. All these are transient, impermanent, and illusory (asatyam). All these sadhanas are for temporary satisfaction of mind. But, what kind of sadhana you must do? Must do sadhana of letting go of illusions. Real sadhana is the one which makes one lose body consciousness and gives Atmic bliss (Atma ananda). Only enquiry of Atma can do that. This is possible only with sharanagati (surrender). In the progress of one's spirituality, role of a Guru is key. Guru's help is necessary to know what is unknown, to acquire Atma Vidya, and to destroy vasanas. If you have real keen interest for Atma Vidya, SadGuru residing in your heart will show the way to Guru's presence. With Guru's grace one can accomplish the goal, if one shows humility and obedience, complete faith and confidence, devotion and shradha towards Guru, and by following Guru's words with love. God who is in the depths of the hearts of entire humanity is ceaselessly teaching you (Brahmopadesh). To understand that teaching, external human Guru is necessary. It is a good fortune to find that Guru's nearness. Do not lose the good fortune. You may take this as my word of caution, or a reprimand, or a pleading. That's enough, I will come back again.",
+     "session": "2015-10-30T17:50",
+     "pdf_page": 32,
+     "topics": [
+      "Mind control"
+     ],
+     "score": 0.320654532439116,
+     "source": "bm25+graph",
+     "reasons": [
+      "reranked: relevance 0.19",
+      "keyword match (BM25 7.5, 51% of best)",
+      "shares concept Sharanagati (surrender), Viswas (faith), Prema (love) (+1 more) with Q346",
+      "shares concept Sharanagati (surrender), Viswas (faith), Mithya (unreal) with Q3",
+      "shares concept Sharanagati (surrender), Prema (love), Death (+3 more) with Q482"
+     ],
+     "cite": "[Q55, p.32]",
+     "found_for": []
+    }
+   ],
+   "parts": [
+    {
+     "question": "What is surrender (sharanagati)?",
+     "refs": [
+      "q003",
+      "q002",
+      "q045",
+      "q346",
+      "q016",
+      "q482",
+      "q103",
+      "q055"
+     ],
+     "draft": "Sharanagati (surrender) is an extraordinary, great, powerful, and totally complete (pari poorna) prayer [Q3, p.9]. It is not merely uttering “I surrender” with the lips while behaving as you like [Q2, p.9]. It is a difficult affair, like walking on a razor’s edge [Q2, p.9].\n\n**What it requires**\n- You must put your entire burden on God with full, firm, steady faith [Q3, p.9].\n- You must be free of likes and dislikes; the “I‑ness” and any desire “I want” must not be there [Q2, p.9].\n- The feeling “God’s will is my will” must get rooted; when the state “let thy will be done” becomes firm, surrender is complete (sampoorna) [Q2, p.9].\n- You must trust God completely, with no anxiety about anything — not even about how your life continues or ends [Q346, p.155].\n- You must not try to tell God how to run your life; wanting God to act as you desire shows you do not believe [Q346, p.155].\n\n**How to practice it**\n- Stay silent, recognizing that in all times and circumstances God’s will prevails; individuals cannot do anything according to their own will [Q3, p.9].\n- Put all thoughts of your difficulties, problems, and sufferings into God’s hands and pray: “O Lord, I am grateful to you for taking all my burdens. You do whatever is good for me” [Q346, p.155].\n- Before any action, remember God and surrender: “Swami, I am your sevak (servant), utilize me whichever way you wish” — then no worry or anxiety arises [Q16, p.15].\n- Keep your attention on God at all times; if attention is lost, ahamkar (ego) rises and throws you into turmoil [Q16, p.15].\n- Make it a habit that whatever you see, do, or think is occurring according to God’s will; leave your life activities at the feet of God [Q482, p.304].\n\n**Its connection with enquiry (vicharana)**\n- Enquiry ends in sharanagati [Q3, p.9]. With total knowledge (pari poorna Jnana) of the Atma, surrender becomes successful [Q3, p.9].\n- The real sharanagati is the ego (ahamkar) dissolving into its root source, the Atma [Q3, p.9",
+     "model": "nvidia / nvidia/nemotron-3-ultra-550b-a55b",
+     "error": null
+    }
+   ],
+   "model": "split: nvidia / nvidia/nemotron-3-ultra-550b-a55b · drafts: nvidia / nvidia/nemotron-3-ultra-550b-a55b · polished by nvidia / nvidia/nemotron-3-ultra-550b-a55b"
+  },
+  {
+   "role": "user",
+   "content": "Explain about gajendras story",
+   "query": "Explain about gajendras story",
+   "corrected": "Explain about gajendras story"
+  },
+  {
+   "role": "assistant",
+   "content": "",
+   "sources": [
+    {
+     "ref_id": "q397",
+     "kind": "qa",
+     "label": "Q397",
+     "num": 397,
+     "title": null,
+     "question": "Swami, How do we attain divinity from humanness ?",
+     "standalone_question": null,
+     "text": "Four kinds of people try to know me. Arthi, Jignasu, Artharthi, and Jnani. Arthi (afflicted) means, Gajendra who was about to be killed by a crocodile, Draupadi devi at the brink of getting disrobed in court. Those who contemplate on the purpose of this creation, and this world are Jignasus. Then Jnanis'. These are the ones who want to know Paramatma who gave power of discrimination. Artharthis are those engaged in prescribed activities like sustaining family, providing food etc. One jignasu went to a Guru seeking teachings on reality (tatva). Guru said to jignasu \"your mind is filled with doubts. There is no more place, nothing vacant. If you make effort and empty (khali), then that Maha Kali (divine mother) will give you direct experience\". Since then the disciple created vacancy in his mind, and continuously was putting in the effort. After that Kalika Devi, form of divine energy, permanently resided in his heart and made him Kalidas (a poet and dramatist based his work on Vedas, Puranas). You cannot always have the company of the good, at times you will encounter bad people. You have to interact with them cooperatively. If the other person tells something that is not right, your reply needs to be 'that is something to think about'. Instead if you say your opinion is wrong, then they will disagree saying your opinion is wrong. That is why, if one wants to become jingnasu wanting to know the God principle, do not need to do Tapas (austerities) in the jungle of Vedas and Upanishads. The essence of Upanishads that you are seeking is tied to the grinding stone in Brindavan. That is, Yashoda Devi tied it down with devotion. I will say, go search it out. The baby Krishna who had entire three worlds in his stomach, Yashoda Devi tied him down with devotion.\n\nOne seeking liberation went to the forest to do Tapas (austerities). He encountered a Lion that presented him with liberation (killed him). You may not be able to change others. You many not be able to give a new look to the world. But, you must change yourselves, isn't it! Changing selfish mind into unselfish, be able to change humanity into divinity. If you change in this way, silently you will be able to give love and service to entire humanity. May God's grace be on you! Your lives will transform into an ideal and become a boon to the world.",
+     "session": "2018-03-19T09:50",
+     "pdf_page": 203,
+     "topics": [],
+     "score": 0.28391448014771353,
+     "source": "vector+bm25",
+     "reasons": [
+      "reranked: relevance 0.14",
+      "vector match 0.578",
+      "keyword match (BM25 4.6, 67% of best)"
+     ],
+     "cite": "[Q397, p.203]",
+     "found_for": []
+    },
+    {
+     "ref_id": "q134",
+     "kind": "qa",
+     "label": "Q134",
+     "num": 134,
+     "title": null,
+     "question": "Swami, How must a Bhakta pine for God's direct experience?",
+     "standalone_question": null,
+     "text": "\"Gajendra (king of elephants) pleaded to God loudly 'Rama! Neela Megha Shyama! I heard that whoever calls you wholeheartedly you come and help them overcome their afflictions. I heard the Pandits who read the Shastras, Puranas that your vow, your commitment, your goal is to overcome the difficulties of helpless. Except you, there is none else who can save me'. God came running and saved the Gajendra from the jaws of a crocodile as stated in Bhagavatam. When Draupadi was about to be disrobed publicly, she pleaded 'Krishna! Yadu Kula Bhushana! save me from disgrace'. God saved her from disgrace. Although, Vibhishan belonged to the enemy clan, when he sought your refuge, you gave him protection with your varada hasta (boon granting palm). With this confidence this servant of yours is calling you. I am awaiting you with great desire that you will certainly come, and grant darshan (vision) to this destitute. I woke up to the crowing of a hen. Had a dream. You said in the dream that you are coming. I thought that since this is an early morning dream it will come true, and that i am blessed. I bathed. I lit a lamp for God, remembered your name. I brought your picture into my eyes. You were brilliantly lit. Rama ! I sat at the door step awaiting your coming. Sun moved to mid-day position. You did not come. As i was awaiting you, sun set in the west. I have strong confidence that you will come, give me your darshan. Evening came. Became dark. New Moon darkness (amavasya) surrounded. As a human my eyes could not see anything clearly in the darkness. You must have come. In this darkness, everything is vague. Hence i am not able to see you. You came. That is certain. No room for another word. That is why, I am all eyes trying to see you. You were not visible to my eyes. Yes, not visible. How can you be visible? You are dark. To accompany that, this pitch darkness. Rama! In that dark color there is brilliant shine. You can shine and give sakshatkar (direct appearance) to my eyes. It is late night. Wont you show pity on this servant, Rama! ok, a thief does not have pity? does not. You are the thief who stole the hearts of devotees. You must have come. I have that confidence. You are a thief! Since you are thief you being careful that the house residents, neighbors could be awake. Is that why you are delaying? Are you peeping from your hiding? I opened my eyes wide and looking for you. Thinking that my eyelids could be drooping, looking for you wide eyed. Ayyo Rama! just heard the noise of door closing. You are leaving. Why this awful sleep must come now? Ocean of mercy Ramachandra is coming to give darshan, instead of keeping awake i fell asleep. It is my misfortune, what else can it be? Thats it Rama! That's it. How can you be visible to this destitute .... sleeping destitute? Pitch darkness is all around, and you are dark. Above that you are a thief. Here i am, a destitute, asleep. Forgot my duty and fell asleep when i am supposed to be awake. That is why i am a destitute. Either you delayed or you are hiding ... either way, i am unable to see you. Could not touch your feet. One thing Rama! You hid. That is your will. Can you hide your name? Cannot. I will get hold of your name tightly. I will place it on my tongue. Rama ! Rama ! Rama ! i will keep on chanting. Can you take your name away from my tongue? I will keep chanting your name. Keep doing Japa. With chanting your name it is said that mountain high sins get destroyed, attain liberation. Whatever, Is bliss of Moksha more savory than delicious name of yours, and chanting your name? Tell me. I know you cannot say because you are trying to pull us out of the disease called Tamasic sleep. Tamas guna in a person is self feeding and destroys them completely.\" This episode is an example.",
+     "session": "2016-10-23T10:00",
+     "pdf_page": 79,
+     "topics": [
+      "Bhakti/ Bhakta"
+     ],
+     "score": 0.28004639549605936,
+     "source": "vector+bm25",
+     "reasons": [
+      "reranked: relevance 0.10",
+      "vector match 0.649",
+      "keyword match (BM25 6.9, 100% of best)"
+     ],
+     "cite": "[Q134, p.79]",
+     "found_for": []
+    },
+    {
+     "ref_id": "q272",
+     "kind": "qa",
+     "label": "Q272",
+     "num": 272,
+     "title": null,
+     "question": "Swami, What is Mithya (Illusion) ?",
+     "standalone_question": null,
+     "text": "One child asked 'mother, tell me a story'. Mother said 'ok. i will tell you a story' and told him the following story!\n\n\"Three princes were living in a non-existent city. They were courageous and righteous. Out of those two are not born yet, third one has not reached mother's womb. To earn some merit with some good thoughts, they started on a journey. On the way, they saw fruit trees hanging in the air. They cut varieties of tasty fruits from them, and they ate. As they traveled, on the way they saw three rives filled with waves. In those, two of the rivers did not have a drop of water. Third river was all dried out. Those princes swam and bathed in the river that is dried out. They drank the delicious water from those rivers to their content. After that they reached the city that does not exist. There people were happily chatting with each other. Those people in the city saw three very beautiful palaces. Two of them were not built yet. Third one does not have walls and pillars. They entered into the third palace, and acquired three golden dishes. Two of them were broken. Third one was in pieces. They took the third dish and poured 100 fistfuls of rice in it. It was less than 100 fistfuls. They cooked the rice in the dish, and served many Brahmins. Those Brahmins did not have mouths. Yet they were gluttons. After those Brahmins ate, princes ate the rest. After that princes went out hunting, and in many ways they spent happily playing sports, like that they continued to live in that city which is not built yet.\"\n\nThe child listened to the story told by mother intently. The child did not see any irregularities in the story. As far as he was concerned the story his mother told, he viewed it as something happened actually. Similarly those who did not attain Jnana, they view this world as real. They cannot comprehend that this world is mithya. This is dependent on the activities and affairs of the mind. When mind is actively working, world flourishes/shines, otherwise not. Even though Paramatma is pure consciousness, in its drushti (vision) there is no existence (asthitvam).",
+     "session": "2017-01-16",
+     "pdf_page": 109,
+     "topics": [
+      "Spiritual Vidya",
+      "Moral Stories"
+     ],
+     "score": 0.19811249533432537,
+     "source": "vector+bm25+graph",
+     "reasons": [
+      "reranked: relevance 0.00",
+      "vector match 0.609",
+      "keyword match (BM25 5.8, 84% of best)",
+      "same index topic 'Spiritual Vidya' as Q327",
+      "same index topic 'Moral Stories' as Q327",
+      "same index topic 'Moral Stories' as Q404",
+      "same index topic 'Spiritual Vidya' as Q323"
+     ],
+     "cite": "[Q272, p.109]",
+     "found_for": []
+    },
+    {
+     "ref_id": "q327",
+     "kind": "qa",
+     "label": "Q327",
+     "num": 327,
+     "title": null,
+     "question": "Swami, Like to know the story of Jada Bharat ?",
+     "standalone_question": null,
+     "text": "In the last moment whatever vishaya man thinks about, his next life is in accordance to that thought. Sri Krishna said it in Gita also. In that manner, a king named Bharat at the time of death thought about a deer, got born as baby deer which you must have read in Bhagavat. In order for a person to become great, foot steps of great people is necessary. With their personal relationship, one develops significantly. Bad company that brings about degradation does not need any personal relationship. Even indirect shadow of theirs is enough for a man's downfall. A sadhak who is totally immersed in constant search for God, in that divine intoxication becomes blind, mute, and deaf. Becomes like a drunkard. When someone wishes him, he does not respond. Lives in a world of his own. He takes complete shelter in silence. Maharaj Rishab had 100 sons. Eldest son was Bharat. He became King succeeding his father. Bharat followed Dharma and in his rule the people of the kingdom followed Dharma. During the rule of Bharat, who ruled pleasingly, people were full of peace and happiness. Bharat after deciding to become a renunciate (Vanaprasth ashram), turned over the responsibility of ruling to his sons, stayed in Pulaha ashram and did tapas. One day in early morning after bathing sat on the shore of the river and was doing meditation. A deer came to drink water at the river. At that time a terrible roar of a lion was heard. Deer got terrified and started jumping helter-skelter in fear. In that scary state deer which was pregnant gave birth, the baby deer fell into the river, and the mother passed away. Bharat saw this sight and compassion overflowed in him. He took the baby deer into his hands, took it to his ashram, started raising it very dearly. As he was raising it, he developed an increasing inseparable relationship with it. Demonstrating love is not wrong. But, worldly love associated with relationships has some limitations. As he sat, stood, walked, ate, drank, his mental space was occupied by the memories of the deer. He had feelings for it like his own child. None can escape death. Last moments arrived to Bharat also. At the time of death he worried about the future of the deer. Memories of the baby deer ruled his mind. Moved him. At that time what memory touches the man's mind, his next birth is in accordance to it. Bharat took the birth as a deer. Bharat born as deer used to have prior life's memory. Strength of the vasanas being powerful, he did not mix with other deer, made effort to stay detached and without vasanas. Used to graze just enough grass to survive, without getting friendly with other deer, used to spend its time in the vicinity of sages who were meditating. It made all kinds of efforts not to fall into the slavery of worldly vasanas. Old age arrived. Moment of death came. Bharat as the deer went near the shore of the river. Stepped into the river up to its neck, doing Japa of God's name took the last dip and left its body. This time he got the much elevated human birth. He was born in a Brahmin family. But, this time he stayed looking like a fool, unintelligent, and Jada (inert or lazy). Hence he is known as Jada Bharat! Jada Bharat was leading an inferior life. Did not have discrimination toward his eating, and unaware of what he wore. He lived as a keeper of animals, and protecting crops from birds. In that vicinity there was a rich man. He needed a young man for sacrificing his ritualistic Yajna. What else? It was decided by them that Jada Bharat is suitable for it. To sacrifice him to divine mother all arrangements were made. Unimaginably the executioners hands got froze. Divine mother graced. He was saved. In that life Jada Bharat was a Maha Jnani in his inner self. Did not care for his body, eating whatever was given to him, doing any work given to him, in the end he was ready to get sacrificed but did not object. Even when divine mother saved him, he stayed as Jada (inert). Body succumbs to natural worldly enticements. Gives in to hot and cold. In the end body turns into dirt. Advaita is the ultimate Truth. Probable indirect message of Jada Bharat's life is that the real truth is comprehended when one is bathed in the dust from the feet of saints and sages immersed in God. This truth is handed to the world by Jada Bharat as a Brahma Jnani. In the presence of Sat Purush by engaging in meritorious (punya) activities, man can destroy vasanas from many past lives. Strength of vasanas (vasana balam) commands and makes one dance. A sadhak must contemplate on a way to come out of the trap of vasanas. I shared the Jada Bharat episode to show that it is not impossible to come out of the past vasanas, and can gain freedom from the results of bad actions.",
+     "session": "2018-02-08T18:50",
+     "pdf_page": 138,
+     "topics": [
+      "Spiritual Vidya",
+      "Moral Stories"
+     ],
+     "score": 0.19338150709725235,
+     "source": "vector+bm25+graph",
+     "reasons": [
+      "reranked: relevance 0.00",
+      "vector match 0.612",
+      "keyword match (BM25 3.1, 45% of best)",
+      "same index topic 'Spiritual Vidya' as Q272",
+      "same index topic 'Moral Stories' as Q272",
+      "same index topic 'Moral Stories' as Q404",
+      "same index topic 'Spiritual Vidya' as Q323"
+     ],
+     "cite": "[Q327, p.138]",
+     "found_for": []
+    },
+    {
+     "ref_id": "q341",
+     "kind": "qa",
+     "label": "Q341",
+     "num": 341,
+     "title": null,
+     "question": "Swami, Please let us know about the third sadhana path \"To have Ananya Bhakti for God\"?",
+     "standalone_question": null,
+     "text": "Attraction towards God is Bhakti. A state where one is unable to be without God constantly, is true Bhakti. Unable to let go of these worldly objects, vishaya, pleasures/ enjoyments, if always thinking and keep struggling for them, then they have to fall into this birth-death wheel of samsara, and get stuck in it. For removal of these bondages, one needs to have liking/ attraction (preeti) for Paramatma only, and no liking or attraction for worldly vishaya and pleasures at all. That is real Bhakti. No asakti (strong interest) in anya (other) vishaya, and keen interest in only Paramatma, that is Ananya (none other) Bhakti. But, you all are Bhaktas of world. Devotees of pleasures, joys. Devotees of money, wealth. Devotees of either wife or husband. Devotees of name and fame. May be one in 10 million (crore) have devotion only for God? You have an 1/2 hr or an hour of devotion for God, rest of the time slaves to worldly vishaya, you are doing namesake puja of Shiva but actually it is Shava (corpse) puja. That is why he lets us know again and again. \"To reach me, you have to become my devotee\". That devotion needs to be Ananya devotion. You need to cry out loud like Gajendra did \"Other than you, do not know any other, forgive me, heed this destitute, O Eswara save me O protector\". That is, Bhakti devotion. Bhakta is one who never separates from God. Without Vibhakti (separation) is Bhakti. \"tat chintanam, tat kathanam, anyonyam tat prabodhanam\" as said here, Bhakta is one who discusses about God, daily becomes one with God, contemplates about him, speaks about him only, listens about him, and is together with him. Only one who has this kind of power, they can know him, they can reach him. God means Paramatma chaitanya (consciousness) that is pervading this body from top to bottom. Becoming one with that chaitnaya, Atma chaitanya, is Bhakti. \"Swa-swarupaaya sandhanam Bhakti-abhideeyathe\" means, you becoming one with your real self i.e. staying with the feeling \"I am\" is Bhakti.",
+     "session": "2018-02-17T17:30",
+     "pdf_page": 150,
+     "topics": [
+      "Sadhana"
+     ],
+     "score": 0.1904109059185632,
+     "source": "bm25",
+     "reasons": [
+      "reranked: relevance 0.02",
+      "keyword match (BM25 4.4, 64% of best)"
+     ],
+     "cite": "[Q341, p.150]",
+     "found_for": []
+    },
+    {
+     "ref_id": "q404",
+     "kind": "qa",
+     "label": "Q404",
+     "num": 404,
+     "title": null,
+     "question": "Swami, what is the cause of sukha dukham (happiness-suffering) ?",
+     "standalone_question": null,
+     "text": "Birth, Death, the fuss that occurs between birth and death is life. Life is a collection of happiness-misery, victory-defeat, joy-suffering, mirth-sadness, hope-despair, health-ill health....like this many dual feelings, mutually contradicting experiences. Life is woven with house of cards of highs and lows, rising and receding. Naturally man always seeks happiness. But the doubt is , is he able to get it?. Wherever he sees he is surrounded with difficulties, sufferings, worries, agonies, heartaches, wailing, then he has the doubt of, is happiness a mirage?. In fact there are not impractical amount of inconveniences in life. You thinking that they are yours and clutching on to them tightly is the mistake. For this i will tell you a small story. It was burning hot summer. In a forest upon a tree in a nest made from sticks, a crow while resting said to its baby like this. \"my little child! Sunny days are raining hot coals. Entire bird clan is suffering due to lack of water. When you are very thirsty, you need to acquire water cleverly. Listen carefully to the story i will tell you. This is the story my grandfather told me. Among our ancestors there was an intelligent scientist. One summer afternoon he felt very thirsty. There was not even a handful of water available. After searching for a while found some water at the bottom of a pot. By sitting on the rim of the pot, no matter how much he bend forward he could not reach the water. He thought about what to do. Nearby he saw small pebbles. He picked them up with his beak and threw them into the pot. Thats it! water rose to top. Then he drank the water to his content and quenched his thirst. See! If there is a clever way out, danger is avoided. When needed follow that method!\" Child grasped what mother taught him well. One evening the baby crow returned back to the nest thirsty, and was debilitated. Mother crow gave the water she saved to the baby and quenched the thirst. After recovering a bit, baby crow said \"mother! In the afternoon i traveled far in search of food. Got very thirsty. Just as you said in the story, i found a pot with a little water in it. I thought of drinking that. My mouth could not reach it. Saw stone chips nearby. I put those in the pot. Water did not rise, whatever water was there those chips absorbed it! I thought your story is wrong.\" Mother crow felt bad, and took the baby crow to the grandfather perched on a higher branch and said \"Grand father! What our ancestors said cannot be wrong. Can you tell me why it happened this way?\" Grand father said \"Daughter! We cannot find fault in anyone. Stone chips due to getting dry by the Sun, they absorbed the water. That is why, instead of chips one needs to put in stones. Then they won't absorb water.\" Next day evening the baby crow came back depressed. \"Mother! Today i worked hard to put in stones in the pot. But the water did not come up. Even after filling half the pot with stones, only stones were visible but no water\" said the baby crow. Immediately both went to grandfather and described what happened. He said \"when water is very little in the pot there is no use putting stones. Whatever little water is there fills the gaps between the stones and it will not come up. Whatever the solid volume of the stones is, that much volume of water rises up. If you can reach it you can drink it. In that manner the jewel of our species, scientist crow must have drank the water.\" Hearing that the baby crow felt it gained a lot of intelligence. Touched the feet of grandfather crow and went into the forest. It perked up with the knowledge gained and proceeded like a Maharshi. What did you understand from this? Everyday when you refer to yourself while speaking you keep saying 'I', 'I'. But, you don't know what that 'I' is. You desire for liberation in this life. But don't know what liberation is. You say everyone is Atma swarupa. But, don't know the address of Atma. Then to know what must you do? Just the way baby crow got to know truth from grandfather crow, you must take shelter in an Atma Jnani who experientially knows above things. Serve him with humility. Must wait patiently. In the end get answers to them from him. You must know them experientially. In this sadhana you will come across many doubts, obstacles. Like baby crow earned Jnana from grand father crow, you must become knowers of Jnana through your Sadguru. For gaining Jnana, humility is very necessary. Without that any knowledge (vidya) is of no use.",
+     "session": "2018-03-26T10:25",
+     "pdf_page": 213,
+     "topics": [
+      "Moral Stories"
+     ],
+     "score": 0.19023482096945799,
+     "source": "vector+bm25",
+     "reasons": [
+      "reranked: relevance 0.00",
+      "vector match 0.598",
+      "keyword match (BM25 5.0, 72% of best)"
+     ],
+     "cite": "[Q404, p.213]",
+     "found_for": []
+    },
+    {
+     "ref_id": "q323",
+     "kind": "qa",
+     "label": "Q323",
+     "num": 323,
+     "title": null,
+     "question": "Swami, How should the past be?",
+     "standalone_question": null,
+     "text": "Jiva arrives and exits this world. Likewise, the wheel of happiness/ suffering, win/ lose, desire/ disappointment, is ceaselessly going around. If past and future are thought like this, then what about present? To not repeat the mistakes done in the past means, is your past a list of your mistakes and sufferings? Make a little effort to search answers to these questions. Many people say \"Gatam Gataha\" (past is past). When do they say that? Getting depressed about mistakes made in the past; dreading in the present about past suffering; sacrificing todays present; inviting despair, depression into the future resulting in loss of self confidence; and inviting a feeling of inferiority complex with open arms. Many people talk about past with pride. When? A cause for celebration in the present for overcoming many tests with self control and facing them with patience like severe exertion done in the past; dedication; firm resolution; sadhana; spiritual austerities; effort due to which great successes showed up in their account; their resolution completed 30, 40 years; executing per plan, attaining, handing to the humanity a superior thing i.e. a rare occasion where one faced many ups and downs. Therefore, that past kept safe many of the sweet memories, and today it keeps removing a layer of curtain at a time and comes into the open, how can it not?. Gatam (past) is not counting the mistakes of the past. What weakness one succumbed to and made the mistake, one needs to firmly resolve to overcome that weakness. Not only that, one must practice steadfastness for firmly implementing it. Like a parrot, keep on saying the same thing, again and again, and yet continue to lead a life with faults, then why celebrate? When practice in the present is praise worthy, then past glory has value. Otherwise like the saying \"My grandparents drank Ghee with their palms, you can know that by smelling our mouths\". That is, tamarind tree died but its sourness hangs on! To hand splendors of the past into the future, present must do its share of effort, entire effort! Your past should not turn into a pain to other people. Because many old people keep saying \"In our times we used to be like this, like that\" again and again without looking at the timing or occasion, testing the patience of listeners, then they will have to face and swallow the bitter pill that listeners are not giving value either to their experience or to their gray hair. Listeners themselves need to recognize your past and praise it. But this opportunity must be given to them, isn't it? From perspective of spirituality, Jnana of that time is elegant/ exquisite. It is ever new. Not only past and present but practicable in future also. Ancient stories do not have expiry date. Ramayan, Mahabharat, Bhagavad Gita are not merely fictional stories. They are auspicious pots full of nectarine teachings. Bhagavad Gita gives a practical plan that is usable for aeons and aeons (Yugas). It is an invaluable treasure to humanity that never diminishes. It is an invaluable treasure of Jnana of unique importance that we all should be proud of!",
+     "session": "2018-02-05T18:10",
+     "pdf_page": 134,
+     "topics": [
+      "Spiritual Vidya"
+     ],
+     "score": 0.18825055643923624,
+     "source": "vector+bm25",
+     "reasons": [
+      "reranked: relevance 0.00",
+      "vector match 0.585",
+      "keyword match (BM25 5.9, 85% of best)"
+     ],
+     "cite": "[Q323, p.134]",
+     "found_for": []
+    },
+    {
+     "ref_id": "q439",
+     "kind": "qa",
+     "label": "Q439",
+     "num": 439,
+     "title": null,
+     "question": "How to understand what Swami used to say 'you do my work, I will do your work\"?",
+     "standalone_question": null,
+     "text": "Once Krishna and Arjun were walking down the streets of Dwaraka. They saw a beggar along the way. Arjun felt pity for him and to get rid of his poverty gave him a bag full of gold coins. Beggar was taking it home with delight when on the way a thief threatened him with a knife and stole his bag. Again that poor brahmin became a beggar, started begging on the streets. Again on another day Arjun saw him and got surprised, this time gave him an invaluable diamond and told him to live happily. That beggar took it home carefully this time, hid it in an old pot in the corner of the room and went to sleep. Morning came. Looked around, but did not see his wife. Not only that, the pot was not there too. He ran up to the river bank. Saw his wife and saw the pot in her hand and breathed a sigh of relief. He put the pot down and looked, the diamond was not there. When the pot was bent to dip in the water the diamond slipped out of the pot. He agonized a lot about his bad luck, again he turned into a beggar and went onto the streets. Again Krishna Arjuna found out about him. Arjun said to Krishna \"There is no use helping him, brother-in-law! He looks like an extremely unlucky person\". \"No Arjun, lets see what will happen this time\" saying so Krishna gave him two gold coins. Brahmin thought \"these two gold coins are not going to alter my destiny, it is all my foolishness\". On the way he saw a fish in a net of fisherman which was flapping for survival. His heart melted. \"two coins given to me by Krishna is not going to change my destiny. Poor thing, a mute being, let me save its life\" thinking so he gave the two coins to the fisherman and took the fish home and put it in a vessel with water in it. His wife looked at the fish and said \"Oh no. There is something stuck in its mouth and hence it is flapping\" and called her husband. Both of them opened the mouth of the fish and took out what was stuck in there and were stunned. It is the diamond that slipped out of the pot into the river. They were overwhelmed with happiness and shouted out loud \"found it, found it. I got it in my hand.\" At that moment a thief entering the house of that brahmin got perplexed. He thought 'In the past he robbed him on the road and stole gold coins. Now seeing me he recognized and said found it loudly' and started shivering. He came to the brahmin and begged \"I will prostrate to you, take back your gold coins. Don't take me to police\". Now it was the turn of the brahmin couple to get stunned. Two valuable things they lost have come back to them. He went running to Arjun and expressed his gratitude. Arjun asked \"Krishna! I gave him invaluable gold coins and diamond but that did not change his destiny. But, the two coins you gave have made him turn the corner in his life. How is that possible?\" \"Arjun! When he had gold and diamond he only thought of himself and his needs only. When he had only two coins he thought of other beings good-bad, illnesses, difficulties-happiness. In fact that is the job of God. He shared in that. That is why, i shared his troubles\" said Krishna.",
+     "session": "2018-04-21T10:20",
+     "pdf_page": 256,
+     "topics": [
+      "Karma Yoga",
+      "Moral Stories"
+     ],
+     "score": 0.18608142686198373,
+     "source": "vector+graph",
+     "reasons": [
+      "reranked: relevance 0.00",
+      "vector match 0.607",
+      "same index topic 'Moral Stories' as Q272",
+      "same index topic 'Moral Stories' as Q327"
+     ],
+     "cite": "[Q439, p.256]",
+     "found_for": []
+    }
+   ],
+   "parts": [
+    {
+     "question": "Explain about gajendras story",
+     "refs": [
+      "q397",
+      "q134",
+      "q272",
+      "q327",
+      "q341",
+      "q404",
+      "q323",
+      "q439"
+     ],
+     "draft": null,
+     "model": null,
+     "error": "no model answered"
+    }
+   ],
+   "error": "The selected model did not answer right now (rate limit, timeout or unavailable). Wait a minute and try again, or pick another model in Settings.\n\n- Explain about gajendras story: no model answered"
+  }
+ ]
+}

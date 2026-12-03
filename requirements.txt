@@ -1,0 +1,16 @@
+pypdf>=5.0
+pdfplumber
+numpy
+torch
+sentence-transformers
+faiss-cpu
+rank-bm25
+FlagEmbedding
+chromadb
+networkx
+openai
+python-dotenv
+streamlit
+ragas>=0.2.15,<0.3
+langchain-openai
+langchain-community<0.4

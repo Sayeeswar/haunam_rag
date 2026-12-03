@@ -1,0 +1,912 @@
+{
+ "manas": {
+  "name": "Manas (mind)",
+  "type": "concept",
+  "documents": 264,
+  "mentions": 853,
+  "in_questions": 49
+ },
+ "god": {
+  "name": "God",
+  "type": "concept",
+  "documents": 213,
+  "mentions": 949,
+  "in_questions": 33
+ },
+ "deha": {
+  "name": "Body (deha)",
+  "type": "concept",
+  "documents": 179,
+  "mentions": 491,
+  "in_questions": 20
+ },
+ "atma": {
+  "name": "Atma",
+  "type": "concept",
+  "documents": 175,
+  "mentions": 638,
+  "in_questions": 22
+ },
+ "sankalpa": {
+  "name": "Sankalpa (thought)",
+  "type": "concept",
+  "documents": 122,
+  "mentions": 269,
+  "in_questions": 2
+ },
+ "sukha_dukha": {
+  "name": "Sukha-dukha (pleasure and pain)",
+  "type": "concept",
+  "documents": 117,
+  "mentions": 305,
+  "in_questions": 13
+ },
+ "kama": {
+  "name": "Kama (desire)",
+  "type": "concept",
+  "documents": 108,
+  "mentions": 241,
+  "in_questions": 4
+ },
+ "sadhana": {
+  "name": "Sadhana (spiritual practice)",
+  "type": "practice",
+  "documents": 105,
+  "mentions": 262,
+  "in_questions": 25
+ },
+ "sathya": {
+  "name": "Sathya (truth)",
+  "type": "concept",
+  "documents": 93,
+  "mentions": 172,
+  "in_questions": 3
+ },
+ "buddhi": {
+  "name": "Buddhi (intellect)",
+  "type": "concept",
+  "documents": 91,
+  "mentions": 181,
+  "in_questions": 18
+ },
+ "jnana": {
+  "name": "Jnana (knowledge)",
+  "type": "concept",
+  "documents": 89,
+  "mentions": 209,
+  "in_questions": 7
+ },
+ "chaitanya": {
+  "name": "Chaitanya (consciousness)",
+  "type": "concept",
+  "documents": 82,
+  "mentions": 175,
+  "in_questions": 4
+ },
+ "shanti": {
+  "name": "Shanti (peace)",
+  "type": "concept",
+  "documents": 81,
+  "mentions": 253,
+  "in_questions": 7
+ },
+ "karma": {
+  "name": "Karma",
+  "type": "concept",
+  "documents": 76,
+  "mentions": 245,
+  "in_questions": 13
+ },
+ "ahamkar": {
+  "name": "Ahamkar (ego)",
+  "type": "concept",
+  "documents": 73,
+  "mentions": 171,
+  "in_questions": 8
+ },
+ "jiva": {
+  "name": "Jiva",
+  "type": "concept",
+  "documents": 71,
+  "mentions": 139,
+  "in_questions": 7
+ },
+ "guru": {
+  "name": "Guru",
+  "type": "person",
+  "documents": 71,
+  "mentions": 349,
+  "in_questions": 13
+ },
+ "bhakti": {
+  "name": "Bhakti (devotion)",
+  "type": "practice",
+  "documents": 69,
+  "mentions": 286,
+  "in_questions": 12
+ },
+ "paramatma": {
+  "name": "Paramatma",
+  "type": "concept",
+  "documents": 62,
+  "mentions": 163,
+  "in_questions": 3
+ },
+ "maya": {
+  "name": "Maya (illusion)",
+  "type": "concept",
+  "documents": 62,
+  "mentions": 139,
+  "in_questions": 8
+ },
+ "indriyas": {
+  "name": "Indriyas (senses)",
+  "type": "concept",
+  "documents": 61,
+  "mentions": 152,
+  "in_questions": 7
+ },
+ "swarupa": {
+  "name": "Swarupa (real form)",
+  "type": "concept",
+  "documents": 60,
+  "mentions": 107,
+  "in_questions": 9
+ },
+ "swadhyaya": {
+  "name": "Swadhyaya (study)",
+  "type": "practice",
+  "documents": 60,
+  "mentions": 116,
+  "in_questions": 5
+ },
+ "ananda": {
+  "name": "Ananda (bliss)",
+  "type": "concept",
+  "documents": 60,
+  "mentions": 160,
+  "in_questions": 5
+ },
+ "human_birth": {
+  "name": "Human birth",
+  "type": "concept",
+  "documents": 60,
+  "mentions": 92,
+  "in_questions": 11
+ },
+ "viswas": {
+  "name": "Viswas (faith)",
+  "type": "practice",
+  "documents": 56,
+  "mentions": 117,
+  "in_questions": 1
+ },
+ "moksha": {
+  "name": "Moksha (liberation)",
+  "type": "concept",
+  "documents": 54,
+  "mentions": 132,
+  "in_questions": 3
+ },
+ "grace": {
+  "name": "Grace (anugraha)",
+  "type": "concept",
+  "documents": 53,
+  "mentions": 115,
+  "in_questions": 4
+ },
+ "death": {
+  "name": "Death",
+  "type": "concept",
+  "documents": 51,
+  "mentions": 83,
+  "in_questions": 1
+ },
+ "sadhak": {
+  "name": "Sadhak (aspirant)",
+  "type": "person",
+  "documents": 51,
+  "mentions": 88,
+  "in_questions": 10
+ },
+ "dhyana": {
+  "name": "Dhyana (meditation)",
+  "type": "practice",
+  "documents": 50,
+  "mentions": 128,
+  "in_questions": 2
+ },
+ "love": {
+  "name": "Prema (love)",
+  "type": "concept",
+  "documents": 50,
+  "mentions": 115,
+  "in_questions": 1
+ },
+ "viveka": {
+  "name": "Viveka (discrimination)",
+  "type": "practice",
+  "documents": 49,
+  "mentions": 63,
+  "in_questions": 1
+ },
+ "dharma": {
+  "name": "Dharma",
+  "type": "concept",
+  "documents": 47,
+  "mentions": 114,
+  "in_questions": 8
+ },
+ "ashanti": {
+  "name": "Ashanti (restlessness)",
+  "type": "concept",
+  "documents": 47,
+  "mentions": 75,
+  "in_questions": 7
+ },
+ "puja": {
+  "name": "Puja (worship)",
+  "type": "practice",
+  "documents": 46,
+  "mentions": 89,
+  "in_questions": 1
+ },
+ "vishaya": {
+  "name": "Vishaya (sense objects)",
+  "type": "concept",
+  "documents": 45,
+  "mentions": 68,
+  "in_questions": 3
+ },
+ "asakti": {
+  "name": "Asakti (attachment)",
+  "type": "concept",
+  "documents": 44,
+  "mentions": 65,
+  "in_questions": 7
+ },
+ "ajnana": {
+  "name": "Ajnana (ignorance)",
+  "type": "concept",
+  "documents": 42,
+  "mentions": 87,
+  "in_questions": 4
+ },
+ "atma_sakshatkar": {
+  "name": "Atma sakshatkar (Self-realization)",
+  "type": "concept",
+  "documents": 41,
+  "mentions": 80,
+  "in_questions": 5
+ },
+ "jnani": {
+  "name": "Jnani (realized sage)",
+  "type": "person",
+  "documents": 39,
+  "mentions": 126,
+  "in_questions": 8
+ },
+ "prana": {
+  "name": "Prana (life force)",
+  "type": "concept",
+  "documents": 39,
+  "mentions": 107,
+  "in_questions": 9
+ },
+ "brahman": {
+  "name": "Brahman",
+  "type": "concept",
+  "documents": 36,
+  "mentions": 54,
+  "in_questions": 1
+ },
+ "gunas": {
+  "name": "Gunas",
+  "type": "concept",
+  "documents": 36,
+  "mentions": 47,
+  "in_questions": 3
+ },
+ "bandha": {
+  "name": "Bandha (bondage)",
+  "type": "concept",
+  "documents": 36,
+  "mentions": 55,
+  "in_questions": 1
+ },
+ "atma_jnana": {
+  "name": "Atma Jnana (Self-knowledge)",
+  "type": "concept",
+  "documents": 34,
+  "mentions": 73,
+  "in_questions": 15
+ },
+ "tatva": {
+  "name": "Tatva (principle)",
+  "type": "concept",
+  "documents": 33,
+  "mentions": 43,
+  "in_questions": 4
+ },
+ "vasanas": {
+  "name": "Vasanas (latent tendencies)",
+  "type": "concept",
+  "documents": 33,
+  "mentions": 61,
+  "in_questions": 1
+ },
+ "mithya": {
+  "name": "Mithya (unreal)",
+  "type": "concept",
+  "documents": 33,
+  "mentions": 69,
+  "in_questions": 4
+ },
+ "hanuman": {
+  "name": "Hanuman (Anjaneya)",
+  "type": "person",
+  "documents": 33,
+  "mentions": 54,
+  "in_questions": 0
+ },
+ "punya_papa": {
+  "name": "Punya and papa (merit and sin)",
+  "type": "concept",
+  "documents": 32,
+  "mentions": 93,
+  "in_questions": 3
+ },
+ "nama_smarana": {
+  "name": "Nama smarana (chanting the name)",
+  "type": "practice",
+  "documents": 32,
+  "mentions": 65,
+  "in_questions": 0
+ },
+ "jagat": {
+  "name": "Jagat (the world)",
+  "type": "concept",
+  "documents": 31,
+  "mentions": 50,
+  "in_questions": 3
+ },
+ "krodha": {
+  "name": "Krodha (anger)",
+  "type": "concept",
+  "documents": 30,
+  "mentions": 63,
+  "in_questions": 1
+ },
+ "yoga": {
+  "name": "Yoga",
+  "type": "practice",
+  "documents": 30,
+  "mentions": 67,
+  "in_questions": 3
+ },
+ "poornatva": {
+  "name": "Poornatva (completeness)",
+  "type": "concept",
+  "documents": 29,
+  "mentions": 67,
+  "in_questions": 4
+ },
+ "vairagya": {
+  "name": "Vairagya (detachment)",
+  "type": "practice",
+  "documents": 28,
+  "mentions": 76,
+  "in_questions": 2
+ },
+ "tapas": {
+  "name": "Tapas (austerity)",
+  "type": "practice",
+  "documents": 27,
+  "mentions": 55,
+  "in_questions": 0
+ },
+ "aham": {
+  "name": "Aham ('I')",
+  "type": "concept",
+  "documents": 25,
+  "mentions": 42,
+  "in_questions": 2
+ },
+ "samsara": {
+  "name": "Samsara (worldly life)",
+  "type": "concept",
+  "documents": 25,
+  "mentions": 45,
+  "in_questions": 4
+ },
+ "sharanagati": {
+  "name": "Sharanagati (surrender)",
+  "type": "practice",
+  "documents": 24,
+  "mentions": 67,
+  "in_questions": 2
+ },
+ "seva": {
+  "name": "Seva (selfless service)",
+  "type": "practice",
+  "documents": 24,
+  "mentions": 67,
+  "in_questions": 3
+ },
+ "dwandwa": {
+  "name": "Dwandwa (duality)",
+  "type": "concept",
+  "documents": 23,
+  "mentions": 47,
+  "in_questions": 5
+ },
+ "avasthas": {
+  "name": "Three states (waking, dream, deep sleep)",
+  "type": "concept",
+  "documents": 23,
+  "mentions": 67,
+  "in_questions": 0
+ },
+ "samskaras": {
+  "name": "Samskaras (impressions)",
+  "type": "concept",
+  "documents": 22,
+  "mentions": 47,
+  "in_questions": 3
+ },
+ "sthula_shareer": {
+  "name": "Gross body",
+  "type": "concept",
+  "documents": 21,
+  "mentions": 39,
+  "in_questions": 0
+ },
+ "mantra": {
+  "name": "Mantra",
+  "type": "practice",
+  "documents": 21,
+  "mentions": 44,
+  "in_questions": 0
+ },
+ "rama": {
+  "name": "Rama",
+  "type": "person",
+  "documents": 21,
+  "mentions": 60,
+  "in_questions": 1
+ },
+ "raga_dwesha": {
+  "name": "Raga-dwesha (likes and dislikes)",
+  "type": "concept",
+  "documents": 20,
+  "mentions": 54,
+  "in_questions": 4
+ },
+ "advaita": {
+  "name": "Advaita (non-duality)",
+  "type": "concept",
+  "documents": 20,
+  "mentions": 37,
+  "in_questions": 0
+ },
+ "karta": {
+  "name": "Karta (doer)",
+  "type": "concept",
+  "documents": 20,
+  "mentions": 33,
+  "in_questions": 1
+ },
+ "krishna": {
+  "name": "Krishna",
+  "type": "person",
+  "documents": 20,
+  "mentions": 98,
+  "in_questions": 0
+ },
+ "swabhava": {
+  "name": "Swabhava (nature)",
+  "type": "concept",
+  "documents": 19,
+  "mentions": 23,
+  "in_questions": 6
+ },
+ "tamas": {
+  "name": "Tamo guna",
+  "type": "concept",
+  "documents": 19,
+  "mentions": 30,
+  "in_questions": 2
+ },
+ "fear": {
+  "name": "Fear",
+  "type": "concept",
+  "documents": 19,
+  "mentions": 33,
+  "in_questions": 1
+ },
+ "abhiman": {
+  "name": "Deha abhiman (body identification)",
+  "type": "concept",
+  "documents": 18,
+  "mentions": 33,
+  "in_questions": 6
+ },
+ "yajna": {
+  "name": "Yajna (sacrifice)",
+  "type": "practice",
+  "documents": 18,
+  "mentions": 27,
+  "in_questions": 0
+ },
+ "mounam": {
+  "name": "Mounam (silence)",
+  "type": "practice",
+  "documents": 18,
+  "mentions": 94,
+  "in_questions": 4
+ },
+ "atma_vichara": {
+  "name": "Atma vichara (Self-enquiry)",
+  "type": "practice",
+  "documents": 17,
+  "mentions": 45,
+  "in_questions": 0
+ },
+ "ekagrata": {
+  "name": "Ekagrata (one-pointedness)",
+  "type": "practice",
+  "documents": 17,
+  "mentions": 30,
+  "in_questions": 1
+ },
+ "stitha_prajna": {
+  "name": "Stitha prajna (steady wisdom)",
+  "type": "concept",
+  "documents": 17,
+  "mentions": 32,
+  "in_questions": 2
+ },
+ "drushti": {
+  "name": "Drushti (vision)",
+  "type": "concept",
+  "documents": 17,
+  "mentions": 30,
+  "in_questions": 3
+ },
+ "sakshi": {
+  "name": "Sakshi (witness)",
+  "type": "concept",
+  "documents": 16,
+  "mentions": 28,
+  "in_questions": 1
+ },
+ "aham_vritti": {
+  "name": "Aham vritti ('I' thought)",
+  "type": "concept",
+  "documents": 16,
+  "mentions": 31,
+  "in_questions": 3
+ },
+ "prakriti": {
+  "name": "Prakriti (nature)",
+  "type": "concept",
+  "documents": 16,
+  "mentions": 34,
+  "in_questions": 1
+ },
+ "humility": {
+  "name": "Humility",
+  "type": "concept",
+  "documents": 16,
+  "mentions": 24,
+  "in_questions": 1
+ },
+ "mamakar": {
+  "name": "Mamakar (mine-ness)",
+  "type": "concept",
+  "documents": 15,
+  "mentions": 23,
+  "in_questions": 0
+ },
+ "antahkarana": {
+  "name": "Antah karana (inner instrument)",
+  "type": "concept",
+  "documents": 15,
+  "mentions": 40,
+  "in_questions": 6
+ },
+ "samadhi": {
+  "name": "Samadhi",
+  "type": "concept",
+  "documents": 15,
+  "mentions": 24,
+  "in_questions": 1
+ },
+ "shoonya": {
+  "name": "Shoonya (void)",
+  "type": "concept",
+  "documents": 14,
+  "mentions": 41,
+  "in_questions": 1
+ },
+ "rajas": {
+  "name": "Rajo guna",
+  "type": "concept",
+  "documents": 13,
+  "mentions": 22,
+  "in_questions": 1
+ },
+ "shraddha": {
+  "name": "Shraddha (faith, diligence)",
+  "type": "practice",
+  "documents": 13,
+  "mentions": 16,
+  "in_questions": 1
+ },
+ "darshan": {
+  "name": "Darshan",
+  "type": "concept",
+  "documents": 13,
+  "mentions": 25,
+  "in_questions": 0
+ },
+ "antaratma": {
+  "name": "Antaratma (conscience)",
+  "type": "concept",
+  "documents": 12,
+  "mentions": 45,
+  "in_questions": 4
+ },
+ "lobha": {
+  "name": "Lobha (greed)",
+  "type": "concept",
+  "documents": 12,
+  "mentions": 18,
+  "in_questions": 1
+ },
+ "karma_phala": {
+  "name": "Karma phala (fruits of action)",
+  "type": "concept",
+  "documents": 12,
+  "mentions": 21,
+  "in_questions": 1
+ },
+ "rebirth": {
+  "name": "Rebirth",
+  "type": "concept",
+  "documents": 12,
+  "mentions": 13,
+  "in_questions": 2
+ },
+ "shiva": {
+  "name": "Shiva",
+  "type": "person",
+  "documents": 12,
+  "mentions": 15,
+  "in_questions": 0
+ },
+ "tadatmyam": {
+  "name": "Tadatmyam (identification)",
+  "type": "concept",
+  "documents": 11,
+  "mentions": 15,
+  "in_questions": 0
+ },
+ "chitta": {
+  "name": "Chitta",
+  "type": "concept",
+  "documents": 11,
+  "mentions": 13,
+  "in_questions": 1
+ },
+ "sattva": {
+  "name": "Sattva guna",
+  "type": "concept",
+  "documents": 10,
+  "mentions": 17,
+  "in_questions": 2
+ },
+ "drushya": {
+  "name": "Drushya (the seen)",
+  "type": "concept",
+  "documents": 9,
+  "mentions": 13,
+  "in_questions": 0
+ },
+ "vritti": {
+  "name": "Vritti (mental modification)",
+  "type": "concept",
+  "documents": 9,
+  "mentions": 22,
+  "in_questions": 2
+ },
+ "indriya_nigraha": {
+  "name": "Indriya nigraha (sense control)",
+  "type": "practice",
+  "documents": 9,
+  "mentions": 18,
+  "in_questions": 4
+ },
+ "pancha_bhutas": {
+  "name": "Pancha bhutas (five elements)",
+  "type": "concept",
+  "documents": 9,
+  "mentions": 17,
+  "in_questions": 1
+ },
+ "sahaja_stithi": {
+  "name": "Sahaja stithi (natural state)",
+  "type": "concept",
+  "documents": 9,
+  "mentions": 14,
+  "in_questions": 1
+ },
+ "sai_baba": {
+  "name": "Sathya Sai Baba",
+  "type": "person",
+  "documents": 9,
+  "mentions": 12,
+  "in_questions": 0
+ },
+ "yugas": {
+  "name": "Yugas",
+  "type": "concept",
+  "documents": 9,
+  "mentions": 13,
+  "in_questions": 0
+ },
+ "sat_chit_ananda": {
+  "name": "Sat-Chit-Ananda",
+  "type": "concept",
+  "documents": 8,
+  "mentions": 12,
+  "in_questions": 2
+ },
+ "prajna": {
+  "name": "Prajna (wisdom)",
+  "type": "concept",
+  "documents": 8,
+  "mentions": 10,
+  "in_questions": 0
+ },
+ "sita": {
+  "name": "Sita",
+  "type": "person",
+  "documents": 8,
+  "mentions": 19,
+  "in_questions": 0
+ },
+ "drashta": {
+  "name": "Drashta (seer)",
+  "type": "concept",
+  "documents": 7,
+  "mentions": 15,
+  "in_questions": 4
+ },
+ "prarabda": {
+  "name": "Prarabda karma",
+  "type": "concept",
+  "documents": 7,
+  "mentions": 20,
+  "in_questions": 2
+ },
+ "narada": {
+  "name": "Narada",
+  "type": "person",
+  "documents": 7,
+  "mentions": 37,
+  "in_questions": 0
+ },
+ "ramayana": {
+  "name": "Ramayana",
+  "type": "concept",
+  "documents": 7,
+  "mentions": 16,
+  "in_questions": 2
+ },
+ "jivan_mukthi": {
+  "name": "Jivan mukthi (liberation while living)",
+  "type": "concept",
+  "documents": 6,
+  "mentions": 9,
+  "in_questions": 1
+ },
+ "sukshma_shareer": {
+  "name": "Subtle body",
+  "type": "concept",
+  "documents": 6,
+  "mentions": 19,
+  "in_questions": 0
+ },
+ "arjuna": {
+  "name": "Arjuna",
+  "type": "person",
+  "documents": 6,
+  "mentions": 17,
+  "in_questions": 0
+ },
+ "karana_shareer": {
+  "name": "Causal body",
+  "type": "concept",
+  "documents": 5,
+  "mentions": 12,
+  "in_questions": 0
+ },
+ "runam": {
+  "name": "Runam (debts)",
+  "type": "concept",
+  "documents": 4,
+  "mentions": 10,
+  "in_questions": 2
+ },
+ "avatar": {
+  "name": "Avatar",
+  "type": "concept",
+  "documents": 4,
+  "mentions": 6,
+  "in_questions": 0
+ },
+ "mahabharata": {
+  "name": "Mahabharata",
+  "type": "concept",
+  "documents": 4,
+  "mentions": 4,
+  "in_questions": 0
+ },
+ "sanchita": {
+  "name": "Sanchita karma",
+  "type": "concept",
+  "documents": 3,
+  "mentions": 7,
+  "in_questions": 1
+ },
+ "arishadvargas": {
+  "name": "Arishadvargas (six inner enemies)",
+  "type": "concept",
+  "documents": 2,
+  "mentions": 2,
+  "in_questions": 0
+ },
+ "satsang": {
+  "name": "Satsang (holy company)",
+  "type": "practice",
+  "documents": 2,
+  "mentions": 3,
+  "in_questions": 0
+ },
+ "buddha": {
+  "name": "Buddha",
+  "type": "person",
+  "documents": 2,
+  "mentions": 3,
+  "in_questions": 0
+ },
+ "shankara": {
+  "name": "Adi Shankaracharya",
+  "type": "person",
+  "documents": 2,
+  "mentions": 2,
+  "in_questions": 0
+ },
+ "agami": {
+  "name": "Agami karma",
+  "type": "concept",
+  "documents": 1,
+  "mentions": 1,
+  "in_questions": 0
+ },
+ "tulsidas": {
+  "name": "Tulsidas",
+  "type": "person",
+  "documents": 1,
+  "mentions": 5,
+  "in_questions": 0
+ },
+ "jada_bharat": {
+  "name": "Jada Bharat",
+  "type": "person",
+  "documents": 1,
+  "mentions": 8,
+  "in_questions": 1
+ }
+}

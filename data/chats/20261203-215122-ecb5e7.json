@@ -1,0 +1,170 @@
+{
+ "id": "20261203-215122-ecb5e7",
+ "title": "What is surrender (sharanagati)?",
+ "created": "2026-12-03T21:51:22",
+ "updated": "2026-12-03T21:54:17.329139",
+ "messages": [
+  {
+   "role": "user",
+   "content": "What is surrender (sharanagati)?",
+   "query": "What is surrender (sharanagati)?",
+   "corrected": "What is surrender (sharanagati)?"
+  },
+  {
+   "role": "assistant",
+   "content": "### What is surrender (sharanagati)?\nSharanagati (surrender) is not merely a verbal expression of \"I surrender to you.\" It involves a deep and complete act of letting go. It means putting your entire burden on God and having full faith in Him. This surrender is extraordinary, powerful, and totally complete (pari poorna) [Q3, p.9]. \n\nTo truly surrender, you must be free of likes and dislikes. The feeling of \"God's will is my will\" needs to be rooted within you. When you reach the state of \"let thy will be done,\" then sharanagati becomes complete (sampoorna) [Q2, p.9]. \n\nSurrendering means you should not have anxiety about your life or its outcomes. You must trust God completely and not try to control how your problems are resolved. When you pray, \"O Lord, I am grateful to you for taking all my burdens. You do whatever is good for me,\" you express true surrender [Q346, p.155]. \n\nIf you continue to worry about your difficulties, it indicates that you have not fully surrendered. Complete surrender means you do not think about how your life continues or ends, and you trust that God will take care of everything for you [Q346, p.155]. \n\nIn essence, sharanagati is the dissolution of the ego (ahamkar) into its root source, the Atma, and this process is facilitated through enquiry (vicharana) [Q3, p.9].",
+   "sources": [
+    {
+     "ref_id": "q003",
+     "kind": "qa",
+     "label": "Q3",
+     "num": 3,
+     "title": null,
+     "question": "How must one understand the methods of 'surrender' and 'enquiry' ?",
+     "standalone_question": null,
+     "text": "As long as you feel you are separate from God, then praying to God is appropriate. But putting your entire burden on God, having full faith and surrender to him, then there is no need for prayer. Sharanagati (surrender) is an extraordinary, great (maho-ttara maina), powerful, and totally complete (pari poorna) prayer. In all times and all circumstances, God's will prevails, is the Truth. Individuals cannot do anything according to their will and wish. Staying silent recognizing God's will and when you firmly believe God is, God takes care of everything for you, to protect you is his responsibility, only then sharanagati is possible. If one does not have that firm steady faith, then leaving God alone, one needs to make effort to find out who they are. In this path there is no room for faith and belief. Directly searching the root source (moolam) of illusory self (ego, mithya 'I') and merging it in the Atma is the way. With pari poorna Jnana (total complete knowledge of Atma) one surrenders (sharanagati) only then it will be successful. That Jnana arises only from enquiry (vicharana). This vicharana ends with sharanagati. Ahamkar (ego) dissolving into its root source of Atma is the real sharanagati !",
+     "session": "2015-07-25T15:20",
+     "pdf_page": 9,
+     "topics": [
+      "Sharanagati"
+     ],
+     "score": 0.866986747578515,
+     "source": "vector+bm25+graph",
+     "reasons": [
+      "reranked: relevance 0.93",
+      "vector match 0.671",
+      "keyword match (BM25 13.2, 91% of best)",
+      "next question after Q2 (same session)",
+      "shares concept Sharanagati (surrender), Viswas (faith), Poornatva (completeness) with Q346",
+      "same index topic 'Sharanagati' as Q2",
+      "shares concept Sharanagati (surrender), Poornatva (completeness) with Q2",
+      "same index topic 'Sharanagati' as Q346"
+     ],
+     "cite": "[Q3, p.9]",
+     "found_for": []
+    },
+    {
+     "ref_id": "q002",
+     "kind": "qa",
+     "label": "Q2",
+     "num": 2,
+     "title": null,
+     "question": "Swami, what is Sharanagati (surrender)?",
+     "standalone_question": null,
+     "text": "By uttering with their lips 'I surrender to you' and putting their burden on God, many imagine that one can behave whichever way one likes. Because of that Sharanagati feels easy. If one examines this word deeply, sharanagati is indeed a difficult affair. Saying 'I surrendered to God' is like walking on razor's edge. Not only is it leaving the entire burden on God, but one needs to be free of likes and dislikes. Actually the 'I-ness' and any desires like 'I want' must not be there. A feeling of 'God's will is my will' needs to get rooted. When one gets to the state of 'let thy will be done' then sharanagati becomes complete (sampoorna).",
+     "session": "2015-07-25T15:20",
+     "pdf_page": 9,
+     "topics": [
+      "Sharanagati"
+     ],
+     "score": 0.8245602469875998,
+     "source": "vector+bm25+graph",
+     "reasons": [
+      "reranked: relevance 0.83",
+      "vector match 0.749",
+      "keyword match (BM25 14.0, 96% of best)",
+      "shares concept Sharanagati (surrender), Poornatva (completeness) with Q346",
+      "previous question before Q3 (same session)",
+      "same index topic 'Sharanagati' as Q346",
+      "same index topic 'Sharanagati' as Q3",
+      "shares concept Sharanagati (surrender), Poornatva (completeness) with Q3"
+     ],
+     "cite": "[Q2, p.9]",
+     "found_for": []
+    },
+    {
+     "ref_id": "q045",
+     "kind": "qa",
+     "label": "Q45",
+     "num": 45,
+     "title": null,
+     "question": "Swami, How to attain God's grace ?",
+     "standalone_question": null,
+     "text": "Grace is within you. It is not external. If it were so, then it will be of no use. Atma is grace. Grace is not a characteristic of Atma. Real form (swarupa) of Atma is grace. No one can escape the play of this power called grace. Because of the effect of this grace you are able to think of God. You will get the keen desire to know Atma. Grace is not something that is earned anew. You need to know its existence. Grace is ceaselessly flowing in you. You are not distinct from that grace. But you are unable to know the grace. If anyone does not know that grace is within them, the reason for that is their ego (ahamkar). All pervading grace cannot be known by mind due to its diverse nature. If by any method you are able to merge the mind in its source, immediately just like the water overflows from the water bubble, grace will overflow from right within you. By nature you are incapable. Hence, you need grace of Iswara. The power of Iswara that is within you is awaiting you. It is longing to reveal itself. It is constantly trying to pull you into its net. In support of this effort, you turn your mind inward through enquiry or surrender (sharanagati), suppress the ego (ahamkar) in its source and hand it to Iswar shakti. Then that shakti destroys the mind, and it alone remains!",
+     "session": "2015-10-26",
+     "pdf_page": 28,
+     "topics": [
+      "God"
+     ],
+     "score": 0.7992208846176317,
+     "source": "bm25",
+     "reasons": [
+      "reranked: relevance 0.93",
+      "keyword match (BM25 6.4, 44% of best)"
+     ],
+     "cite": "[Q45, p.28]",
+     "found_for": []
+    },
+    {
+     "ref_id": "q346",
+     "kind": "qa",
+     "label": "Q346",
+     "num": 346,
+     "title": null,
+     "question": "Swami, How to attain Sharanagati (surrender) ?",
+     "standalone_question": "How can one attain Sharanagati (surrender) in the context of understanding the difference between God and God's state?",
+     "text": "To attain Sharanagati the path Swami outlined is appropriate and very easy. Know it in his own words. 'The first question to the Sadhak, why this anxiety, agitation. Allow me to take interest in your affairs. One who needs to think about them is me. I am not looking for anything else except complete (sarvasya) surrender from you. Once you know how to do complete surrender to me then i will take interest in your affairs. Then you don't need to be afraid of anything. You can bid good bye to your sufferings and fears. But, your behavior shows that you do not have belief (faith) in me. Unlike that, you trust me completely. You surrendering to me means all your thoughts about your difficulties, problems, sufferings leave you. Put all of them in my hands and pray like this \"O Lord, I am grateful to you for taking all my burdens. You do whatever is good for me.\". Remember this. If you start thinking about it again, or feel bad that your difficulties persist, then know that it means, you have not surrendered to me, you are not believing in my love for you, and you are not willing to entrust your life to me. Never think about how your life continues and how it will end. In case if you thought like that, then you do not have faith in me. Do you want me to bear your burden or not? If you want me to bear your burden, you should not have anxiety about anything. When you have completely offered yourself to me, only then i will be the torchbearer. Then i will walk you through a special path beyond all your imaginations, i will carry you in my hands. No matter how many thoughts, difficulties, hopes bother you, i can do anything. Let it be worldly or spiritual, when you turn towards me and pray swami, all my burden is yours, when you have complete confidence in me, when you offer yourself to me, when you completely depend on me, then i can do anything, and I will. If you want me to do the way you desire, then it means you do not believe in me. It is like you are expressing your desires to me. e.g. To get well, a sick person goes to a doctor, and tries to tell the doctor on how to cure it, do not try to do that with me. Always pray, 'Swami! I am grateful to you for giving this problem. Please grant us the way to overcome this problem. You know very well what is good for me\". In some instances problems keep growing instead of reducing. Do not get disturbed by it. With complete confidence in me, close your eyes and pray as follows. \"Please resolve this. Grant us your grace, Swami!\" when you pray like this, if necessary, i can do any miracle to resolve it. I am always with you. I will help you. So, when do i do this? Only when you completely surrender yourself to me (sampoorna sharanagati). With that kind of Sharanagati, you will understand the God principle (tatva), you will remain as God.' This is the path of Sharanagati taught to me by my Rama. This path brought me the fame of \"Anjaneya lends hand to distressed\". I have taught you so many easy ways to earn that kind of sharanagati. Work on this path well and make yourself known on Earth as God's power.",
+     "session": "2018-02-20T17:35",
+     "pdf_page": 155,
+     "topics": [
+      "Sharanagati"
+     ],
+     "score": 0.6661982426044817,
+     "source": "vector+bm25+graph",
+     "reasons": [
+      "reranked: relevance 0.63",
+      "vector match 0.677",
+      "keyword match (BM25 14.5, 100% of best)",
+      "shares concept Sharanagati (surrender), Poornatva (completeness) with Q2",
+      "shares concept Sharanagati (surrender), Viswas (faith), Poornatva (completeness) with Q3",
+      "same index topic 'Sharanagati' as Q2",
+      "same index topic 'Sharanagati' as Q3",
+      "shares concept Sharanagati (surrender), Prema (love), Fear (+1 more) with Q482"
+     ],
+     "cite": "[Q346, p.155]",
+     "found_for": []
+    },
+    {
+     "ref_id": "q016",
+     "kind": "qa",
+     "label": "Q16",
+     "num": 16,
+     "title": null,
+     "question": "Swami, how to perform karmas? henceforth how to get Jivan Mukthi ?",
+     "standalone_question": "Given that prarabda determines the body's journey and Iswara controls the results of actions while we should surrender doership and put the burden on Iswara, how should one perform karmas, and how can one attain Jivan Mukthi?",
+     "text": "Based on the thoughts you get, the speech you utter, the actions you perform, vasanas are formed. Therefore, you need to be cautious about the thoughts you get and the actions you take. Prior to whatever action you engage in, you must enquire into the good-bad of those actions with your Buddhi. Karmas must be done, but while doing them if one keeps getting tossed up and down in the ocean of karma, one cannot attain Moksha-siddhi (liberation). You do work and expect, desire results. If results are in line with expectations you are elated, if not you grieve. That is, happiness and grief are born out of your interest and desire. One readily does the work one likes, but don't like to do the work one dislikes. But, the secret of karma is not that. The feeling that one must work, or not do the work, is bondage. According to Prarabda whatever needs to happen, only that will happen. If there is no destiny (vidhi) for you to do, then no matter how much you hunt for it, you cannot get it. If there is destiny to happen, you cannot escape no matter what the circumstances. Destiny will definitely make it happen. Letting go of thoughts and imaginations, without heeding the likes dislikes, believing every work is God's work, putting attention on God while performing actions with senses carefully, then that work is no longer work, but an offering and a prayer to God ! The work done with this kind of prayer to God does not bind you. It purifies you and takes you to an elevated state. You must include the God feeling in every work you undertake. Not for the sake of results, but must do actions with the feeling 'this is my good fortune'. Before you undertake any work, remember God and surrender by saying 'Swami i am your sevak (servant), utilize me whichever way you wish', then you would not have any worry or anxiety. Attention on God must not be lost under any circumstances. If you forget your attention and get involved in the karma, ahamkar (ego) will naturally rise and leads you into turmoil. Even though it is difficult to harmonize, one must not give up the effort. As one practices like this, the burden of karma does not fall on them, and new vasanas are not formed. In this world a Jiva cannot refrain from doing karma. Without karma, body sustenance and journey is not possible. According to prarabda, body will perform variety of unpreventable actions. Therefore, why does one say that they are doing the actions done by body? It means you are becoming one with body and feel that 'I am the doer'. You need to notice that work does not bind you, but the feeling 'I am doing' binds you. Every action done without seeking any result or fruit is equivalent to Yajna (sacrifice). By letting go of karma phala (fruit of action) and performing action one can attain the state of equanimity. As you keep performing karmas without seeking the results, God will give whatever you need. Must keep purity of mind as the goal. Without purity life does not become worthwhile (sarthakamu). By complete surrender (sharanagati) to God, one can become Jivan Muktha. What takes a man to higher state, and energizes is Nishkama karma (selfless seva). If you conduct your duties in a way you become dear to God, then that itself is Yoga. Paramatma who is Karma phala pradatha (bestows results), moksha pradatha (gives liberation) is not somewhere in Vaikuntha or Kailasa. The cause of animate and inanimate is in the depths of your heart. Just the way manushyatvam (humanness), mumukshatvam (desire for liberation), maha purush sampark (nearness or contact with saints) are attained due to grace of God, similarly the feeling and conviction of oneness (advaita bhaav) is attained by God's grace (iswara anugraham). God, the director of Karma's principle (tatva) is understood when the feeling of oneness sprouts in you. The Jivatma that takes the life form according to the prior lives karmas, does not have to suffer in the cycle of birth and death. Devoid of ahamkar ('Iness') and mamakar ('my-ness' or mine-ness), and performing actions selflessly, one must seek freedom from rebirth. Results of karmas are impermanent (anityam), trivial (alpamu), and should not become cause for suffering. Do not get stuck in wheel of birth and death. When Karmas that can give permanent, and simple bliss are performed as an offering to God, then that Jiva is indeed free (mukthi).",
+     "session": "2015-08-24T22:15",
+     "pdf_page": 15,
+     "topics": [
+      "Karma Yoga"
+     ],
+     "score": 0.6604150752280258,
+     "source": "bm25+graph",
+     "reasons": [
+      "reranked: relevance 0.72",
+      "keyword match (BM25 6.7, 46% of best)",
+      "shares concept Sharanagati (surrender), Death, Seva (selfless service) (+2 more) with Q482"
+     ],
+     "cite": "[Q16, p.15]",
+     "found_for": []
+    }
+   ],
+   "parts": [
+    {
+     "question": "What is surrender (sharanagati)?",
+     "refs": [
+      "q003",
+      "q002",
+      "q045",
+      "q346",
+      "q016"
+     ],
+     "draft": "Sharanagati (surrender) is not merely a verbal expression of \"I surrender to you.\" It involves a deep and complete act of letting go. It means putting your entire burden on God and having full faith in Him. This surrender is extraordinary, powerful, and totally complete (pari poorna) [Q3, p.9]. \n\nTo truly surrender, you must be free of likes and dislikes. The feeling of \"God's will is my will\" needs to be rooted within you. When you reach the state of \"let thy will be done,\" then sharanagati becomes complete (sampoorna) [Q2, p.9]. \n\nSurrendering means you should not have anxiety about your life or its outcomes. You must trust God completely and not try to control how your problems are resolved. When you pray, \"O Lord, I am grateful to you for taking all my burdens. You do whatever is good for me,\" you express true surrender [Q346, p.155]. \n\nIf you continue to worry about your difficulties, it indicates that you have not fully surrendered. Complete surrender means you do not think about how your life continues or ends, and you trust that God will take care of everything for you [Q346, p.155]. \n\nIn essence, sharanagati is the dissolution of the ego (ahamkar) into its root source, the Atma, and this process is facilitated through enquiry (vicharana) [Q3, p.9].",
+     "model": "openai / gpt-4o-mini",
+     "error": null
+    }
+   ],
+   "model": "split: openai / gpt-4o-mini · drafts: openai / gpt-4o-mini · polished by openai / gpt-4o-mini"
+  }
+ ]
+}

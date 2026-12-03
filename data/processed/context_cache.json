@@ -1,0 +1,2068 @@
+{
+ "q003": {
+  "key": "f08270677c7cbab71308a49f52fa77a739633c6930fffb5a8f167a64bf39eec5",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "depends_on_previous": false,
+  "standalone_question": ""
+ },
+ "q008": {
+  "key": "39548f95b8ea2f813642d2538f07d0a4b5dc7149d39d50cf61f7548a7191eb31",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "depends_on_previous": true,
+  "standalone_question": "One can understand if some key aspects in life are pre-determined by Prarabda karma like birth, profession, pleasure (vilasam), marriage, death. But, every little thing for example, if one wants to put a book on the floor, is it pre-determined that on such a day at such a time this book will be put on the floor?"
+ },
+ "q010": {
+  "key": "78bbfff18ced14a992d30308061ebddebb2a1648bb79b95670fc414982a7767a",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "depends_on_previous": false,
+  "standalone_question": ""
+ },
+ "q011": {
+  "key": "d1339f8bd20e62eed63dbf357a99d864cfbaded4957ad79d14dc30090e3f8ca4",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "depends_on_previous": false,
+  "standalone_question": ""
+ },
+ "q014": {
+  "key": "3f1c1570e5952e221cbcc5db1a6ffa5c9a3061a6ba38857902ffafe717647688",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "depends_on_previous": false,
+  "standalone_question": ""
+ },
+ "q015": {
+  "key": "541f2f0ee21e61733358d09203e5035d1afc02163b252d48d4f4c2f68929f47d",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "depends_on_previous": true,
+  "standalone_question": "In the context of Karma Yoga, where one offers all actions to God and renounces the fruit, it is said that life proceeds according to Prarabda, and without God's permission nothing will happen. How should one understand this?"
+ },
+ "q016": {
+  "key": "2212c0c4337a4d61bc175c9505808449518154cc3f26f2814b6a24fde7308606",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "depends_on_previous": true,
+  "standalone_question": "Given that prarabda determines the body's journey and Iswara controls the results of actions while we should surrender doership and put the burden on Iswara, how should one perform karmas, and how can one attain Jivan Mukthi?"
+ },
+ "q017": {
+  "key": "a3a510c6ce62cce6d60a9b0cd690265444c142ea1569de9787e933c96c5c9b87",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "depends_on_previous": true,
+  "standalone_question": "In the context of performing karmas selflessly as an offering to God, surrendering doership to Iswara, and cultivating advaita bhaava (conviction of oneness) through Iswara's grace — how does one attain the state of a Yogi?"
+ },
+ "q019": {
+  "key": "0d7dcc024a8ca76b3709f5cc5bcd678e03fd50258eb4d9a82fede2727f2abe17",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "depends_on_previous": false,
+  "standalone_question": ""
+ },
+ "q021": {
+  "key": "0ea03f77c21f871a417051076352d1ca36d43d14684b2019e619f0f4cf9c056f",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "depends_on_previous": true,
+  "standalone_question": "You mentioned that a Jnani's vision requires a great level of mental discipline. It feels very difficult to restrain the mind. How to control the mind?"
+ },
+ "q022": {
+  "key": "2bc94c32301be9733dfce7e108b7480aa65f1b759be8b2a456fee365368c2236",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "depends_on_previous": false,
+  "standalone_question": ""
+ },
+ "q023": {
+  "key": "ecd99fa8e3066af922af455ee5bf3cca7d0541f6c4ca1e8253f468b25a3b616c",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "depends_on_previous": false,
+  "standalone_question": ""
+ },
+ "q025": {
+  "key": "602e9c5e9ffd16ded6d71edf901b06fc43a42104f6b63ccf51c55e7dc242c6f2",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "depends_on_previous": false,
+  "standalone_question": ""
+ },
+ "q028": {
+  "key": "a5bcb311ed3340f2c16abb73e484c031102e9efd79d7631b917ea23d2e4e9d16",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "depends_on_previous": false,
+  "standalone_question": ""
+ },
+ "q029": {
+  "key": "7d75c2dcccb217f19573dd73952d23867f623eed4d11688b415d27b74c527dfc",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "depends_on_previous": true,
+  "standalone_question": "In the entire prapancha (the entire visible scene of animate and inanimate forms, also called viswam), what is the highest?"
+ },
+ "q030": {
+  "key": "558af8379001efa98c60b874b5d346ae74c0d089ec392cf2b026d6ad407d9906",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "depends_on_previous": false,
+  "standalone_question": ""
+ },
+ "q031": {
+  "key": "8d9762c20117cbb21989922c86000dc757806a24bc2f3b1e9c33075947fdc2bf",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "depends_on_previous": true,
+  "standalone_question": "What is the swabhava (nature) of Prakriti, which was described as the life support granted by Iswara for the survival of all beings?"
+ },
+ "q034": {
+  "key": "4fa40304c6cbc531abc1a7f9f48d70a8f26f45ebc583e0adcec8c9bcd8eeb58c",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "depends_on_previous": true,
+  "standalone_question": "In day to day life, how to see God who is consciousness (as revealed through the So...Ham breath practice)?"
+ },
+ "q036": {
+  "key": "419d025144dd456046cc2b6d1bc5a88354a7ed806bf3cdf0968db3a9154cee9f",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "depends_on_previous": true,
+  "standalone_question": "How does the inseparable relationship between body and mind occur?"
+ },
+ "q037": {
+  "key": "2f1097b889bafef96f2d52dd5db534c9b44ca94d78fd78b72bcb01dda55a12ab",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "depends_on_previous": false,
+  "standalone_question": ""
+ },
+ "q038": {
+  "key": "3c099f57afb5d178907762cec1fd66fa951379805814c96d9209fc020fc8b166",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "depends_on_previous": false,
+  "standalone_question": ""
+ },
+ "q039": {
+  "key": "88af513d38007b1ac71d59f5238dd9646de98c79d186fb6d53300336ce0f4af3",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "depends_on_previous": false,
+  "standalone_question": ""
+ },
+ "q040": {
+  "key": "6e90a7bdc29787d62291b009f0e20554facabf6fae1b46fbd3e3214f6f9838e4",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "depends_on_previous": true,
+  "standalone_question": "Is there any alternate method to get health and happiness to the body when Prana air does not flow in a pre-determined sequence?"
+ },
+ "q041": {
+  "key": "0f9d32506328f911030438bdcad27ea19b05abb87957811d789deaed695b4e69",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "depends_on_previous": false,
+  "standalone_question": ""
+ },
+ "q042": {
+  "key": "42b164413eda56a7c2edb877372c67a1f61534d0d66647489c95f7d0b93f712c",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "depends_on_previous": false,
+  "standalone_question": ""
+ },
+ "q043": {
+  "key": "cff1bfbc7bcdf5bf90338d21e99b570e6adfbde5625fab2e4aab2dbc5dcf2876",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "depends_on_previous": false,
+  "standalone_question": ""
+ },
+ "q044": {
+  "key": "69a56b3b157e1199a8300953d96059978338ec7a8254244bd5037eac6053b2a8",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "depends_on_previous": false,
+  "standalone_question": ""
+ },
+ "q046": {
+  "key": "e40b914972e05889907b2350d383a09e010d41101fdeeafbe2ac27daae738a27",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "depends_on_previous": false,
+  "standalone_question": ""
+ },
+ "q047": {
+  "key": "a3eeb39f6b8c5cfa1cda641a0ce836bc3682c7510cf7229887e01ef4b684bda2",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "depends_on_previous": false,
+  "standalone_question": ""
+ },
+ "q048": {
+  "key": "cf619d7713bd8dddf6c6340854869fc86a286da1ec5339fccd343fab1d6651af",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "depends_on_previous": false,
+  "standalone_question": ""
+ },
+ "q050": {
+  "key": "0c25eeaeab17110e4e2e22a43c7a3074d9121cc4122c8b7ea6b4f1a5180b81af",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "depends_on_previous": false,
+  "standalone_question": ""
+ },
+ "q051": {
+  "key": "c0496fbec746138dcce38e085c72b416c113128f220c19338869ae925fe0dfc8",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "depends_on_previous": false,
+  "standalone_question": ""
+ },
+ "q054": {
+  "key": "ed5c2e7fd1bc02de4fa3fae982df21197fab94b635548a8585112e99ccba0272",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "depends_on_previous": true,
+  "standalone_question": "How to recognize the spiritual heart (hrudaya) as the location where Atma shines or resides?"
+ },
+ "q056": {
+  "key": "10cbf12df7041b83570ec892811e838d25f3a278509eac916e4b891f1ac805d3",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "depends_on_previous": true,
+  "standalone_question": "How to attain Atma Jnana (Self-knowledge), in the context of the sadhana for overcoming mind obstacles discussed previously?"
+ },
+ "q057": {
+  "key": "3ef41fad729579276f7fe7b702ce7160742d187262c24578f25f72f18e55be14",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "depends_on_previous": false,
+  "standalone_question": ""
+ },
+ "q058": {
+  "key": "68a563918da5a330faa2cd71ff89d68e52a93572e4fcc5621abeadbad11e7601",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "depends_on_previous": false,
+  "standalone_question": ""
+ },
+ "q060": {
+  "key": "b08af0661a1bd678f96b118248eacbeda1fe3dc04b2797218922a2daf52cd341",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "depends_on_previous": false,
+  "standalone_question": ""
+ },
+ "q061": {
+  "key": "d81aa7426cecd2d7f112376a86808e3e99fe4931ec6188b4ee41dba3c2d236ad",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "depends_on_previous": false,
+  "standalone_question": ""
+ },
+ "q063": {
+  "key": "fa497777f46218d8721954b7d24649b87c65533c0ed4641389ab8c7f389347a7",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "depends_on_previous": true,
+  "standalone_question": "What are the effects of Raga-Dwesha (attachment and aversion) that arise when desires are fulfilled or not fulfilled?"
+ },
+ "q064": {
+  "key": "1bc043aeb4192539d76d460f4ee0a43fa78fb3d66ef55bbbb88ff4ced826c3b4",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "depends_on_previous": true,
+  "standalone_question": "How do we restrain Raga-Dwesha (attachment and aversion)?"
+ },
+ "q066": {
+  "key": "523c0a574d6b8837518b19147aabe77c9a626e6f54fe1828d7278a132ebe9e59",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "depends_on_previous": false,
+  "standalone_question": ""
+ },
+ "q068": {
+  "key": "6e579fbd4fd3110e4fc7602cb85f62f7ec608cb17b6bcf23d0afdfe6e4e90618",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "depends_on_previous": false,
+  "standalone_question": ""
+ },
+ "q069": {
+  "key": "35c001d6275ae847a2074ce649bc4ac8c5e2006af4d09ee950d9997b1b2e364e",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "depends_on_previous": true,
+  "standalone_question": "How to use the tongue towards sadhana, given its dual role in uttering sound and tasting?"
+ },
+ "q070": {
+  "key": "07a982f28cd1d762ec950b7505001c5679de7da93aaf7e82c307d2c88436bff4",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "depends_on_previous": true,
+  "standalone_question": "Which indriyas are better for sadhana, following the discussion on using the tongue for sadhana?"
+ },
+ "q072": {
+  "key": "80ef102ab63f028eaac38833e43e8069766771d86efe8b2d118db64f08a610c4",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "depends_on_previous": false,
+  "standalone_question": ""
+ },
+ "q073": {
+  "key": "c4c4da379241dd323454adc0b60e3a54f19f8a66bdd57d87cf814791b670640c",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "depends_on_previous": true,
+  "standalone_question": "What does Antha Karana kripa (grace of the inner instrument of mind, intellect, ego, and memory) mean?"
+ },
+ "q075": {
+  "key": "ca618960f69644ab584d9ef6506471599411a453afb485bccd78437083d796d8",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "depends_on_previous": false,
+  "standalone_question": ""
+ },
+ "q076": {
+  "key": "fd475162e91c8058adb4b7e531ca2b3262c6e7e5d277c64f95c7c4abecf3e1cd",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "depends_on_previous": true,
+  "standalone_question": "What is the work done by the Karmendriyas (organs of action)?"
+ },
+ "q077": {
+  "key": "3147d5d1d55a6cde0b4c7064bcd6f33be3a9730a266ceb410e2d1401a762f837",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "depends_on_previous": true,
+  "standalone_question": "Why are the Karmendriyas (organs of action) called Karmendriyas?"
+ },
+ "q079": {
+  "key": "7fb45c56bd78f000970c88d00028341ebe7e266c4d4271223f9f04b2a1e241f0",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "depends_on_previous": false,
+  "standalone_question": ""
+ },
+ "q080": {
+  "key": "14e7a879eab46b1856d2da02f9cff0b9479196109f9fec4acd6aa2068d46892a",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "depends_on_previous": false,
+  "standalone_question": ""
+ },
+ "q082": {
+  "v": 2,
+  "key": "191846589562c7f0f3e44207ec693d9bec6c86b0c5b88129963208f554d7af6f",
+  "provider": "nvidia",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b",
+  "depends_on_previous": false,
+  "standalone_question": ""
+ },
+ "q083": {
+  "v": 2,
+  "key": "64a152c5ebdd467a4b8f11619e256fab42fb4bcfd6d9f12451f5587685650189",
+  "provider": "nvidia",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b",
+  "depends_on_previous": false,
+  "standalone_question": ""
+ },
+ "q084": {
+  "v": 2,
+  "key": "dba3194f92d7a3d8262e3d3f9bf8fc7078b71b6253b0e65bc2306978e9b39b8c",
+  "provider": "nvidia",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b",
+  "depends_on_previous": true,
+  "standalone_question": "How are the five vishaya (sense objects: sound, touch, form, taste, smell) perceived?"
+ },
+ "q088": {
+  "v": 2,
+  "key": "1b88c8f6b18a1f192087bb574abe3c6d10d73161e0477a07eb178f809a02284e",
+  "provider": "nvidia",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b",
+  "depends_on_previous": false,
+  "standalone_question": ""
+ },
+ "q089": {
+  "v": 2,
+  "key": "6bdebeade98d01ecfbae8cdb1c8eff30321d72dab96a31e52bbe5d16b4178424",
+  "provider": "nvidia",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b",
+  "depends_on_previous": true,
+  "standalone_question": "Is a Guru necessary to do the firm sadhana needed to firmly retain the experience of Atma?"
+ },
+ "q091": {
+  "v": 2,
+  "key": "b7947b852bfc92843b04bca5c617191695f2af2eec928f8414a3814a9c3824f5",
+  "provider": "nvidia",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b",
+  "depends_on_previous": false,
+  "standalone_question": ""
+ },
+ "q094": {
+  "v": 2,
+  "key": "6ab317bbb320595d775dc3ec76262b85730827479bda253a3eec01089ddcf9f3",
+  "provider": "nvidia",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b",
+  "depends_on_previous": false,
+  "standalone_question": ""
+ },
+ "q097": {
+  "v": 2,
+  "key": "2624286443db5c668731d788d00e1aee26e9b8d01b6b57734a98e7acedc3d78b",
+  "provider": "nvidia",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b",
+  "depends_on_previous": true,
+  "standalone_question": "How do we acquire Atma drushti (Atma's outlook), the vision of the Self that sees everything as Atma swarupa?"
+ },
+ "q098": {
+  "v": 2,
+  "key": "25648df045429319251c380995531dbfa50e8e69edcc596d164361a5780585a6",
+  "provider": "nvidia",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b",
+  "depends_on_previous": true,
+  "standalone_question": "To recognize a Jnani (Self-realized sage), is it enough to know his life story and his teachings?"
+ },
+ "q099": {
+  "v": 2,
+  "key": "50a83605ec228bacd126ed26e3b08ed9d351b01b1fbad1103aae7007ff079f44",
+  "provider": "nvidia",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b",
+  "depends_on_previous": true,
+  "standalone_question": "A Jnani (Self-realized sage) is said to be known by his equanimity. Can't we determine whether a person is a Jnani by observing if they behave with equanimity or not?"
+ },
+ "q102": {
+  "v": 2,
+  "key": "40529ae7c758af6ecbba45e411d0bd5109a643e30b52dd88e848de5be032109f",
+  "provider": "nvidia",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b",
+  "depends_on_previous": true,
+  "standalone_question": "You say that everything is one (that all is Atma, the world is a dream-like projection of the mind), yet in our life it is not feasible to view every one as same and equal. What are we to do in that case?"
+ },
+ "q105": {
+  "v": 2,
+  "key": "f6af230f95f7635a5b34dbf59c404f6304c263adcc48e7a584570254fe98896e",
+  "provider": "nvidia",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b",
+  "depends_on_previous": true,
+  "standalone_question": "Is the sound 'I-I' also Atma?"
+ },
+ "q106": {
+  "v": 2,
+  "key": "cd11d86877256b8a048bf7e398af9b49ad81d1f5b12d0094c3250c8a018c226c",
+  "provider": "nvidia",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b",
+  "depends_on_previous": true,
+  "standalone_question": "Is the sound 'I-I' Atma, or does it come from Atma?"
+ },
+ "q107": {
+  "v": 2,
+  "key": "ba7a11d7d64af17bff94bff26d6b922dd4fa631843db7ed9d87460d5c8be8789",
+  "provider": "nvidia",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b",
+  "depends_on_previous": true,
+  "standalone_question": "Is the relationship between the sound 'I-I' and Atma like the whiteness of milk that cannot be separated?"
+ },
+ "q108": {
+  "v": 2,
+  "key": "aafc384aa226a3bc1bdc301afc4d4364b5ae0fc2a330b425a99899a75761d908",
+  "provider": "nvidia",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b",
+  "depends_on_previous": true,
+  "standalone_question": "I hear the sound 'I-I' always, but I am unable to experience the 'I-I' in my heart. I think I need to go deeper into the depths of my heart. I keep questioning myself, 'What is this sound?'"
+ },
+ "q109": {
+  "v": 2,
+  "key": "65ab84fbf35e1b56c257d6d7786d782c0ff36d185042b2d581973419f5f0eeee",
+  "provider": "nvidia",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b",
+  "depends_on_previous": true,
+  "standalone_question": "I am able to hear the sound 'I-I' but my experience is not deep enough to get absorbed in Atma. The peace you refer to—the peace that comes after the end of the sound—I am not experiencing. I am making further effort intensely. I am asking myself, where does this sound come from?"
+ },
+ "q112": {
+  "v": 2,
+  "key": "35caf360fa41e9a06e4d59b2f576d8a522dd0a5ed3ae96ea6e66a56d5bfada32",
+  "provider": "nvidia",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b",
+  "depends_on_previous": true,
+  "standalone_question": "Is your opinion that 'I am the body, I am so and so' are only imagination? Do I need to let it go just like one lets go of a bad habit?"
+ },
+ "q113": {
+  "v": 2,
+  "key": "62f56d3491a5c52687a903d33e22311784dec0706d06638c475d73071ad95549",
+  "provider": "nvidia",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b",
+  "depends_on_previous": false,
+  "standalone_question": ""
+ },
+ "q114": {
+  "v": 2,
+  "key": "e3009f4eb1753b4d6eb7305f18bc3ecc8934e1434ef533d19f2c7aabd42e1983",
+  "provider": "nvidia",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b",
+  "depends_on_previous": true,
+  "standalone_question": "Since everything is pre-decided by God, whether I remember that I am Atma or not is also God's will, isn't it?"
+ },
+ "q116": {
+  "v": 2,
+  "key": "fbb4e3f12c286cd2a0afd97e0ca7e55dfa33181e85f6a3ebd144962bcd234b26",
+  "provider": "nvidia",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b",
+  "depends_on_previous": false,
+  "standalone_question": ""
+ },
+ "q119": {
+  "v": 2,
+  "key": "f4e89dad37ce92145e84f5e8411557b371aee142596bf0a64410d8df8bd240d8",
+  "provider": "nvidia",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b",
+  "depends_on_previous": false,
+  "standalone_question": ""
+ },
+ "q123": {
+  "v": 2,
+  "key": "b43db344bda58866ec71e69c0dc781330d08b3879d45738bb47121c75199079e",
+  "provider": "nvidia",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b",
+  "depends_on_previous": false,
+  "standalone_question": ""
+ },
+ "q124": {
+  "v": 2,
+  "key": "cd40bc490bc18b24d0489d2f1ab59059a3d114a58175efe8df3e9f0e2af66dd2",
+  "provider": "nvidia",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b",
+  "depends_on_previous": false,
+  "standalone_question": ""
+ },
+ "q125": {
+  "v": 2,
+  "key": "ecc1a3376c146cc48a6156cd779270756322be12dcab306ffee3768b3e6a9c02",
+  "provider": "nvidia",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b",
+  "depends_on_previous": false,
+  "standalone_question": ""
+ },
+ "q128": {
+  "v": 2,
+  "key": "66f0b6f7a04fe09296942f5893ffea6758db13ec661450385258ac93440dbda0",
+  "provider": "nvidia",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b",
+  "depends_on_previous": true,
+  "standalone_question": "After you said to let go of disturbances (Ashanti) and enjoy bliss, what is bliss (ananda)?"
+ },
+ "q131": {
+  "v": 2,
+  "key": "ebb7778f25885796f89aef8a05e40afdb83fb9f55c3f7d1b2f505b3b4c026c95",
+  "provider": "nvidia",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b",
+  "depends_on_previous": false,
+  "standalone_question": ""
+ },
+ "q133": {
+  "v": 2,
+  "key": "752914191dee517829675a0b02953d04681fe01756c02a48191bc209e3c99cc4",
+  "provider": "nvidia",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b",
+  "depends_on_previous": false,
+  "standalone_question": ""
+ },
+ "q137": {
+  "v": 2,
+  "key": "57238def39d764a5c6b6270f0c2c42096c755fd9aa47faff924b8454ce9da8de",
+  "provider": "nvidia",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b",
+  "depends_on_previous": false,
+  "standalone_question": ""
+ },
+ "q140": {
+  "v": 2,
+  "key": "e421fae50c896dde56a793c91662b09eb44a95deaffc47c07b90e5d087f74ca4",
+  "provider": "nvidia",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b",
+  "depends_on_previous": true,
+  "standalone_question": "Given that Vritti Jnana (knowledge from inquiry) destroys Ajnana (ignorance) and remains in Atma as pari poorna (complete fulfillment), and that meditation on Brahman without Gunas leads to becoming Nirguna Brahma, where is the need for inquiry or Jnana? And how does the undivided experience (akhanda anubhava) siddhi (attainment) stay?"
+ },
+ "q141": {
+  "v": 2,
+  "key": "76f70d96d7eb810504c166715bf4cc8fdd59d522c1c3f9a9ac8854233d32af4c",
+  "provider": "nvidia",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b",
+  "depends_on_previous": true,
+  "standalone_question": "Even though the unreal world (asad vastu) is inert, not real, and agonizing, yet it is firmly seen in Sat-Chit-Ananda (the true nature of existence-consciousness-bliss). How to overcome it? (Context: The previous answer stated that Maya is unreal and one should stay as the Sat-Chit-Ananda swarupa.)"
+ },
+ "q143": {
+  "v": 2,
+  "key": "9d61856dc649234e529b69e1d0dda70ed6a38a8bc5f2ae9e141b8cb2d82923cf",
+  "provider": "nvidia",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b",
+  "depends_on_previous": false,
+  "standalone_question": ""
+ },
+ "q144": {
+  "v": 2,
+  "key": "7825f5d045f85173a9043fc738f6374ada17b5420c49390dd31863cf2b86d525",
+  "provider": "nvidia",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b",
+  "depends_on_previous": false,
+  "standalone_question": ""
+ },
+ "q145": {
+  "v": 2,
+  "key": "dd9292314cb79b85ae25d56a83ee57fc721fa6e05c733f99856b5376ddb288b3",
+  "provider": "nvidia",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b",
+  "depends_on_previous": false,
+  "standalone_question": ""
+ },
+ "q146": {
+  "v": 2,
+  "key": "a197f1d3867e5f202b0a15a6224fa3c39b5eafa83685493dadaa60e3852603ba",
+  "provider": "nvidia",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b",
+  "depends_on_previous": false,
+  "standalone_question": ""
+ },
+ "q153": {
+  "v": 2,
+  "key": "84151f6e2f1ad218710070b1f44c3b3cf664aebcbb814f1fb63f8c035a0e4176",
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "depends_on_previous": false,
+  "standalone_question": "What is the difference between Mind and Buddhi?"
+ },
+ "q154": {
+  "v": 2,
+  "key": "e89a8009956984dcf10ab32ed07f45707a5768818b13d3b75ccbb44ebc465373",
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "depends_on_previous": true,
+  "standalone_question": "When and where does the mind get born?"
+ },
+ "q155": {
+  "v": 2,
+  "key": "d0dddfb5e98280ba19a39ece1bcd2009710373b6b135a83e8ee64b4af3902bd6",
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "depends_on_previous": true,
+  "standalone_question": "What is the swabhava of Mind?"
+ },
+ "q156": {
+  "v": 2,
+  "key": "7951bded935cd15cc5f355e445054905ae15cae2e526694ee36df2f20f9d19e8",
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "depends_on_previous": true,
+  "standalone_question": "What is called Mano Maya Kosha (mind sheath)?"
+ },
+ "q157": {
+  "v": 2,
+  "key": "576bbba1eee1c532163a97171a320bd3414b20196603450262fb15d10ff33506",
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "depends_on_previous": true,
+  "standalone_question": "How can one know that they are different (vilakshan) from the Manomaya Kosha (mind sheath)?"
+ },
+ "q158": {
+  "v": 2,
+  "key": "42acdfc6c1131d730e6f7309b0b1adfddb6ea2ebc67d4864c3842e9d0b680b0e",
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "depends_on_previous": false,
+  "standalone_question": "If God is formless, how is He creating names and forms?"
+ },
+ "q159": {
+  "v": 2,
+  "key": "510c57197d9b45fb08e7a789c92e49aec67ee98db8c4eb71e60fd64e00d71ae6",
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "depends_on_previous": false,
+  "standalone_question": "Does one get peace of mind through money, prosperity, and worldly comforts?"
+ },
+ "q160": {
+  "v": 2,
+  "key": "de781c861fcc8022d1f0dd5fbb2faa070cfde7ca1a891ce351f480b932137b00",
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "depends_on_previous": true,
+  "standalone_question": "How can one get rid of the disturbances (ashanti) of mind?"
+ },
+ "q161": {
+  "v": 2,
+  "key": "c0635ae0922aea22a2697b78770df8033d82615c67499f140b2f83d1276b581b",
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "depends_on_previous": true,
+  "standalone_question": "What is the cause of suffering from disturbances (ashanti)?"
+ },
+ "q163": {
+  "v": 2,
+  "key": "062029f1f03dc30252e377f20c0f2652fb7922e98f67f0c2b9859e4b705a2efc",
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "depends_on_previous": true,
+  "standalone_question": "How can one make the mind face inward?"
+ },
+ "q164": {
+  "v": 2,
+  "key": "8a7203257164669bc19650da1905746532f1603d8ffbd1fcd8e108fde6be7888",
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "depends_on_previous": true,
+  "standalone_question": "In how many ways does the mind wander?"
+ },
+ "q165": {
+  "v": 2,
+  "key": "a5dbb72d0b7dacc11cd19cb12b6e40b5781e5d0d2aab76069cbffc1b6ac147cd",
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "depends_on_previous": true,
+  "standalone_question": "When worshiping a form, where does the feeling of peace come from?"
+ },
+ "q166": {
+  "v": 2,
+  "key": "3466314897b22e89bc9151c57fcc1a2f701dc50618a8b507f349f1bda97da892",
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "depends_on_previous": true,
+  "standalone_question": "What are the methods to attain peace of mind?"
+ },
+ "q168": {
+  "v": 2,
+  "key": "aade8d18caa07754fd916d3e56efa2e3dce7ef5a3b58635d5c337f316d547e76",
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "depends_on_previous": true,
+  "standalone_question": "What is Jnana asakti mind, which refers to a mind that understands things but does not practice?"
+ },
+ "q169": {
+  "v": 2,
+  "key": "87e86f9ec193d11dd8b10b60e2664488b15cd1b5717d99636c327371619c07f2",
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "depends_on_previous": true,
+  "standalone_question": "What is Moksha asakti mind, which refers to a mind that understands things, follows them, and brings them into experience?"
+ },
+ "q170": {
+  "v": 2,
+  "key": "5f6f433a81b3030ec547ee3c4de9dfdb24560ce7ba52e78177e83f7a8da8b39d",
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "depends_on_previous": true,
+  "standalone_question": "Which mind is helpful for Atma Jnana (Self-knowledge), specifically referring to the moksha asakti mind?"
+ },
+ "q171": {
+  "v": 2,
+  "key": "06874a515f4ff8764764fb8fb2cc6950cd8071751a3310143879a097f195d635",
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "depends_on_previous": false,
+  "standalone_question": "What is Mounam (silence)?"
+ },
+ "q173": {
+  "v": 2,
+  "key": "f6e59b8900a39e92b82981078af49e5fd547c6311611fb6ac5470631470b0f6e",
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "depends_on_previous": false,
+  "standalone_question": "In the entire living beings in this creation, why is human birth considered the best?"
+ },
+ "q174": {
+  "v": 2,
+  "key": "3517ddb1a78e8b5c69f934e5d38e43d1072816a5738a1f97d205e7a9a81d1f54",
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "depends_on_previous": true,
+  "standalone_question": "How does one attain human birth based on the results of prior lives and meritorious deeds?"
+ },
+ "q175": {
+  "v": 2,
+  "key": "e9e507b7762e16209930fb90ece8281fa60b7dc4e113e35abd74bf31d49409d1",
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "depends_on_previous": true,
+  "standalone_question": "Among different types of births, why is human birth considered superior?"
+ },
+ "q176": {
+  "v": 2,
+  "key": "3a953c851ca73b9e1000536bc640755cb39d74537941d5c553095b3c25f0b9a6",
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "depends_on_previous": true,
+  "standalone_question": "What factors determine a human being's greatness?"
+ },
+ "q178": {
+  "v": 2,
+  "key": "99712bfd9b9ce7e475de3b640572aa932d823b19ce743a7b8a946000de21d349",
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "depends_on_previous": true,
+  "standalone_question": "How best to utilize the human birth?"
+ },
+ "q179": {
+  "v": 2,
+  "key": "b21ed96bf0b3e3e7241038e8a08f7fcb4a3c48ad9d03b5e0fcbb0f131be9dea1",
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "depends_on_previous": true,
+  "standalone_question": "How does Buddhi get born?"
+ },
+ "q180": {
+  "v": 2,
+  "key": "4d28d70837ae87970d95dae62a8a15033454920f886d79a3d3643019885efe84",
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "depends_on_previous": true,
+  "standalone_question": "What is Atma Buddhi?"
+ },
+ "q181": {
+  "v": 2,
+  "key": "e55526eea8da7b61a198b1eeece72b6f0c63fa63ae7401bf18084c384b477150",
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "depends_on_previous": true,
+  "standalone_question": "What does deha-atma buddhi mean?"
+ },
+ "q183": {
+  "v": 2,
+  "key": "229f7b8b74956dc69fe3073aecd3307bcabd243191976e52a29d68b46d3f2fa7",
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "depends_on_previous": true,
+  "standalone_question": "How does Deha-Atma buddhi perish?"
+ },
+ "q184": {
+  "v": 2,
+  "key": "96b480cc902da519273defa477ffbb1e93cc7bd01eb225c7beb172fdeea2850c",
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "depends_on_previous": true,
+  "standalone_question": "Is it possible for average humans to restrain the mind that thinks of many worldly issues and focus it on God?"
+ },
+ "q185": {
+  "v": 2,
+  "key": "996a7b356a8c5fc069baebee2eb50a723abf30e397b4b508c207fb2c9d6ac1ec",
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "depends_on_previous": false,
+  "standalone_question": "Who is operating the human body?"
+ },
+ "q186": {
+  "v": 2,
+  "key": "5a2cdc1574b2d3e46812fbb50c45174c6f95a54b4b098f772f91a3721fed7ba1",
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "depends_on_previous": true,
+  "standalone_question": "What does the body do?"
+ },
+ "q188": {
+  "v": 2,
+  "key": "7f9e9e3ee781e85e93fac1f4367aa3309ad2894b350191b4a11a5a2a6cf7a82e",
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "depends_on_previous": true,
+  "standalone_question": "What is the reason for a human who has buddhi to perform bad karmas?"
+ },
+ "q189": {
+  "v": 2,
+  "key": "0ff29c5815866c3444debd10b833d2cd7dd820b9f0dace64d4379dde0c17f76a",
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "depends_on_previous": true,
+  "standalone_question": "How can we improve the strength of the Buddhi?"
+ },
+ "q190": {
+  "v": 2,
+  "key": "c86d393cdb9a6c49c01a0068794b7c01e40dbf81746cd367e0f20dbbe4c4103c",
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "depends_on_previous": true,
+  "standalone_question": "Among the body, mind, and buddhi, which is more powerful?"
+ },
+ "q191": {
+  "v": 2,
+  "key": "c3b1f5455c5025c01e763c451a17a3ac8c655b92b0ea554ba7071beec29d1976",
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "depends_on_previous": false,
+  "standalone_question": "What is called Buddhi?"
+ },
+ "q193": {
+  "v": 2,
+  "key": "0019c5b301e1525c754c9c62de66e3265fbd5c92ac329f39f24a8687080ef00f",
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "depends_on_previous": false,
+  "standalone_question": "What is the swabhava (nature) of Buddhi?"
+ },
+ "q194": {
+  "v": 2,
+  "key": "d18c76603bf666138d78aeee2695b64736e3ba94fc9e7be3bfb9ff2c2908ffd3",
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "depends_on_previous": true,
+  "standalone_question": "What is the activity (vyapar) of Buddhi, particularly in relation to desires that arise in the brain?"
+ },
+ "q195": {
+  "v": 2,
+  "key": "fd32d86e8364ba9d95ef7f440d81e43192bfa82be0a19c4af1b1d3d24ed99086",
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "depends_on_previous": true,
+  "standalone_question": "What is the specialty of Buddhi, especially regarding its relationship with Jiva and the body?"
+ },
+ "q196": {
+  "v": 2,
+  "key": "161fcf4477194c3686709907a273e1a075745e3e94f53936d8178516399c6b67",
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "depends_on_previous": true,
+  "standalone_question": "How can one improve the subtleness of Buddhi?"
+ },
+ "q198": {
+  "v": 2,
+  "key": "e517c9f094d7f1c523679355fb7029298bf254f113bde2088d66617195e673b5",
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "depends_on_previous": false,
+  "standalone_question": "What are the characteristics (gunas) of Maya?"
+ },
+ "q199": {
+  "v": 2,
+  "key": "38ab8a9d744a080d390e8abaaecd1fe9fcb987a8d967c289e9b9031d5c1a12ec",
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "depends_on_previous": true,
+  "standalone_question": "How is Satva guna known, especially in relation to the mind's state?"
+ },
+ "q200": {
+  "v": 2,
+  "key": "1fabb3022221ef8342c93dde28c762417353f26347094121c6b9008ae424139d",
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "depends_on_previous": true,
+  "standalone_question": "How does Rajo guna become evident, particularly in terms of the mind's condition?"
+ },
+ "q201": {
+  "v": 2,
+  "key": "c48371afdb8286063c04fb6b807cbb769630a9004ff4a1f93a505eb1fb339438",
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "depends_on_previous": true,
+  "standalone_question": "How does one know Tamo Guna, in the context of the previous discussions on the gunas?"
+ },
+ "q203": {
+  "v": 2,
+  "key": "99a8044c7e55643d114ce5a0abe3250a402f42279d9c57e31d85b655779324dc",
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "depends_on_previous": false,
+  "standalone_question": "What is the real nature (swaroopa) of Anandamaya kosha?"
+ },
+ "q204": {
+  "v": 2,
+  "key": "c9f4eb7cb0c4c810901e512a1144e60fdc95234395d7df5cc0aad872b11b4beb",
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "depends_on_previous": true,
+  "standalone_question": "How can one understand the concept of Anandamaya kosha based on the experiences of happiness derived from objects?"
+ },
+ "q205": {
+  "v": 2,
+  "key": "e1d48d73e57be0531ad0cd749644f7ae56a9d864880831eeef4a0edc8ea8a9e7",
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "depends_on_previous": true,
+  "standalone_question": "In what manner can one recognize their distinction from the Anandamaya kosha?"
+ },
+ "q206": {
+  "v": 2,
+  "key": "9610e82ca4842de373e5f666eae4bd8e25e4ca991f44903a8ef4d806915e866b",
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "depends_on_previous": false,
+  "standalone_question": "Does one attain Atma Jnana through listening to discourses or studying scriptures?"
+ },
+ "q208": {
+  "v": 2,
+  "key": "758cb0d1c990aecf4b86b1e471572d06891a8f8a08027d0414fc7dbebf82fa26",
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "depends_on_previous": false,
+  "standalone_question": "What does padartha (object) mean?"
+ },
+ "q209": {
+  "v": 2,
+  "key": "d001fb3165a5a744e128c316327612492b3ccc8b2d22532265d7d5f39b7f33dd",
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "depends_on_previous": false,
+  "standalone_question": "What is Tattva (Truth, Reality) Shastra?"
+ },
+ "q210": {
+  "v": 2,
+  "key": "a2a29025616736256783091e4299b647afb9dd3ee59753422feb14980df9883c",
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "depends_on_previous": false,
+  "standalone_question": "What does Paramartha mean?"
+ },
+ "q211": {
+  "v": 2,
+  "key": "b3588cbc748155fe4db201cccaa6261f61b9ad0e1b6f6d603d8f97d3314656ce",
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "depends_on_previous": true,
+  "standalone_question": "Do padartha (objects) and paramartha (Truth, Reality) conflict with each other?"
+ },
+ "q213": {
+  "v": 2,
+  "key": "e284229c74edb16885d3b114450d45e33f788cc88a67734d331857abae82e151",
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "depends_on_previous": true,
+  "standalone_question": "What is the swaroopa (real form) of Jiva?"
+ },
+ "q214": {
+  "v": 2,
+  "key": "4e80b1ecc20481eb74cd5c03abf8c961ee34e5d88cdec83e277588c3dbeaba96",
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "depends_on_previous": true,
+  "standalone_question": "What is the swabhava of Jiva?"
+ },
+ "q215": {
+  "v": 2,
+  "key": "254b3a671890ee7f749dce412f275679df4a6810dedc3d646e5b1d3922fa75ae",
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "depends_on_previous": true,
+  "standalone_question": "What does Jiva's circumstances depend on?"
+ },
+ "q216": {
+  "v": 2,
+  "key": "a1e360063b250adbaedbf615ce711362fde355ad4f429cc0b2a7f501d52ac37f",
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "depends_on_previous": true,
+  "standalone_question": "What is the difference between Jiva and Paramatma?"
+ },
+ "q218": {
+  "v": 2,
+  "key": "b9938f78428355faf430bc9431e9a3542680891f36709fcb6904b58bec2bd60c",
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "depends_on_previous": false,
+  "standalone_question": "In worldly life, what do the terms 'I' and 'mine' actually refer to?"
+ },
+ "q219": {
+  "v": 2,
+  "key": "0d65bf8165f26e13e221465b7be503e039f795431fef4e2c11dcd0cc9fc469cb",
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "depends_on_previous": true,
+  "standalone_question": "What is Ahamkar (ego) in the context of the thought 'I am this body'?"
+ },
+ "q220": {
+  "v": 2,
+  "key": "c8954ef03364f7ff277bbf55160a5501757797318e611fea41d6382edc8daa71",
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "depends_on_previous": true,
+  "standalone_question": "How does Ahamkar get born from pure consciousness?"
+ },
+ "q221": {
+  "v": 2,
+  "key": "9dbf16affce111db76320a5a4ff45c1000d99d35f94a407fb2211115929bdae8",
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "depends_on_previous": true,
+  "standalone_question": "Does the birth of Ahamkar relate to our own birth?"
+ },
+ "q148": {
+  "v": 2,
+  "key": "9bb0a1e02129f7a3ae894864cfe63073791f94fccc771c9bcfd217619ecf8189",
+  "provider": "nvidia",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b",
+  "depends_on_previous": true,
+  "standalone_question": "Since mind creates obstacles for Atma Jnana, how to gain control of mind?"
+ },
+ "q149": {
+  "v": 2,
+  "key": "d6e64b2ad4c181286b850a8f8fc88693516ab3032af88faf3935827709fb49ea",
+  "provider": "nvidia",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b",
+  "depends_on_previous": false,
+  "standalone_question": ""
+ },
+ "q150": {
+  "v": 2,
+  "key": "1c15b0aff6205a66eabcc374820b3ef76c90562c3e4b546e2f444b107c1d1701",
+  "provider": "nvidia",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b",
+  "depends_on_previous": true,
+  "standalone_question": "Given that mind can be destroyed or cease, how does work continue without mind?"
+ },
+ "q151": {
+  "v": 2,
+  "key": "581ebbbe5c35538b03adc639e50534265bf39fb614323a699e7dae914d400f1b",
+  "provider": "nvidia",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b",
+  "depends_on_previous": false,
+  "standalone_question": ""
+ },
+ "q233": {
+  "v": 2,
+  "key": "88aab6a8316789fdec72020e15f7ad0bb96068f3353d1c109ec371c5c80ae24c",
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "depends_on_previous": false,
+  "standalone_question": "What is 'I' (nenu)?"
+ },
+ "q234": {
+  "v": 2,
+  "key": "e24e8a50892c8d19c3f8826d54dd261de711f167d32f200156b610a4c7562fb4",
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "depends_on_previous": true,
+  "standalone_question": "What is the swarupa (real form) of 'I'?"
+ },
+ "q235": {
+  "v": 2,
+  "key": "446961154dd6177dc14d5cd107779929b593cae473b8f15c12b652d71ba470c1",
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "depends_on_previous": true,
+  "standalone_question": "What is the nature of 'I'?"
+ },
+ "q236": {
+  "v": 2,
+  "key": "4b4c7b2b4130e71997f69b3e358fac1b53ff2cf7ce298d925d65e9e1fa1080b7",
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "depends_on_previous": true,
+  "standalone_question": "What is Aham Vritti ('I' thought)?"
+ },
+ "q238": {
+  "v": 2,
+  "key": "15243c44d6b3d77adf8bd7e557df76e9622cb5543b120a314f3a64185cdac142",
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "depends_on_previous": true,
+  "standalone_question": "How can Aham vritti, which is born out of Atma, be taken back into Atma?"
+ },
+ "q239": {
+  "v": 2,
+  "key": "20b61eceb4444f7321b345b346086cf604d3a3f3b4bf632156e4f8cd4ae351d3",
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "depends_on_previous": true,
+  "standalone_question": "Can you provide an example to elaborate on how a sadhak can reach Atma by getting hold of the root source of Aham vritti?"
+ },
+ "q240": {
+  "v": 2,
+  "key": "27e93d1877b7aff19eaa621202d3d700fc0547eed51896c1cfd3e1327a880f44",
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "depends_on_previous": false,
+  "standalone_question": "What is Antah Karana Chatushtaya?"
+ },
+ "q241": {
+  "v": 2,
+  "key": "d60a31c37b4f275c02d7e31db23722ebf3b78fdeecfe6ecc02be2bcc2a8156d9",
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "depends_on_previous": false,
+  "standalone_question": "What is the Dharma of mind and how does it affect man?"
+ },
+ "q243": {
+  "v": 2,
+  "key": "4012a475af0b891c16e3a58cda36c1619411f1d980bcc1b88666d73a8371fd45",
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "depends_on_previous": false,
+  "standalone_question": "What is the dharma of Chitta?"
+ },
+ "q244": {
+  "v": 2,
+  "key": "82fd1a0f01da809b7f025acca038dd88ba201a8147be58f57ceb64b8a36104ab",
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "depends_on_previous": true,
+  "standalone_question": "What is the dharma of Ahamkar, and how does the feeling of 'I' and 'mine' affect a person?"
+ },
+ "q245": {
+  "v": 2,
+  "key": "726c4582d1b7bf0be498f285e012bdac5a55855fe8e7fa301ecd0f16445e6125",
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "depends_on_previous": false,
+  "standalone_question": "How many faults are in Antahkarana (inner instrument)?"
+ },
+ "q246": {
+  "v": 2,
+  "key": "e02386cfbd32ac51a285ac0475916d8cf1c9c188b4aa7e88b233c908c775e6ed",
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "depends_on_previous": true,
+  "standalone_question": "What is Mala and what is Avarana?"
+ },
+ "q248": {
+  "v": 2,
+  "key": "80bd2ef410f2731d378e59160f1bf8921a3500ec7cf7c15434bc28b45cbd087a",
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "depends_on_previous": false,
+  "standalone_question": "What is vikshepa?"
+ },
+ "q249": {
+  "v": 2,
+  "key": "bec2c7cc0a452ced61dced9b8f1767620eaeb5ec714b889f59219c1e25ccbddb",
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "depends_on_previous": true,
+  "standalone_question": "What are the modifications of mind that are considered vikshepa shakti's work?"
+ },
+ "q250": {
+  "v": 2,
+  "key": "feb6519b38097af33cae0c45f5b40eca067e97d05e55e33838b4a1b943017e87",
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "depends_on_previous": false,
+  "standalone_question": "How can the faults of Mala be removed?"
+ },
+ "q251": {
+  "v": 2,
+  "key": "0beb17dcb4e1f877489ca96c4b6d5c58694a6dc980d97a00c27da2b394a0fb9f",
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "depends_on_previous": true,
+  "standalone_question": "How can the faults of vikshepa be removed?"
+ },
+ "q253": {
+  "v": 2,
+  "key": "6c8aaafee69ff8776687a548c8e5d64c074d871beeddac9ca419d65f2e46b4d7",
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "depends_on_previous": false,
+  "standalone_question": "Why are we indebted to God?"
+ },
+ "q254": {
+  "v": 2,
+  "key": "759d3a5968bcdd10e7dd656aa011b3d0a9a7bf29f134ef599474940af954258e",
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "depends_on_previous": false,
+  "standalone_question": "What is Annamaya Kosha (food sheath)?"
+ },
+ "q255": {
+  "v": 2,
+  "key": "1cd0d07fa4d564f4a68f9803dfb26ef1a72c7de347e65b3beeba62df10cf30be",
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "depends_on_previous": true,
+  "standalone_question": "How did the Annamaya Kosha acquire its name?"
+ },
+ "q256": {
+  "v": 2,
+  "key": "fad0ad24c5710e14b42e0d5f0e43388b998eacbbafbd9984cbf81b7f3ce07eef",
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "depends_on_previous": true,
+  "standalone_question": "What does the Annamaya Kosha do?"
+ },
+ "q228": {
+  "v": 2,
+  "key": "9821a7bbf7a1358f627b6fee741575def61e2f42ffdfa991790ac4f47331504b",
+  "provider": "nvidia",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b",
+  "depends_on_previous": true,
+  "standalone_question": "Does not the word 'I' apply to the body, given that 'I' is the Drsta (seer) and not the Drushya (seen)?"
+ },
+ "q229": {
+  "v": 2,
+  "key": "d18417af92ea65c5a7792bb492563ecbad29aaa055f9a5b520f38057903f9798",
+  "provider": "nvidia",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b",
+  "depends_on_previous": true,
+  "standalone_question": "How to prove this visible body as 'Drushyam' (the seen), given that the body is seen by the eyes which are 'Drsta' (the seer)?"
+ },
+ "q230": {
+  "v": 2,
+  "key": "08404ba15e39d8f80fd2ad6e1034717b53c79f578598eb464d836e3f0ea18921",
+  "provider": "nvidia",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b",
+  "depends_on_previous": true,
+  "standalone_question": "Eyes that are 'Drsta' (the seer) when seeing the body, when does it become 'Drushyam' (the seen)?"
+ },
+ "q231": {
+  "v": 2,
+  "key": "34c41480f3c7bc154144935d6f9098b4de3f4e5bd0b779553e695dba39501a00",
+  "provider": "nvidia",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b",
+  "depends_on_previous": true,
+  "standalone_question": "Mind which is 'Drsta' (the seer) when the eyes become 'Drushyam' (the seen), when does it become 'Drushyam' (the seen)?"
+ },
+ "q258": {
+  "v": 2,
+  "key": "5cd693e870afbee11f2c6888851ccad6c4835546e68f7a533ad38b1a28adc869",
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "depends_on_previous": true,
+  "standalone_question": "How can we understand that we are separate and different from Annamaya Kosha?"
+ },
+ "q259": {
+  "v": 2,
+  "key": "6a2d1395238bb1baaaf18d24f6738da2966b4ab14b576a2be3d75713df1affc8",
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "depends_on_previous": false,
+  "standalone_question": "How can one pay off the debt to God (Daiva Runam)?"
+ },
+ "q260": {
+  "v": 2,
+  "key": "453bb3754a0f9fe00508b6a8c17a4fd4449cd2ce170f0d9b2d629a59d0759a61",
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "depends_on_previous": false,
+  "standalone_question": "What benefits do Rushi's (saints, sages) provide for us?"
+ },
+ "q261": {
+  "v": 2,
+  "key": "59eb84f16443d44080bfab2d9d89c26ecef3077886af67be673bfaebfd4ffa1d",
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "depends_on_previous": true,
+  "standalone_question": "How can one repay the debt to Rushis?"
+ },
+ "q268": {
+  "v": 2,
+  "key": "a73c6a3b2c894fbd3b7e24fbffccec7e49b0014ebb7e39eb2ec26c420e08959c",
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "depends_on_previous": false,
+  "standalone_question": "What does dwanda mean?"
+ },
+ "q269": {
+  "v": 2,
+  "key": "0f0b09d82d6703b1ea118ac799182500366b472f6ebdd2737936c5717dd48496",
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "depends_on_previous": true,
+  "standalone_question": "What is special about the concept of Dwanda?"
+ },
+ "q270": {
+  "v": 2,
+  "key": "a083ab27055c9d44b13bb2045d95246ef71e3ea1fbdfa3513b59f70fa70e6811",
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "depends_on_previous": true,
+  "standalone_question": "If examined from the standpoint of principle (tatva), are the two aspects of Dwanda real?"
+ },
+ "q271": {
+  "v": 2,
+  "key": "13f4b17391df6275fe74249aeccca60396f7913499933c0572aa61a04f58d491",
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "depends_on_previous": true,
+  "standalone_question": "How is the state of a person caught in Dwanda?"
+ },
+ "q272": {
+  "v": 2,
+  "key": "ccdf2664aa34f3482e664c52966a86e43208e20d08ad6f14a72442cb23abae5a",
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "depends_on_previous": true,
+  "standalone_question": "What is Mithya (Illusion)?"
+ },
+ "q274": {
+  "v": 2,
+  "key": "22aef7d425f868869e8c561d224cd7818791c55eea3ed4518b38168bd2381c9b",
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "depends_on_previous": true,
+  "standalone_question": "What are the hindrances blocking Atma Jnana?"
+ },
+ "q275": {
+  "v": 2,
+  "key": "3bdfa57c6832593ecba72e002ebb1caf4616068fa948c4a135fc3cd9673ae44b",
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "depends_on_previous": true,
+  "standalone_question": "What are raag and dwesh?"
+ },
+ "q276": {
+  "v": 2,
+  "key": "dbc1f2500a1909ee2808c30947d83114a7186e53a56a75b13222f20a7bbcbfcc",
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "depends_on_previous": true,
+  "standalone_question": "How does one get freedom from birth (janma rahitya)?"
+ },
+ "q277": {
+  "v": 2,
+  "key": "bf37516596964ba0e0455a0765d0f9d78948a32f31f2ee70bdc1fdb45ff33466",
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "depends_on_previous": true,
+  "standalone_question": "Is it justice to commit suicide?"
+ },
+ "q279": {
+  "v": 2,
+  "key": "4d49277022de99d5b20374e48a9b9931c0e197402c21c805ceed4669791ce4bc",
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "depends_on_previous": false,
+  "standalone_question": "Does body suffering go away by praying to God?"
+ },
+ "q280": {
+  "v": 2,
+  "key": "7e4948c7737c583f13901718b8f883a3c56af18f78846bcd8d6abb79d0d423c0",
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "depends_on_previous": true,
+  "standalone_question": "Why do we not remember our past life now, considering our current state of suffering?"
+ },
+ "q281": {
+  "v": 2,
+  "key": "d4658a06d537ec1c64619dce6f1559ebbd379e9daba9494fcb6b45505262e706",
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "depends_on_previous": true,
+  "standalone_question": "In the context of rebirth, is gender change possible?"
+ },
+ "q282": {
+  "v": 2,
+  "key": "30b0e325d93cb0e6c5798e514137d59973df0404829ce7b769826eeca0923c12",
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "depends_on_previous": true,
+  "standalone_question": "Is there any method to get rid of body suffering, especially in light of the previous discussions on suffering?"
+ },
+ "q284": {
+  "v": 2,
+  "key": "ce21be61f4d5cc814b65e44302d91acea79102e91c62b509b0c69e5a11bc8318",
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "depends_on_previous": true,
+  "standalone_question": "What does turning inward mean in the context of spiritual practice?"
+ },
+ "q285": {
+  "v": 2,
+  "key": "c3fd8dcffcdd217a732c89d6bd7fe910afd3ddd679fd1e900623842efae1c307",
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "depends_on_previous": true,
+  "standalone_question": "What does outward facing mean in the context of the mind's journey?"
+ },
+ "q286": {
+  "v": 2,
+  "key": "3f8d778b340b478109246ae80717b8793a1381f1a525fdf64c0ddaa879c3c8c8",
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "depends_on_previous": true,
+  "standalone_question": "Why does the mind become outward facing due to prior life karma consequences?"
+ },
+ "q287": {
+  "v": 2,
+  "key": "2ffb29dae8e7a6b982203032364de1362d2c00cd0d383532eb321d1cbf22921d",
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "depends_on_previous": true,
+  "standalone_question": "How can one attain Mounam (Silence) in spiritual practice?"
+ },
+ "q290": {
+  "v": 2,
+  "key": "112e341285cbc5441b651b8573e5b7423425d5ba277294f2169259d02a278ee3",
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "depends_on_previous": true,
+  "standalone_question": "What are the characteristics (lakshanalu) a disciple must have in the context of understanding Atma Tatva?"
+ },
+ "q295": {
+  "v": 2,
+  "key": "2856679675172b7853d9208728e59603ad25d3f8d29f63a3b7bc9ee8c574c9bb",
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "depends_on_previous": false,
+  "standalone_question": "In the path of sadhana, how should one handle failures?"
+ },
+ "q297": {
+  "v": 2,
+  "key": "f520922754de20f4edf8650e57bf70749a1c489897bcbf1a783151e8d409a625",
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "depends_on_previous": false,
+  "standalone_question": "How should we feel when circumambulating (pradakshina)?"
+ },
+ "q299": {
+  "v": 2,
+  "key": "1ba6177d72fbdcad0aadd0f09c63cf0c45cf08f5462fb8f3c9e8508a3c56b46e",
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "depends_on_previous": false,
+  "standalone_question": "How should our vision (drushti) be?"
+ },
+ "q302": {
+  "v": 2,
+  "key": "0ac8f7e9599da534f71cd855c0f089b7980339db981165a524c69ba7bba21f00",
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "depends_on_previous": false,
+  "standalone_question": "What is the meaning of the word Pandit (wise man)?"
+ },
+ "q304": {
+  "v": 2,
+  "key": "914db5098a859902ab23d981934abcb4da12dc19e07d33e182b6c30ec3f3a238",
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "depends_on_previous": true,
+  "standalone_question": "What must sadhaks be doing in their spiritual practice?"
+ },
+ "q307": {
+  "v": 2,
+  "key": "751ef40cdad04551aa8dd6ddfa1640d0c2f48333d339912a9154c4cb6b4c73de",
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "depends_on_previous": false,
+  "standalone_question": "What is it that we must offer to God?"
+ },
+ "q264": {
+  "v": 2,
+  "key": "80f39fbaaae177cdda9c87f40706aa87fa0c53e26e9dc9ec17c7130ae23c0ed9",
+  "provider": "nvidia",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b",
+  "depends_on_previous": false,
+  "standalone_question": ""
+ },
+ "q265": {
+  "v": 2,
+  "key": "fc5960f953f03ed7fe8adf4fe87a30dac75b540cc5855e802fed0d25e2fb989b",
+  "provider": "nvidia",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b",
+  "depends_on_previous": true,
+  "standalone_question": "How to understand with an example the root cause of suffering?"
+ },
+ "q266": {
+  "v": 2,
+  "key": "b00de1bedab5e451f8e566e25defe9e018cb69c7cc26334bc86539747a85a9bf",
+  "provider": "nvidia",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b",
+  "depends_on_previous": true,
+  "standalone_question": "How to get to know that I am not this body, I am not anything else?"
+ },
+ "q312": {
+  "v": 2,
+  "key": "b63e2eb8ae5c3cf57c54c18fffddc3a29a490ff5c3f820892016b0ae3dcc065b",
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "depends_on_previous": false,
+  "standalone_question": "What is the difference between Dhyana (meditation) and Para Dhyana?"
+ },
+ "q318": {
+  "v": 2,
+  "key": "d0541bf5b7d788719acfdffed935a80546d0ca3c42f9ee33f8ecdf4012d790a1",
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "depends_on_previous": true,
+  "standalone_question": "Does Antaratma (inner Atma, Self) speak, and if so, how can we hear its subtle speech?"
+ },
+ "q319": {
+  "v": 2,
+  "key": "335043d75a630108618ddfd1ee634a06e542b2f5f98be2fbb2e2ac8707aeacc5",
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "depends_on_previous": true,
+  "standalone_question": "Why is man unable to see Antaratma (inner Atma, Self) directly?"
+ },
+ "q321": {
+  "v": 2,
+  "key": "3d0a8f1530b3f8671000fd9c3eca188101a5c140ffaf6806de1cc07b1af81404",
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "depends_on_previous": true,
+  "standalone_question": "What is the difference between good and bad, and how can one live with goodness?"
+ },
+ "q325": {
+  "v": 2,
+  "key": "ebf1fd40a2baae45b756a5663c92ce403fe2ba62bc2c37501b8878be048032cb",
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "depends_on_previous": false,
+  "standalone_question": "What is Brahma Jnana and how can one attain it?"
+ },
+ "q330": {
+  "v": 2,
+  "key": "530e03e5c244db12ceebb9952bc157c905924e1d2a5e54b2200740d1bd9aad13",
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "depends_on_previous": true,
+  "standalone_question": "What directions should a disciple follow in their spiritual practice?"
+ },
+ "q332": {
+  "v": 2,
+  "key": "34a86cc6667d43974e76d7b80a24552eefd783c3527c2db95b7c09fbba001cf5",
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "depends_on_previous": true,
+  "standalone_question": "How can I recognize that I am separate from Avastha Trayam (the threefold states)?"
+ },
+ "q334": {
+  "v": 2,
+  "key": "37b5954c15c6b5779ab9992d7b89047a0b10c7d173df19a89b4cea5ea0ca7858",
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "depends_on_previous": false,
+  "standalone_question": "What does it mean to do sadhana ceaselessly?"
+ },
+ "q335": {
+  "v": 2,
+  "key": "11ae0be5d7f90f6841039ee4bcd1307cb408cbd322173e4d8706504f5df5232f",
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "depends_on_previous": true,
+  "standalone_question": "How does a Guru help in getting rid of ego in the context of overcoming Rajo Tamo gunas?"
+ },
+ "q315": {
+  "v": 2,
+  "key": "310cfb8537d69780467f15d88239e127e7d83682874cdd85edc5c9fb931a6309",
+  "provider": "nvidia",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b",
+  "depends_on_previous": false,
+  "standalone_question": ""
+ },
+ "q316": {
+  "v": 2,
+  "key": "acf015ac9d941cc218d9216dd76f40fc89df795b3f4f46337c5aa3d1b0d6ad96",
+  "provider": "nvidia",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b",
+  "depends_on_previous": false,
+  "standalone_question": ""
+ },
+ "q338": {
+  "v": 2,
+  "key": "073f6a852a69dff3a666e776e7089002e7cbf503d5dbd2825a8dd1a3b42281ef",
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "depends_on_previous": false,
+  "standalone_question": "What are the sadhana practices we can do to reach God?"
+ },
+ "q339": {
+  "v": 2,
+  "key": "6138e2c6d00df64a5670de23e0303699a30b23ea689f20d3707a117bf6ffd526",
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "depends_on_previous": true,
+  "standalone_question": "How can one practice the first sadhana path of 'doing karmas for the sake of God' among the five sadhana paths?"
+ },
+ "q346": {
+  "v": 2,
+  "key": "818de29c05e6ca1bd6caf6dfbf6997e4ee7f230368f186f38b0b67c99feefb18",
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "depends_on_previous": true,
+  "standalone_question": "How can one attain Sharanagati (surrender) in the context of understanding the difference between God and God's state?"
+ },
+ "q348": {
+  "v": 2,
+  "key": "49c09b8849b0c2785e98b47eaa5bfd0f019ef6fce89e70044d93d1e64cbb220a",
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "depends_on_previous": false,
+  "standalone_question": "What is the significance of destiny in relation to human experiences and control over karmas?"
+ },
+ "q349": {
+  "v": 2,
+  "key": "bcf5ecc56ec5eacb2799f5b9297ee5ae22fbc08e5a240f3f851f611ba9df43a4",
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "depends_on_previous": true,
+  "standalone_question": "What efforts must one undertake to ensure that human life is worthwhile, considering the recognition of future calamities and the importance of purpose?"
+ },
+ "q350": {
+  "v": 2,
+  "key": "9da0a03d6a9d6e269a314756b376227cc59122eedb401fc0729b99aedf0ea688",
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "depends_on_previous": true,
+  "standalone_question": "What actions must one take to become eligible for the grace of a Guru?"
+ },
+ "q352": {
+  "v": 2,
+  "key": "159100f331baac19c93225f794cb53233e72299ba47b2594b9e7a9908918e2f1",
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "depends_on_previous": true,
+  "standalone_question": "How does one attain fulfillment of life or achieve liberation from the cycle of birth and death?"
+ },
+ "q356": {
+  "v": 2,
+  "key": "40c3aed5ec0dc6c90d90d24b8e24dc5e3b1917277f44de1c154c853b9165c04d",
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "depends_on_previous": true,
+  "standalone_question": "What qualities must one have for good character in the context of spiritual practice?"
+ },
+ "q359": {
+  "v": 2,
+  "key": "62ca8e22777ec7af64bd07963e3ce9b258506ac21f91e6618b8c151f61d4bf29",
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "depends_on_previous": true,
+  "standalone_question": "How can an ordinary person ascend to the state of Atma?"
+ },
+ "q361": {
+  "v": 2,
+  "key": "24e2a19c65833e3aa80d471ee47896026ee42673531bd9c942868ef5a7b6cbf6",
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "depends_on_previous": false,
+  "standalone_question": "What is Atma or heart consciousness?"
+ },
+ "q362": {
+  "v": 2,
+  "key": "29d25413f2a351f7d7330aa86df07c5650448076bd4d3bd52c66d809b868a676",
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "depends_on_previous": true,
+  "standalone_question": "What is the difference between the physical heart and the subtle heart?"
+ },
+ "q363": {
+  "v": 2,
+  "key": "481c085d0b926088447def873930bfb63eb823bdfaa873c6a790db399ad305f5",
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "depends_on_previous": true,
+  "standalone_question": "What is the subtle heart?"
+ },
+ "q364": {
+  "v": 2,
+  "key": "11f4e70965f03075d9d998b049b3e854d6ea66695860033fa57f8405506bb390",
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "depends_on_previous": true,
+  "standalone_question": "To experience our real state, what effort is to be made?"
+ },
+ "q367": {
+  "v": 2,
+  "key": "fa8f419591174a24c967978fb82123c295719d773e52950a26142c6033750e09",
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "depends_on_previous": true,
+  "standalone_question": "How many kinds of happiness are there, and which one is considered real happiness?"
+ },
+ "q369": {
+  "v": 2,
+  "key": "df58c5416c4003029782b138c014a53d7f92a668db0b2c30767955f29d6fa3f4",
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "depends_on_previous": true,
+  "standalone_question": "Is the Sagunopasak more eminent than the Nirgunopasak?"
+ },
+ "q376": {
+  "v": 2,
+  "key": "72b660a0e7fed84767b732439ca8844a36814fab1c86d7faa36f45179ca8271d",
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "depends_on_previous": true,
+  "standalone_question": "What is the specialty of charity, and how should one perform charity?"
+ },
+ "q380": {
+  "v": 2,
+  "key": "db1bac942037c1c16a9bb39d2f6731d89b8e529a281b23bb7fba445e40bec07a",
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "depends_on_previous": false,
+  "standalone_question": "In the language of Vedanta, how is God described?"
+ },
+ "q381": {
+  "v": 2,
+  "key": "be89b04d8168436a4101359f6544e07a7db1879b2b9b8d2ab742bab54993394d",
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "depends_on_previous": true,
+  "standalone_question": "To attain the Shoonya (void) state, what specific sadhana must be practiced?"
+ },
+ "q383": {
+  "v": 2,
+  "key": "5f5b9c2552aaa592098cf37dce394e2b185b1a1efeb17e9d692d91353992289a",
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "depends_on_previous": true,
+  "standalone_question": "What are the methods for gaining control of the mind?"
+ },
+ "q385": {
+  "v": 2,
+  "key": "1068fd5b8a35916c31f4528786aa48799a5d6127a3242d97b89ab7ed05c3bd37",
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "depends_on_previous": false,
+  "standalone_question": "For attaining Brahma Jnana, what must one know and how many paths are there?"
+ },
+ "q386": {
+  "v": 2,
+  "key": "aff03c0d072760c9c04aac3e66daacfde1edbc3cfef258cd0b4ab0abd09c1da5",
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "depends_on_previous": true,
+  "standalone_question": "What is the difference between silence and complete (sampoorna) silence?"
+ },
+ "q389": {
+  "v": 2,
+  "key": "74fa60cd67937587c7d4d427ddc0e8f63628e4f91d30b56a43243375f1fe551d",
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "depends_on_previous": true,
+  "standalone_question": "What are the different kinds of Vairagya (detachment)?"
+ },
+ "q394": {
+  "v": 2,
+  "key": "cca1bcfea602519b41bbffcc51e36563610a5ad9dfeea7d608afb8092d0ff200",
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "depends_on_previous": false,
+  "standalone_question": "How should a Bhakta be?"
+ },
+ "q400": {
+  "v": 2,
+  "key": "2c772053d6c778ceb30ca9143e6f6f740756101cc8dcaff412ceeed726c6a64b",
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "depends_on_previous": false,
+  "standalone_question": "What actions can we take to cleanse all our sins?"
+ },
+ "q409": {
+  "v": 2,
+  "key": "882de6188ef1ae44597ec37148228972c8553fb4ba24bf57b1a47147c27948db",
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "depends_on_previous": true,
+  "standalone_question": "How should we keep our mind in relation to the teachings about Tejas (spiritual luster) and the influence of thoughts?"
+ },
+ "q412": {
+  "v": 2,
+  "key": "fb25dc6604a2d730d77e586dcaf192179536cb4c5a7a6195cee00840251ca82c",
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "depends_on_previous": false,
+  "standalone_question": "What does the term 'inward turned mind' mean?"
+ },
+ "q415": {
+  "v": 2,
+  "key": "d50853794c6ceacbbf0859bcb8acd19ac00cc5e620c81d9f3a656e6b491e4811",
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "depends_on_previous": true,
+  "standalone_question": "How can one escape the maze (Padma Vyuha) of samsara?"
+ },
+ "q419": {
+  "v": 2,
+  "key": "0b3d59e8391d2c9132605e3321fb35a725a6eac09c960a4c189ed06280c8ea44",
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "depends_on_previous": true,
+  "standalone_question": "Do karma consequences (phala) have to be experienced, or is there a way to escape from them?"
+ },
+ "q420": {
+  "v": 2,
+  "key": "886039cee92ed5e961fe24f58dc19764a89e2dd19121d41ed9d3ca24512176aa",
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "depends_on_previous": true,
+  "standalone_question": "What is the definition of Bhakti (devotion) and Prema (love) in the context of spiritual teachings?"
+ },
+ "q423": {
+  "v": 2,
+  "key": "bb2672de6f4ea3dfa3098701316c72cea6bda8dffba04ad0f7f3ba669dd855f6",
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "depends_on_previous": false,
+  "standalone_question": "How was Rama Rajya (during the time of Lord Rama)?"
+ },
+ "q424": {
+  "v": 2,
+  "key": "1227622789a1439b4f07b108e917f1828f6bec2c470a35615c48ecc36b38ad39",
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "depends_on_previous": true,
+  "standalone_question": "What are the causes for lack of peace (Ashanti), and how can one attain mental peace?"
+ },
+ "q428": {
+  "v": 2,
+  "key": "1970cb7b98ba494b45035d3b5856c45c97a7f818730c615aece329d4c371a79d",
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "depends_on_previous": false,
+  "standalone_question": "What is the difference between real (nithya) and unreal (anithya)?"
+ },
+ "q431": {
+  "v": 2,
+  "key": "719674d37c473c59d3860efede4772ef5daf72ea274fcde91808ab7e4c4bb1fe",
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "depends_on_previous": false,
+  "standalone_question": "What is the highest meaning (param artham) of life?"
+ },
+ "q447": {
+  "v": 2,
+  "key": "607d6846e274ab7713383cfbc6be59d464aeda333b31c2f9f3d3def91f44d923",
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "depends_on_previous": false,
+  "standalone_question": "What is association with Guru (Guru sampark)?"
+ },
+ "q448": {
+  "v": 2,
+  "key": "c2a74933aca0c4b4fc2e0c48f9bfaf346ca60b7e2cc37f94510038dae7aa9e47",
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "depends_on_previous": true,
+  "standalone_question": "How should a disciple be in relation to the teachings of the Guru?"
+ },
+ "q454": {
+  "v": 2,
+  "key": "01e04036ee8776ab4c856c884a79e6da95634a9dd4cc2023d5dae0660c2e87a3",
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "depends_on_previous": true,
+  "standalone_question": "Isn't jealousy the cause of unrest and lack of peace?"
+ },
+ "q456": {
+  "v": 2,
+  "key": "87993ef9d532a4a7e4ad49b89eab0e196bb7539b749b740002d3d61f4eb01b2f",
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "depends_on_previous": true,
+  "standalone_question": "Is it said that one must perform Karmas with diligence (shradda)?"
+ },
+ "q341": {
+  "v": 2,
+  "key": "c2f13554a33bcc1853831ed78ac4113877ed4621ae0ef59e9f65fafb7e4be593",
+  "provider": "nvidia",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b",
+  "depends_on_previous": false,
+  "standalone_question": ""
+ },
+ "q342": {
+  "v": 2,
+  "key": "0d30bd107d00ba423545194ae79806de9402295b53e33d0ea43dd6823c95d38c",
+  "provider": "nvidia",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b",
+  "depends_on_previous": false,
+  "standalone_question": ""
+ },
+ "q459": {
+  "v": 2,
+  "key": "83936f762343f47c958c9186750258478682d44ce10f42a1e47e253c3967e3d5",
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "depends_on_previous": false,
+  "standalone_question": "How many kinds of pride (mada) are there?"
+ },
+ "q467": {
+  "v": 2,
+  "key": "9d375e420de0d0965280ffbd0bdc5e236283ae05106ec66e22abb6049fa9aaaa",
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "depends_on_previous": false,
+  "standalone_question": "What is the difference between samskar and samachar?"
+ },
+ "q472": {
+  "v": 2,
+  "key": "dd8a87e6fe546cf3327013a907e9f65d131b46ee31853a0a5d99cb0a42bbad9a",
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "depends_on_previous": false,
+  "standalone_question": "What is the difference between a fad (craze) and devotion?"
+ },
+ "q478": {
+  "v": 2,
+  "key": "24d37c8dd38332426f62f4af0aad19f8088b463a786493ceed6f3de360407294",
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "depends_on_previous": true,
+  "standalone_question": "In what way are Shama (control of mind) and Dhama (control of body and senses) necessary for spiritual progress?"
+ },
+ "q479": {
+  "v": 2,
+  "key": "2c8f6e74b8c1980abc749afe9af726b7e18436d6883a2eec065c0b55c32fb9ae",
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "depends_on_previous": false,
+  "standalone_question": "What is the greatness of a Guru?"
+ },
+ "q481": {
+  "v": 2,
+  "key": "61377cf12a3cbf6ff8242e8932d6a572dabcd586ad715b55a57f14faac238687",
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "depends_on_previous": false,
+  "standalone_question": "What is the necessity of a Guru's shelter?"
+ },
+ "q465": {
+  "v": 2,
+  "key": "48fa69845ccf0560086bb517f178672faeb1d2e3853386388d27969a2bc950d6",
+  "provider": "nvidia",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b",
+  "depends_on_previous": false,
+  "standalone_question": ""
+ },
+ "q487": {
+  "v": 2,
+  "key": "f2da44f7d3213fe43c8fa5dc92c319afc8181a8b2036825ba270478bdf43eee9",
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "depends_on_previous": true,
+  "standalone_question": "What is the cause for us not reaching the goal in our spiritual journey?"
+ },
+ "q491": {
+  "v": 2,
+  "key": "eeeb6b029e13c22767a2a4c3b07ca43032048b7a972fad2fe6718abb3db98b2d",
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "depends_on_previous": false,
+  "standalone_question": "In sadhana (spiritual practices), what is the importance of planning to reach one's goal?"
+ },
+ "q489": {
+  "v": 2,
+  "key": "a7c969ce62f52c9c8b46c3957180b3d89fb9761ba759e6ea59e866be08f25af1",
+  "provider": "nvidia",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b",
+  "depends_on_previous": false,
+  "standalone_question": ""
+ },
+ "q372": {
+  "v": 2,
+  "key": "bd85378a384ac0a635dcc48d778be374fd374dfab40288ba78618c981d7e35fa",
+  "provider": "nvidia",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b",
+  "depends_on_previous": false,
+  "standalone_question": ""
+ },
+ "q373": {
+  "v": 2,
+  "key": "2c73c7aaeabb8ec7794f894f7441eb237b57e78e9e97343116000ed47ddeef40",
+  "provider": "nvidia",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b",
+  "depends_on_previous": false,
+  "standalone_question": ""
+ },
+ "q223": {
+  "v": 2,
+  "key": "7da7ac00cdb689c3d189113651772454589ca7a4bc4e464e5f037ed747ae0d30",
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "depends_on_previous": true,
+  "standalone_question": "What is the swarupa of Jagat?"
+ },
+ "q224": {
+  "v": 2,
+  "key": "71f4f5f1b426aa8a13fa9a2c73fb722d4e6f55c9b59d0c26fb09c175a02feb63",
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "depends_on_previous": true,
+  "standalone_question": "What does Drsta mean? What does Drusyam mean?"
+ },
+ "q225": {
+  "v": 2,
+  "key": "00868179033a10a3b5751cbca8150e636aacee80e94fdff346da70dbc79791f0",
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "depends_on_previous": true,
+  "standalone_question": "Why do they say 'I' or Atma is Drsta?"
+ },
+ "q226": {
+  "v": 2,
+  "key": "022fd1393cccf3e5d95775a72b813e04573171f52fb4fd475b05835691a4c756",
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "depends_on_previous": true,
+  "standalone_question": "Please describe with illustration the Truth that 'I' is Drsta."
+ },
+ "q391": {
+  "v": 2,
+  "key": "42d6284d9149f17bb12071ffeaa65a67428628c88970b5287a95730855cbcc24",
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "depends_on_previous": true,
+  "standalone_question": "How does ahamkar (ego) act as an obstacle for aspirants (sadhaks) in their spiritual journey?"
+ },
+ "q392": {
+  "v": 2,
+  "key": "a06074b2ab82ebf033f6fa42d9bc566fff3c1d3b5f54f102dc9d06da215c54c4",
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "depends_on_previous": false,
+  "standalone_question": "What is the meaning of Dainyam?"
+ },
+ "q396": {
+  "v": 2,
+  "key": "71ce8a2bc784c424c9373616c561aebc53bc5a5badcdeeaa375044d0f597885d",
+  "provider": "nvidia",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b",
+  "depends_on_previous": false,
+  "standalone_question": ""
+ },
+ "q397": {
+  "v": 2,
+  "key": "cf091588a7d6b1b2450f62f00a8dfe4346dea772afb855a7d61408b8af115889",
+  "provider": "nvidia",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b",
+  "depends_on_previous": false,
+  "standalone_question": ""
+ }
+}

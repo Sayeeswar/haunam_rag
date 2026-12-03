@@ -1,0 +1,895 @@
+[
+  {
+    "id": "topic_creation_nature",
+    "label": "Creation/ Nature",
+    "parent": null,
+    "aliases": [],
+    "questions": [
+      19,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      222,
+      223
+    ],
+    "note": ""
+  },
+  {
+    "id": "topic_jivatma_paramatma",
+    "label": "Jivatma/ Paramatma",
+    "parent": null,
+    "aliases": [],
+    "questions": [
+      212,
+      213,
+      214,
+      215,
+      216,
+      365,
+      378
+    ],
+    "note": ""
+  },
+  {
+    "id": "topic_maya_illusion",
+    "label": "Maya/ Illusion",
+    "parent": null,
+    "aliases": [],
+    "questions": [
+      6,
+      91,
+      92,
+      101,
+      135,
+      197,
+      198
+    ],
+    "note": ""
+  },
+  {
+    "id": "topic_gunas_qualities",
+    "label": "Gunas/ Qualities",
+    "parent": null,
+    "aliases": [],
+    "questions": [
+      199,
+      200,
+      201,
+      202,
+      399,
+      441,
+      445
+    ],
+    "note": ""
+  },
+  {
+    "id": "topic_vasanas_samskars",
+    "label": "Vasanas/ Samskars",
+    "parent": null,
+    "aliases": [],
+    "questions": [
+      9,
+      10
+    ],
+    "note": ""
+  },
+  {
+    "id": "topic_manas_mind",
+    "label": "Manas/ Mind",
+    "parent": null,
+    "aliases": [],
+    "questions": [
+      11,
+      12,
+      21,
+      146,
+      147,
+      150,
+      152,
+      153,
+      154,
+      155,
+      160,
+      164,
+      167,
+      168,
+      169,
+      170,
+      241,
+      246,
+      247,
+      248,
+      249,
+      250,
+      251,
+      283,
+      301,
+      408,
+      461,
+      463,
+      477
+    ],
+    "note": ""
+  },
+  {
+    "id": "topic_buddhi_discrimination",
+    "label": "Buddhi/ Discrimination",
+    "parent": null,
+    "aliases": [],
+    "questions": [
+      48,
+      61,
+      179,
+      180,
+      181,
+      182,
+      183,
+      188,
+      189,
+      191,
+      192,
+      193,
+      194,
+      195,
+      196,
+      242
+    ],
+    "note": ""
+  },
+  {
+    "id": "topic_chittam_memory",
+    "label": "Chittam/ Memory",
+    "parent": null,
+    "aliases": [],
+    "questions": [
+      243
+    ],
+    "note": ""
+  },
+  {
+    "id": "topic_ahamkar_ego",
+    "label": "Ahamkar/ Ego",
+    "parent": null,
+    "aliases": [],
+    "questions": [
+      219,
+      220,
+      221,
+      244,
+      391,
+      393
+    ],
+    "note": ""
+  },
+  {
+    "id": "topic_body",
+    "label": "Body",
+    "parent": null,
+    "aliases": [],
+    "questions": [
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      62,
+      185,
+      186
+    ],
+    "note": ""
+  },
+  {
+    "id": "topic_senses_indriyas",
+    "label": "Senses/ Indriyas",
+    "parent": null,
+    "aliases": [],
+    "questions": [
+      68,
+      70,
+      75,
+      76,
+      77,
+      83,
+      84
+    ],
+    "note": ""
+  },
+  {
+    "id": "topic_pancha_koshas",
+    "label": "Pancha Koshas",
+    "parent": null,
+    "aliases": [],
+    "questions": [
+      438
+    ],
+    "note": ""
+  },
+  {
+    "id": "topic_pancha_koshas_annamaya_kosha",
+    "label": "Annamaya Kosha",
+    "parent": "topic_pancha_koshas",
+    "aliases": [],
+    "questions": [
+      254,
+      255,
+      256,
+      258
+    ],
+    "note": ""
+  },
+  {
+    "id": "topic_pancha_koshas_manomaya_kosha",
+    "label": "Manomaya Kosha",
+    "parent": "topic_pancha_koshas",
+    "aliases": [],
+    "questions": [
+      157
+    ],
+    "note": ""
+  },
+  {
+    "id": "topic_pancha_koshas_anandamaya_kosha",
+    "label": "Anandamaya Kosha",
+    "parent": "topic_pancha_koshas",
+    "aliases": [],
+    "questions": [
+      203,
+      204,
+      205
+    ],
+    "note": ""
+  },
+  {
+    "id": "topic_guru",
+    "label": "Guru",
+    "parent": null,
+    "aliases": [],
+    "questions": [
+      22,
+      25,
+      89,
+      103,
+      119,
+      335,
+      350,
+      447
+    ],
+    "note": ""
+  },
+  {
+    "id": "topic_disciple_shishya",
+    "label": "Disciple/ Shishya",
+    "parent": null,
+    "aliases": [],
+    "questions": [
+      290,
+      330,
+      448,
+      462,
+      464,
+      479,
+      481,
+      482
+    ],
+    "note": ""
+  },
+  {
+    "id": "topic_spiritual_vidya",
+    "label": "Spiritual Vidya",
+    "parent": null,
+    "aliases": [],
+    "questions": [
+      35,
+      36,
+      60,
+      63,
+      67,
+      71,
+      73,
+      79,
+      80,
+      93,
+      120,
+      133,
+      142,
+      144,
+      156,
+      158,
+      159,
+      161,
+      165,
+      171,
+      172,
+      173,
+      174,
+      175,
+      176,
+      177,
+      178,
+      190,
+      207,
+      208,
+      209,
+      210,
+      211,
+      217,
+      240,
+      252,
+      253,
+      257,
+      259,
+      260,
+      261,
+      262,
+      264,
+      265,
+      267,
+      268,
+      269,
+      270,
+      271,
+      272,
+      273,
+      275,
+      276,
+      277,
+      278,
+      279,
+      280,
+      281,
+      282,
+      284,
+      285,
+      286,
+      302,
+      304,
+      305,
+      306,
+      308,
+      311,
+      312,
+      313,
+      314,
+      317,
+      318,
+      320,
+      321,
+      323,
+      324,
+      325,
+      326,
+      327,
+      328,
+      331,
+      333,
+      345,
+      348,
+      351,
+      352,
+      353,
+      356,
+      357,
+      358,
+      361,
+      362,
+      363,
+      366,
+      367,
+      370,
+      371,
+      372,
+      374,
+      375,
+      376,
+      379,
+      386,
+      390,
+      392,
+      395,
+      396,
+      398,
+      402,
+      403,
+      416,
+      417,
+      422,
+      423,
+      426,
+      427,
+      428,
+      430,
+      431,
+      432,
+      467,
+      469,
+      470,
+      483
+    ],
+    "note": ""
+  },
+  {
+    "id": "topic_karma_yoga",
+    "label": "Karma Yoga",
+    "parent": null,
+    "aliases": [],
+    "questions": [
+      7,
+      8,
+      14,
+      15,
+      16,
+      23,
+      139,
+      298,
+      310,
+      373,
+      418,
+      419,
+      439
+    ],
+    "note": ""
+  },
+  {
+    "id": "topic_karma_yoga_seva",
+    "label": "Seva",
+    "parent": "topic_karma_yoga",
+    "aliases": [],
+    "questions": [
+      315,
+      425,
+      429
+    ],
+    "note": ""
+  },
+  {
+    "id": "topic_bhakti_yoga",
+    "label": "Bhakti Yoga",
+    "parent": null,
+    "aliases": [],
+    "questions": [],
+    "note": ""
+  },
+  {
+    "id": "topic_bhakti_yoga_god",
+    "label": "God",
+    "parent": "topic_bhakti_yoga",
+    "aliases": [],
+    "questions": [
+      34,
+      45,
+      46,
+      50,
+      59,
+      116,
+      130,
+      131,
+      307,
+      380
+    ],
+    "note": ""
+  },
+  {
+    "id": "topic_bhakti_yoga_bhakti_bhakta",
+    "label": "Bhakti/ Bhakta",
+    "parent": "topic_bhakti_yoga",
+    "aliases": [],
+    "questions": [
+      26,
+      127,
+      134,
+      297,
+      337,
+      387,
+      394,
+      407,
+      420,
+      421,
+      433
+    ],
+    "note": ""
+  },
+  {
+    "id": "topic_bhakti_yoga_sharanagati",
+    "label": "Sharanagati",
+    "parent": "topic_bhakti_yoga",
+    "aliases": [],
+    "questions": [
+      2,
+      3,
+      292,
+      346,
+      414
+    ],
+    "note": ""
+  },
+  {
+    "id": "topic_jnana_yoga",
+    "label": "Jnana Yoga",
+    "parent": null,
+    "aliases": [],
+    "questions": [],
+    "note": ""
+  },
+  {
+    "id": "topic_jnana_yoga_atma_vichara",
+    "label": "Atma Vichara",
+    "parent": "topic_jnana_yoga",
+    "aliases": [
+      "(who am i enquiry)"
+    ],
+    "questions": [
+      1,
+      4,
+      49,
+      53,
+      54,
+      94,
+      104,
+      105,
+      106,
+      107,
+      108,
+      109,
+      110,
+      111,
+      112,
+      113,
+      114,
+      115,
+      118,
+      218,
+      224,
+      225,
+      226,
+      227,
+      228,
+      229,
+      230,
+      231,
+      232,
+      233,
+      234,
+      235,
+      236,
+      237,
+      238,
+      239,
+      266,
+      360
+    ],
+    "note": ""
+  },
+  {
+    "id": "topic_jnana_yoga_atma_jnana",
+    "label": "Atma Jnana",
+    "parent": "topic_jnana_yoga",
+    "aliases": [],
+    "questions": [
+      13,
+      47,
+      51,
+      52,
+      56,
+      57,
+      58,
+      65,
+      72,
+      95,
+      97,
+      117,
+      206,
+      274,
+      319,
+      329,
+      354,
+      442
+    ],
+    "note": ""
+  },
+  {
+    "id": "topic_jnana_yoga_jnani",
+    "label": "Jnani",
+    "parent": "topic_jnana_yoga",
+    "aliases": [],
+    "questions": [
+      5,
+      17,
+      20,
+      90,
+      96,
+      98,
+      99,
+      137,
+      140,
+      141
+    ],
+    "note": ""
+  },
+  {
+    "id": "topic_atma_bodha",
+    "label": "Atma Bodha",
+    "parent": null,
+    "aliases": [],
+    "questions": [],
+    "note": "08–03–2016 to 18–3–2016 (Pages No. 50 - 63)"
+  },
+  {
+    "id": "topic_sadhana",
+    "label": "Sadhana",
+    "parent": null,
+    "aliases": [
+      "347, 349, 359, 364, 368, 369, 377, 381 to 385, 397, 400, 404 to 406, 410, 415, 434 to"
+    ],
+    "questions": [
+      18,
+      64,
+      88,
+      100,
+      102,
+      121,
+      122,
+      123,
+      124,
+      129,
+      132,
+      166,
+      287,
+      289,
+      291,
+      293,
+      294,
+      295,
+      296,
+      299,
+      300,
+      303,
+      309,
+      316,
+      322,
+      332,
+      334,
+      338,
+      339,
+      340,
+      341,
+      342,
+      343,
+      344,
+      437,
+      440,
+      443,
+      444,
+      446,
+      450,
+      451,
+      457,
+      466,
+      473,
+      474,
+      478,
+      480,
+      488,
+      489,
+      490,
+      491
+    ],
+    "note": ""
+  },
+  {
+    "id": "topic_sadhana_shravan_manan_nidhi_dhyasana",
+    "label": "Shravan, manan, nidhi-dhyasana",
+    "parent": "topic_sadhana",
+    "aliases": [],
+    "questions": [
+      336
+    ],
+    "note": ""
+  },
+  {
+    "id": "topic_sadhana_restraint_of_senses",
+    "label": "Restraint of senses",
+    "parent": "topic_sadhana",
+    "aliases": [],
+    "questions": [
+      66,
+      69,
+      74,
+      78,
+      81,
+      82,
+      85,
+      125,
+      355
+    ],
+    "note": ""
+  },
+  {
+    "id": "topic_sadhana_mind_control",
+    "label": "Mind control",
+    "parent": "topic_sadhana",
+    "aliases": [],
+    "questions": [
+      21,
+      24,
+      37,
+      55,
+      86,
+      87,
+      126,
+      143,
+      145,
+      148,
+      149,
+      151,
+      160,
+      162,
+      163,
+      184,
+      301,
+      409,
+      411,
+      412,
+      413,
+      424
+    ],
+    "note": ""
+  },
+  {
+    "id": "topic_detachment_vairagya",
+    "label": "Detachment/ Vairagya",
+    "parent": null,
+    "aliases": [],
+    "questions": [
+      138,
+      388,
+      389
+    ],
+    "note": ""
+  },
+  {
+    "id": "topic_bliss_ananda",
+    "label": "Bliss/ Ananda",
+    "parent": null,
+    "aliases": [],
+    "questions": [
+      128,
+      136,
+      288,
+      401
+    ],
+    "note": ""
+  },
+  {
+    "id": "topic_mounam_silence",
+    "label": "Mounam/ Silence",
+    "parent": null,
+    "aliases": [],
+    "questions": [
+      187,
+      449
+    ],
+    "note": ""
+  },
+  {
+    "id": "topic_moral_stories",
+    "label": "Moral Stories",
+    "parent": null,
+    "aliases": [
+      "Neeti Kathalu"
+    ],
+    "questions": [
+      17,
+      93,
+      96,
+      100,
+      272,
+      322,
+      327,
+      373,
+      377,
+      378,
+      402,
+      404,
+      410,
+      413,
+      421,
+      428,
+      432,
+      435,
+      436,
+      437,
+      438,
+      439,
+      440,
+      444,
+      445,
+      450
+    ],
+    "note": ""
+  },
+  {
+    "id": "topic_deep_contentment",
+    "label": "Deep Contentment/ Samtrupti",
+    "parent": null,
+    "aliases": [],
+    "questions": [
+      452,
+      453
+    ],
+    "note": ""
+  },
+  {
+    "id": "topic_bad_qualities_durgunas",
+    "label": "Bad qualities/ Durgunas",
+    "parent": null,
+    "aliases": [],
+    "questions": [
+      454,
+      459
+    ],
+    "note": ""
+  },
+  {
+    "id": "topic_atma_jnana_self_knowledge",
+    "label": "Atma Jnana/ Self-knowledge.",
+    "parent": null,
+    "aliases": [
+      "Atma Sakshatkar/ Direct Experience"
+    ],
+    "questions": [
+      458,
+      465
+    ],
+    "note": ""
+  },
+  {
+    "id": "topic_karma_rahitya_karma_yoga",
+    "label": "Karma Rahitya/ Karma Yoga",
+    "parent": null,
+    "aliases": [],
+    "questions": [
+      455,
+      456
+    ],
+    "note": ""
+  },
+  {
+    "id": "topic_mantra_nama_smaran",
+    "label": "Mantra/ Nama Smaran",
+    "parent": null,
+    "aliases": [],
+    "questions": [],
+    "note": ""
+  },
+  {
+    "id": "topic_mantra_nama_smaran_chanting_the_name",
+    "label": "Chanting the name",
+    "parent": "topic_mantra_nama_smaran",
+    "aliases": [],
+    "questions": [
+      40
+    ],
+    "note": ""
+  },
+  {
+    "id": "topic_peaceful_life_life_s_goal",
+    "label": "Peaceful life/ Life's goal",
+    "parent": null,
+    "aliases": [],
+    "questions": [
+      468,
+      471,
+      475,
+      476,
+      485,
+      487
+    ],
+    "note": ""
+  }
+]

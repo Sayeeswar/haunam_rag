@@ -1,0 +1,315 @@
+{
+ "id": "20261203-195303-83d885",
+ "title": "What are the Vasanas and we can come over vasanas with exam…",
+ "created": "2026-12-03T19:53:03",
+ "updated": "2026-12-03T19:58:37.222550",
+ "messages": [
+  {
+   "role": "user",
+   "content": "What are the Vasanas and we can come over  vasanas with example",
+   "query": "What are vasanas? | How can we overcome vasanas? Please include an example.",
+   "corrected": "What are vasanas, and how can we overcome vasanas? Please include an example."
+  },
+  {
+   "role": "assistant",
+   "content": "### What are vasanas?\nVasanas are the subtle impressions and tendencies carried with birth that shape your personality (vyakti-twam) and nature (naijamu). [Q9, p.12] They are born when actions are done with doer-ship and their consequences are experienced; these experiences over many lives get stored in subtle form in the depths of your heart. [Q9, p.12] They stay hidden where buddhi cannot reach; when they surface, they appear as thoughts in the brain. [Q9, p.12] Touching the illusory “I” (mithya nenu), they push the mind outward, bind it to objects, emotions, and thoughts, and drive worldly action through the senses. [Q9, p.12] Your swabhava, behavior, tastes, interests, outlook, feelings, and habits reflect them; your worldly interests and outlook follow them. [Q9, p.12]\n\nThe mind itself is of the form of samskars (vasanas); they differ for each jiva and give rise to many kinds of thoughts and feelings. [Q331, p.143] The “I” felt as aham vritti, in association with vasana, becomes mind’s inclinations (manah pravritti) and shelters all mind–body activity. [Q235, p.102]\n\nThey are obstacles to Atma Jnana, so cleansing them must be your life goal. [Q10, p.13] A vasana-thought put into action becomes stronger; if you stop it from becoming action, it weakens. [Q10, p.13] Past vishaya vasanas in the antahkarana block the taste of Vedanta; purify the antahkarana and purge past vasanas to understand. [Q377, p.183] To abide in ananda, the vasanas gathered over lives must be uprooted from the roots. [Q128, p.77]\n\n### How can we overcome vasanas? Please include an example.\n- Know how vasanas work. They are born when you do karmas with doer-ship and experience their fruits; over many lives they are stored in subtle form in the depths of your heart. They surface as thoughts in the brain, push the mind outward, and drive your tastes, interests, and behavior. Hence cleansing is necessary for spiritual growth. [Q9, p.12]\n\n- Don’t let a vasana-thought turn into action. When a thought of the form of vasana is put into action, it becomes stronger. If you stop it from becoming action, it gets weakened. Make this your life goal. [Q10, p.13]\n\n- Restrain the senses. If the senses are restrained, even if vishaya-related vasanas arise, they stay latent. If they do not stay latent, it is a failure in sadhana of restraining the senses. [Q400, p.207]\n\n- Be vigilant at the gate of action. Vasanas form from your thoughts, speech, and deeds; so be cautious about the thoughts you get and the actions you take. Before any action, enquire with Buddhi into its good and bad. [Q16, p.15]\n\n- Work as worship, without doer-ship or desire for fruit. Let go of likes and dislikes, believe every work is God’s work, keep attention on God while acting carefully with the senses, and offer all as prayer. Then the work does not bind you, purifies you, and new vasanas are not formed. By complete surrender (sharanagati) you become Jivan Muktha. What raises you is nishkama karma. The binding is not in work, but in “I am doing.” [Q16, p.15]\n\n- Drop kartrutwa. Attachment to doer-ship produces vasanas and brings birth; when vasanas are destroyed, the chain of birth and death ends. [Q172, p.92]\n\nExample:\n- Like playing a two-sided drum: if an off-sound comes, skill is lacking; with skill, no wrong sound arises. Likewise, when the senses are restrained, even if vasanas arise, they remain latent. If they don’t remain latent, there is failure in sense-restraint sadhana. [Q400, p.207]\n\n- Also, when a vasana-thought appears in you, notice it and do not act on it; by not letting it become action, that vasana weakens. [Q10, p.13; Q9, p.12]",
+   "sources": [
+    {
+     "ref_id": "q009",
+     "kind": "qa",
+     "label": "Q9",
+     "num": 9,
+     "title": null,
+     "question": "Swami, What are 'vasanas'? how do they affect life?",
+     "standalone_question": null,
+     "text": "Human personality (vyakti-twam) gets affected by Vasanas. They come along with birth. In daily life individual increases their interests, habits that generate some more vasanas. Their collective effect determines the individual's nature (naijamu). Good actions are done by those who have good vasanas. Those with bad vasanas do actions which further increases the bad in them. Therefore cleansing of vasanas is quite necessary for the spiritual growth of man. 'Vasana' gets born when actions (karmas) are done with doer-ship and their consequences are experienced. Experiences of action consequences (karma phala) over many lives is stored in subtle form in the depths of one's heart. These hidden vasanas in the heart cannot be reached by Buddhi (discriminating intellect). When they appear as thoughts in our brain, only then we realize these vasanas. Individual's worldly interests and outlook is in accordance to the vasanas. Due to the mechanism of vasanas individual's swabhava (nature), behavior, tastes, interests, outlook, feelings, habits reflect the vasanas. In your heart when the hidden vasanas start manifesting, they contact the illusory 'I' (mithya nenu), reflect in the brain as thought, leading to mind getting externalized (pravrutta maindi). Mind unable to bear the pressure of inspiring thoughts, becomes externalized and gets stuck in the objects, emotions, and thoughts (O,E,T); conducts worldly affairs through the senses rendering the body functional. While seeing the names and forms of the world, wanders in the O, E, T generated by mind, living the way mind dictates, experiencing the happiness and suffering of the diversity, man continues his life journey in this field of action (world).",
+     "session": "2015-08-09T06:20",
+     "pdf_page": 12,
+     "topics": [
+      "Vasanas/ Samskars"
+     ],
+     "score": 0.5925437310020428,
+     "source": "vector+bm25+graph",
+     "reasons": [
+      "reranked: relevance 0.53",
+      "vector match 0.673",
+      "keyword match (BM25 6.5, 100% of best)",
+      "previous question before Q10 (same session)",
+      "same index topic 'Vasanas/ Samskars' as Q10",
+      "shares concept Vasanas (latent tendencies) with Q10"
+     ],
+     "cite": "[Q9, p.12]",
+     "found_for": [
+      "What are vasanas?",
+      "How can we overcome vasanas? Please include an example."
+     ]
+    },
+    {
+     "ref_id": "q010",
+     "kind": "qa",
+     "label": "Q10",
+     "num": 10,
+     "title": null,
+     "question": "Swami, How do vasanas get strengthened ?",
+     "standalone_question": null,
+     "text": "These vasanas are the obstacles to Atma Jnana (Self realization). Hence, getting rid of these vasanas need to be taken as life goal. What you earned with great interest in prior lives, you need to make effort in this life to get rid of them. When a thought of the form of vasana is put into action, that makes it stronger. When we stop it from becoming action, it gets weakened !",
+     "session": "2015-08-09T06:20",
+     "pdf_page": 13,
+     "topics": [
+      "Vasanas/ Samskars"
+     ],
+     "score": 0.32779014277195484,
+     "source": "vector+bm25+graph",
+     "reasons": [
+      "reranked: relevance 0.16",
+      "vector match 0.664",
+      "keyword match (BM25 6.2, 95% of best)",
+      "next question after Q9 (same session)",
+      "same index topic 'Vasanas/ Samskars' as Q9",
+      "shares concept Vasanas (latent tendencies) with Q172"
+     ],
+     "cite": "[Q10, p.13]",
+     "found_for": [
+      "What are vasanas?",
+      "How can we overcome vasanas? Please include an example."
+     ]
+    },
+    {
+     "ref_id": "q331",
+     "kind": "qa",
+     "label": "Q331",
+     "num": 331,
+     "title": null,
+     "question": "Swami, What is Avastha Trayam (three fold states) ?",
+     "standalone_question": null,
+     "text": "Although Prana is one, but the mind of the form of samskars (vasanas), is different for each and every Jiva, and is the basis for giving rise to many kinds of thoughts and feelings. This is Jivatma Bhava. Jiva is experiencing threefold states and continuing the life journey. Mind combined with organs of knowledge through body performing karmas in the vishaya prapancha (subjects/ objects/ topics/ world) is called awake state (Jagrat). Viewing the experiences of awake state in sleep is dream state (swapna). Actually all things known in dream state are mind generated. That is why the snake seen in dream cannot be hit with the stone next to you. This mind when it merges and gets into suffering free state is called causal state (sushupti). All these are in our experience. These three states are distinct from each other, and since they are limited to themselves, hence not real, but realizing that consciousness of Atma which is the basis for these is the reality, Jiva is able to experience the state of Atma from Jiva state.",
+     "session": "2018-02-12T10:00",
+     "pdf_page": 143,
+     "topics": [
+      "Spiritual Vidya"
+     ],
+     "score": 0.2667895223535324,
+     "source": "bm25",
+     "reasons": [
+      "reranked: relevance 0.15",
+      "keyword match (BM25 2.8, 44% of best)"
+     ],
+     "cite": "[Q331, p.143]",
+     "found_for": [
+      "What are vasanas?"
+     ]
+    },
+    {
+     "ref_id": "q400",
+     "kind": "qa",
+     "label": "Q400",
+     "num": 400,
+     "title": null,
+     "question": "Swami, what are we to do to cleanse all our sins ?",
+     "standalone_question": null,
+     "text": "Every day pray and plead to Sun and Fire to protect you from the sins committed in anger. That is the reason you are made to utter Surya Ashtakam and Agni Hotra mantras while doing homam (fire ceremony). Also to destroy the sins committed unknowingly. The nature of man (swabhava) stands on four pillars. First is behavior. After that comes discipline. Then comes performing duties. Fourth one is devotion. These four together build the human personality. In life unexpected events keep happening. Someone suddenly could die with some disease. Maybe subjected to unexpected accidents. You cannot imagine them occurring. Nothing one can do after it takes place. What cannot be changed and what cannot be erased from the mind, one must accept it whole heartedly. In a person's lifetime bad times don't stay forever, good times come. Because circumstances got distorted, one must not resort to crooked behavior, and adharma. Living among obstacles is a skill, patience. Do not get closer to adharma and farther from God. Man seeking liberation pleads to entire devatas, but agonies don't go away. When one's aham (ego) is let go, what liberation? they themself become liberation. When playing the two-sided drum if a sound comes that is not what you wanted, then it means you do not have that skill. If one is skilled, then mis-sound does not come. Likewise, when senses are restrained, even if vishaya related vasanas arise, they stay latent. If they do not stay latent, then it is a failure in sadhana of restraining the senses.",
+     "session": "2018-03-21T06:20",
+     "pdf_page": 207,
+     "topics": [],
+     "score": 0.2286601746877014,
+     "source": "vector+bm25",
+     "reasons": [
+      "reranked: relevance 0.03",
+      "vector match 0.660",
+      "keyword match (BM25 4.6, 63% of best)"
+     ],
+     "cite": "[Q400, p.207]",
+     "found_for": [
+      "How can we overcome vasanas? Please include an example."
+     ]
+    },
+    {
+     "ref_id": "q128",
+     "kind": "qa",
+     "label": "Q128",
+     "num": 128,
+     "title": null,
+     "question": "Swami, what is bliss (ananda)?",
+     "standalone_question": "After you said to let go of disturbances (Ashanti) and enjoy bliss, what is bliss (ananda)?",
+     "text": "Bliss is man's natural state (sahaja stithi). It is not something one can get through external sources. Those who transcend the body, senses, mind, and buddhi and reach Atma stithi (state), only they can experience bliss (Ananda). When you get what you desired or it occurs, it results in only temporary contentment. Contentment (trupti) is different from bliss (Anand). One who lives in bliss does not need anything else in this world. Some fall into the illusion that they are living blissfully (Anand) by living in this world, participating in worldly matters enthusiastically, and leading successful lives. That is not Anand. That is only physical comfort and joy, and sensory pleasure. A person when they reach to complete yogic state (sampoorna yoga stithi) only they can enjoy the bliss (Anand). Currently, every one is habituated to bodily joy/ comfort, pleasure of the senses, and through them getting happiness and contentment, getting deluded into thinking that is Ananda, are getting weaker in all aspects. Ananda is a state only. There are no descriptions, elaborations, estimations, highs and lows in it. For that, Jiva feeling needs to completely melt away, and Ahamkar (ego) needs to go. Entire samskars (vasanas) from lives after lives need to be uprooted from the roots. Therefore start making effort to attain Ananda.",
+     "session": "2016-10-10T12:25",
+     "pdf_page": 77,
+     "topics": [
+      "Bliss/ Ananda"
+     ],
+     "score": 0.22040404414542447,
+     "source": "vector",
+     "reasons": [
+      "reranked: relevance 0.08",
+      "vector match 0.548"
+     ],
+     "cite": "[Q128, p.77]",
+     "found_for": [
+      "What are vasanas?"
+     ]
+    },
+    {
+     "ref_id": "q015",
+     "kind": "qa",
+     "label": "Q15",
+     "num": 15,
+     "title": null,
+     "question": "It is said that life proceeds according to Prarabda, and without God's permission nothing will happen. How should one understand this, Swami?",
+     "standalone_question": "In the context of Karma Yoga, where one offers all actions to God and renounces the fruit, it is said that life proceeds according to Prarabda, and without God's permission nothing will happen. How should one understand this?",
+     "text": "All your actions are dependent on your mind. All thoughts depend on the vasanas hidden and un-manifest in your heart. These vasanas were all earned by you with great relish (preeti). Journey of the body has to proceed on this karma bhoomi (land of action) in accordance to these vasanas. Hence the prarabda karma that you have to experience is already pre-determined. Whether you like or dislike, journey of your body follows prarabda. All actions, instances related to the body are gathered, provided by your prarabda. Outside of the prarabda human cannot do anything for their body. Karta (doer) is Iswara's command, and karma will proceed on its own in accordance to that. Which upadhi (limitation, covering) needs to do which work, it does that. Body itself is prarabda ! Whatever purpose this body arrived for, that work takes place on its own. Work is done by your body, and not by you. That is why, whatever needs to happen according to prarabda karma will happen, no matter how much you try to prevent. What is not meant to happen will not, no matter how much you try. Based on this, recognize that some divine power (shakti) is making us dance. Because of that force you are getting affected, and you need to let go of the belief that 'I am doing'. There is only one power (shakti), thinking that you are separate from it leads to complications (chikkulu). Stay without bondage by putting the burden on Iswara, and on its own whatever needs to happen will happen. Human body came on earth for the sake of performing karmas. There is the notion that by performing actions one can get desired results. The one who performs karma in this world is you, yet the results or consequences of those karmas is decided by Iswara, karma phala pradata, residing in your heart. In short, work is in our hands but the results are not.",
+     "session": "2015-08-24T22:15",
+     "pdf_page": 15,
+     "topics": [
+      "Karma Yoga"
+     ],
+     "score": 0.21152423884340482,
+     "source": "bm25+graph",
+     "reasons": [
+      "reranked: relevance 0.03",
+      "keyword match (BM25 4.4, 60% of best)",
+      "shares concept Vasanas (latent tendencies) with Q10",
+      "shares concept Vasanas (latent tendencies), Karta (doer), Karma phala (fruits of action) with Q9"
+     ],
+     "cite": "[Q15, p.15]",
+     "found_for": [
+      "How can we overcome vasanas? Please include an example."
+     ]
+    },
+    {
+     "ref_id": "q172",
+     "kind": "qa",
+     "label": "Q172",
+     "num": 172,
+     "title": null,
+     "question": "Swami, How does one get birth?",
+     "standalone_question": null,
+     "text": "Attachment to doership (kartrutwa) is the cause for producing vasanas. Effect of vasanas from past life results in birth. Till vasanas are entirely destroyed, no Jivi can get out of the birth and death cycle. So in some birth or other in the end, Jivi breaks away from Karma shackles or chains and merges into the supreme paramatma. That is for certain.",
+     "session": "2016-12-28",
+     "pdf_page": 92,
+     "topics": [
+      "Spiritual Vidya"
+     ],
+     "score": 0.2110623614764824,
+     "source": "bm25",
+     "reasons": [
+      "reranked: relevance 0.02",
+      "keyword match (BM25 5.9, 80% of best)"
+     ],
+     "cite": "[Q172, p.92]",
+     "found_for": [
+      "How can we overcome vasanas? Please include an example."
+     ]
+    },
+    {
+     "ref_id": "q016",
+     "kind": "qa",
+     "label": "Q16",
+     "num": 16,
+     "title": null,
+     "question": "Swami, how to perform karmas? henceforth how to get Jivan Mukthi ?",
+     "standalone_question": "Given that prarabda determines the body's journey and Iswara controls the results of actions while we should surrender doership and put the burden on Iswara, how should one perform karmas, and how can one attain Jivan Mukthi?",
+     "text": "Based on the thoughts you get, the speech you utter, the actions you perform, vasanas are formed. Therefore, you need to be cautious about the thoughts you get and the actions you take. Prior to whatever action you engage in, you must enquire into the good-bad of those actions with your Buddhi. Karmas must be done, but while doing them if one keeps getting tossed up and down in the ocean of karma, one cannot attain Moksha-siddhi (liberation). You do work and expect, desire results. If results are in line with expectations you are elated, if not you grieve. That is, happiness and grief are born out of your interest and desire. One readily does the work one likes, but don't like to do the work one dislikes. But, the secret of karma is not that. The feeling that one must work, or not do the work, is bondage. According to Prarabda whatever needs to happen, only that will happen. If there is no destiny (vidhi) for you to do, then no matter how much you hunt for it, you cannot get it. If there is destiny to happen, you cannot escape no matter what the circumstances. Destiny will definitely make it happen. Letting go of thoughts and imaginations, without heeding the likes dislikes, believing every work is God's work, putting attention on God while performing actions with senses carefully, then that work is no longer work, but an offering and a prayer to God ! The work done with this kind of prayer to God does not bind you. It purifies you and takes you to an elevated state. You must include the God feeling in every work you undertake. Not for the sake of results, but must do actions with the feeling 'this is my good fortune'. Before you undertake any work, remember God and surrender by saying 'Swami i am your sevak (servant), utilize me whichever way you wish', then you would not have any worry or anxiety. Attention on God must not be lost under any circumstances. If you forget your attention and get involved in the karma, ahamkar (ego) will naturally rise and leads you into turmoil. Even though it is difficult to harmonize, one must not give up the effort. As one practices like this, the burden of karma does not fall on them, and new vasanas are not formed. In this world a Jiva cannot refrain from doing karma. Without karma, body sustenance and journey is not possible. According to prarabda, body will perform variety of unpreventable actions. Therefore, why does one say that they are doing the actions done by body? It means you are becoming one with body and feel that 'I am the doer'. You need to notice that work does not bind you, but the feeling 'I am doing' binds you. Every action done without seeking any result or fruit is equivalent to Yajna (sacrifice). By letting go of karma phala (fruit of action) and performing action one can attain the state of equanimity. As you keep performing karmas without seeking the results, God will give whatever you need. Must keep purity of mind as the goal. Without purity life does not become worthwhile (sarthakamu). By complete surrender (sharanagati) to God, one can become Jivan Muktha. What takes a man to higher state, and energizes is Nishkama karma (selfless seva). If you conduct your duties in a way you become dear to God, then that itself is Yoga. Paramatma who is Karma phala pradatha (bestows results), moksha pradatha (gives liberation) is not somewhere in Vaikuntha or Kailasa. The cause of animate and inanimate is in the depths of your heart. Just the way manushyatvam (humanness), mumukshatvam (desire for liberation), maha purush sampark (nearness or contact with saints) are attained due to grace of God, similarly the feeling and conviction of oneness (advaita bhaav) is attained by God's grace (iswara anugraham). God, the director of Karma's principle (tatva) is understood when the feeling of oneness sprouts in you. The Jivatma that takes the life form according to the prior lives karmas, does not have to suffer in the cycle of birth and death. Devoid of ahamkar ('Iness') and mamakar ('my-ness' or mine-ness), and performing actions selflessly, one must seek freedom from rebirth. Results of karmas are impermanent (anityam), trivial (alpamu), and should not become cause for suffering. Do not get stuck in wheel of birth and death. When Karmas that can give permanent, and simple bliss are performed as an offering to God, then that Jiva is indeed free (mukthi).",
+     "session": "2015-08-24T22:15",
+     "pdf_page": 15,
+     "topics": [
+      "Karma Yoga"
+     ],
+     "score": 0.2105611241014174,
+     "source": "bm25+graph",
+     "reasons": [
+      "reranked: relevance 0.02",
+      "keyword match (BM25 7.4, 100% of best)",
+      "shares concept Vasanas (latent tendencies), Karma phala (fruits of action), Karta (doer) (+1 more) with Q9"
+     ],
+     "cite": "[Q16, p.15]",
+     "found_for": [
+      "How can we overcome vasanas? Please include an example."
+     ]
+    },
+    {
+     "ref_id": "q377",
+     "kind": "qa",
+     "label": "Q377",
+     "num": 377,
+     "title": null,
+     "question": "Swami, How to know ultimate spiritual principle (Paramarth) as is?",
+     "standalone_question": null,
+     "text": "Keeping a piece of salt in the mouth and eating a dessert, no matter how sweet it is, it will taste salty. Actual taste is not known. Similarly, keeping past vishaya vasanas in the inner instrument (antahkarana), no matter how great a Vedanta you listen to, you cannot understand. Dhar-eshana, Dhan-eshana, Putreshana - threefold eshanas (three fold attachments - spouse, money, progeny). King Dhritarashtra's inner instrument was boiling with these three eshanas, and he heard Bhagavad Gita from Sanjaya, so what was his fate? Thats it! Could not imbibe! When hearing Vedanta, purify antahkarana, purge past vasanas, must listen to it with purified antahkarana. Do not give room in the mind to other vishaya, give room only to vishaya being told. Only then Paramatma principle as it is gets known. Today, mind has only two states (avasthas). 1) Shoonya avastha ... that is sleep 2) Vikshepa avastha .. that is state of restlessness/ roaming. Besides these two, there is the third Ekagra avastha (one pointedness). Very few good people (punya atmas) have it. When attention is focused on what is being told, one understands Vedanta. It is not possible for anyone to ascertain or describe Paramatma as so and so. So, this impossible vishaya has to be ground up in many ways and fed. Just the way one eats varieties of dishes, and baked goods, likewise Paramatma needs to be grasped with varieties of parables, examples, analogies, inferences, and experiences. Only then imperishable Paramatma is perceived. A thing in front of us can be spoken of by describing its form, its qualities, its characteristics, its dimensions, and hence ascertained as 'like this'. But, Paramatma which is formless, quality less, subtlest of subtle, how to specify it? Since it cannot be specified (nirdesham) it is called Anirdesyam. Paramatma is Aprameya (indescribable, immeasurable) i.e. it has no parallel. That which is reached with direct proof is called Prameya object. Paramatma is unreachable. Senses cannot get hold of Paramatma. Mind cannot imagine. That is why, who can know the one who knows everything? so said Maharshi Yagnavalkya, which means knowing can be only through experience. In the world there are some experiences that cannot be described. One teacher punished the student by beating him with a cane like an animal. Student started wailing. After sometime teacher asked the student \"why are you crying\"? He said \"you punished me and i am crying due to pain\". \"How much is the pain\" asked the teacher. \"Very painful\" he said. \"Very means how much\" said the teacher. \"Give me that cane. you will know 'how much' is that\" said the student. Similarly, Paramatma cannot be described in words. It is known by experience. If you have to express an opinion about anything, that has to be visible, has to be Vyaktam. But Paramatma is not visible. Not only not visible to the eyes but to any of the senses. Because, it is the subtlest of subtle. Subtle air is known by the skin. Space is of sound quality, hence known by the ear. But Paramatma is not reachable by any of the senses. Hence he is Indriya Agochara. To determine an object as something, it is done by four characteristics of Jati (species), Guna (quality), Kriya (activity), Sambandh (relationship). Paramatma is devoid of all these four, so how to specify? But, there is a clever way (upaya) which can describe Paramatma. It is, 'Atat Vyavritti' characteristic. If you say what is that, Tat means that. So saying 'Paramatma Atat' means 'not that', that is not Paramatma. That is Anatma. These Atat form objects - Anatma things - Mithya things, if they are rejected one by one, Neti - Neti, Na - iti Na -iti, Not this, Not this, what is left over is Paramatma. Avyakta Paramatma can be made Vyakta like this, that is the way to know him. I remembered something, i will tell you. Sita Devi during forest dwelling time when she was at Sage Atri ashram, and all the wives of Rishis asked her \"mother, who is your husband?\" In those times showing one's husband by pointing with a finger was inappropriate, hence Sita Devi kept silent. Then one of them pointed and asked \"mother, is that your husband?\" She nodded her head indicating 'no'. In this manner as each of the men were pointed and asked, Sita Devi said no by shaking her head. In the end only one was left. Then all of them understood. That one is Rama, husband of Sita Devi. That is, as we separate out those who are not Rama saying neti - neti, we get to know the only one left behind is Rama. Similarly, Atma vasthu is Avyakta, while Anatma vastu is Vyakta. Atma vastu is mixed up with Anatma vastu. Therefore Anatma vastu is set aside using neti - neti, one gets to know what is left over is Atma vastu.",
+     "session": "2018-03-09T09:45",
+     "pdf_page": 183,
+     "topics": [
+      "Moral Stories"
+     ],
+     "score": 0.19980968103915828,
+     "source": "bm25+graph",
+     "reasons": [
+      "reranked: relevance 0.04",
+      "keyword match (BM25 3.6, 56% of best)",
+      "shares concept Vasanas (latent tendencies), Mithya (unreal), Indriyas (senses) with Q9",
+      "shares concept Vasanas (latent tendencies), Paramatma, Asakti (attachment) with Q172"
+     ],
+     "cite": "[Q377, p.183]",
+     "found_for": [
+      "What are vasanas?"
+     ]
+    },
+    {
+     "ref_id": "q235",
+     "kind": "qa",
+     "label": "Q235",
+     "num": 235,
+     "title": null,
+     "question": "Swami, what is its nature ?",
+     "standalone_question": "What is the nature of 'I'?",
+     "text": "It is felt as Aham sphurana, becoming one with body as Aham Vritti ('I' thought), in association with vasana transforms into mind's inclinations (manah pravritti), becomes shelter to the mind body activities and affairs.",
+     "session": "2017-01-09",
+     "pdf_page": 102,
+     "topics": [
+      "Atma Vichara"
+     ],
+     "score": 0.18570356462841062,
+     "source": "bm25",
+     "reasons": [
+      "reranked: relevance 0.02",
+      "keyword match (BM25 4.5, 70% of best)"
+     ],
+     "cite": "[Q235, p.102]",
+     "found_for": [
+      "What are vasanas?"
+     ]
+    }
+   ],
+   "parts": [
+    {
+     "question": "What are vasanas?",
+     "refs": [
+      "q009",
+      "q010",
+      "q331",
+      "q128",
+      "q377",
+      "q235"
+     ],
+     "draft": "Vasanas are the subtle impressions and tendencies carried with birth that shape your personality (vyakti-twam) and nature (naijamu). [Q9, p.12]\nThey are born when actions are done with doer-ship and their consequences are experienced; these experiences over many lives get stored in subtle form in the depths of your heart. [Q9, p.12]\nThey stay hidden where buddhi cannot reach; when they surface, they appear as thoughts in the brain. [Q9, p.12]\nTouching the illusory “I” (mithya nenu), they push the mind outward, bind it to objects, emotions, and thoughts, and drive worldly action through the senses. [Q9, p.12]\nYour swabhava, behavior, tastes, interests, outlook, feelings, and habits reflect them; your worldly interests and outlook follow them. [Q9, p.12]\n\nThe mind itself is of the form of samskars (vasanas); they differ for each jiva and give rise to many kinds of thoughts and feelings. [Q331, p.143]\nThe “I” felt as aham vritti, in association with vasana, becomes mind’s inclinations (manah pravritti) and shelters all mind–body activity. [Q235, p.102]\n\nThey are obstacles to Atma Jnana, so cleansing them must be your life goal. [Q10, p.13]\nA vasana-thought put into action becomes stronger; if you stop it from becoming action, it weakens. [Q10, p.13]\nPast vishaya vasanas in the antahkarana block the taste of Vedanta; purify the antahkarana and purge past vasanas to understand. [Q377, p.183]\nTo abide in ananda, the vasanas gathered over lives must be uprooted from the roots. [Q128, p.77]",
+     "model": "openai / gpt-5",
+     "error": null
+    },
+    {
+     "question": "How can we overcome vasanas? Please include an example.",
+     "refs": [
+      "q010",
+      "q009",
+      "q400",
+      "q015",
+      "q172",
+      "q016"
+     ],
+     "draft": "- Know how vasanas work. They are born when you do karmas with doer-ship and experience their fruits; over many lives they are stored in subtle form in the depths of your heart. They surface as thoughts in the brain, push the mind outward, and drive your tastes, interests, and behavior. Hence cleansing is necessary for spiritual growth. [Q9, p.12]\n\n- Don’t let a vasana-thought turn into action. When a thought of the form of vasana is put into action, it becomes stronger. If you stop it from becoming action, it gets weakened. Make this your life goal. [Q10, p.13]\n\n- Restrain the senses. If the senses are restrained, even if vishaya-related vasanas arise, they stay latent. If they do not stay latent, it is a failure in sadhana of restraining the senses. [Q400, p.207]\n\n- Be vigilant at the gate of action. Vasanas form from your thoughts, speech, and deeds; so be cautious about the thoughts you get and the actions you take. Before any action, enquire with Buddhi into its good and bad. [Q16, p.15]\n\n- Work as worship, without doer-ship or desire for fruit. Let go of likes and dislikes, believe every work is God’s work, keep attention on God while acting carefully with the senses, and offer all as prayer. Then the work does not bind you, purifies you, and new vasanas are not formed. By complete surrender (sharanagati) you become Jivan Muktha. What raises you is nishkama karma. The binding is not in work, but in “I am doing.” [Q16, p.15]\n\n- Drop kartrutwa. Attachment to doer-ship produces vasanas and brings birth; when vasanas are destroyed, the chain of birth and death ends. [Q172, p.92]\n\nExample:\n- Like playing a two-sided drum: if an off-sound comes, skill is lacking; with skill, no wrong sound arises. Likewise, when the senses are restrained, even if vasanas arise, they remain latent. If they don’t remain latent, there is failure in sense-restraint sadhana. [Q400, p.207]\n\n- Also, when a vasana-thought appears in you, notice it and do not act on it; by not letting it become action, that vasana weakens. [Q10, p.13; Q9, p.12]",
+     "model": "openai / gpt-5",
+     "error": null
+    }
+   ],
+   "model": "split: openai / gpt-5 · drafts: openai / gpt-5 · polished by openai / gpt-5"
+  }
+ ]
+}

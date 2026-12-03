@@ -1,0 +1,11 @@
+{
+  "model": "BAAI/bge-base-en-v1.5",
+  "query_instruction": "Represent this sentence for searching relevant passages: ",
+  "dimension": 768,
+  "chunks": 845,
+  "qa_chunks": 803,
+  "section_chunks": 42,
+  "chunk_words": 250,
+  "overlap_sentences": 1,
+  "built": "2026-12-03T00:15:45"
+}
