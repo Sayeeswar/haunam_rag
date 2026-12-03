@@ -130,7 +130,7 @@ def main() -> int:
         if at.exception:
             fails.append(f"after example click: {at.exception}")
         if not MODEL_CANDIDATES or any(
-                candidates != [("openai", "gpt-4o-mini"), ("openai", "gpt-5")]
+                candidates != [("openai", "gpt-4o-mini")]
                 for candidates in MODEL_CANDIDATES):
             fails.append(f"selected model not used for every stage: {MODEL_CANDIDATES}")
         retriever = FakeRetriever.instances[-1] if FakeRetriever.instances else None

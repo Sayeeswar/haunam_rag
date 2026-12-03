@@ -28,6 +28,7 @@ import os
 import sys
 import time
 from concurrent.futures import ProcessPoolExecutor
+from pathlib import Path
 
 log = logging.getLogger("workers")
 
@@ -42,7 +43,7 @@ _RETRIEVER = None            # the worker's own Retriever (set by _init_worker)
 
 
 def total_memory_gb() -> float | None:
-    """The machine's physical RAM in GB (None if it can't be read)."""
+    """Available memory limit in GB (None if it can't be read)."""
     try:
         if sys.platform == "win32":
             class MemoryStatus(ctypes.Structure):
@@ -58,9 +59,31 @@ def total_memory_gb() -> float | None:
             if ctypes.windll.kernel32.GlobalMemoryStatusEx(ctypes.byref(status)):
                 return status.ullTotalPhys / 1024 ** 3
             return None
-        return os.sysconf("SC_PAGE_SIZE") * os.sysconf("SC_PHYS_PAGES") / 1024 ** 3
+        physical = os.sysconf("SC_PAGE_SIZE") * os.sysconf("SC_PHYS_PAGES") / 1024 ** 3
+        limit = _cgroup_memory_gb()
+        return min(physical, limit) if limit is not None else physical
     except (AttributeError, ValueError, OSError):
         return None
+
+
+def _cgroup_memory_gb() -> float | None:
+    """Read Linux container memory limits when present (host RAM can be much larger)."""
+    paths = (Path("/sys/fs/cgroup/memory.max"),
+             Path("/sys/fs/cgroup/memory/memory.limit_in_bytes"))
+    for path in paths:
+        try:
+            raw = path.read_text(encoding="ascii").strip()
+        except OSError:
+            continue
+        if raw == "max":
+            continue
+        try:
+            limit = int(raw)
+        except ValueError:
+            continue
+        if 0 < limit < 1 << 60:
+            return limit / 1024 ** 3
+    return None
 
 
 def plan_workers(cores: int | None = None, memory_gb: float | None = None) -> tuple[int, int]:
@@ -72,7 +95,9 @@ def plan_workers(cores: int | None = None, memory_gb: float | None = None) -> tu
         by_memory = 2                                # unknown RAM: stay modest
     else:                                            # the app itself ~ one worker's worth
         by_memory = int((memory_gb * MEMORY_SHARE - WORKER_MEMORY_GB) // WORKER_MEMORY_GB)
-    workers = max(1, min(MAX_PROCESS_WORKERS, by_cpu, by_memory))
+    workers = max(0, min(MAX_PROCESS_WORKERS, by_cpu, by_memory))
+    if workers == 0:
+        return 0, max(1, cores - 1)
     threads = max(1, (cores - 1) // workers)
     return workers, threads
 

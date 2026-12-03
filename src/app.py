@@ -15,6 +15,7 @@ from __future__ import annotations
 
 import html
 import inspect
+import os
 import sys
 from pathlib import Path
 
@@ -95,6 +96,8 @@ def get_pool() -> dict:
     import workers
     try:
         n, threads = workers.plan_workers()
+        if n == 0:
+            return {"error": "Not enough container memory for separate worker processes"}
         pool = workers.make_pool(n, threads)
         workers.start(pool, n)
         return {"pool": pool, "workers": n, "threads": threads,
@@ -129,6 +132,15 @@ def retrieve_options(retriever) -> list[str]:
 def init_state() -> None:
     if "env_loaded" not in st.session_state:
         llm.load_env()
+        try:
+            secrets = st.secrets
+        except FileNotFoundError:
+            secrets = {}
+        for key in ("OPENAI_API_KEY", "OPENROUTER_API_KEY", "NVIDIA_API_KEY",
+                    "NVDIA_BUILD_API_KEY"):
+            value = secrets.get(key)
+            if value and not os.environ.get(key):
+                os.environ[key] = str(value)
         st.session_state.env_loaded = True
     st.session_state.setdefault("chat", chat_store.new_chat())
     st.session_state.setdefault("pending", None)

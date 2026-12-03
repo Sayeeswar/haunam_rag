@@ -34,7 +34,8 @@ def main() -> int:
     check(workers.plan_workers(cores=8, memory_gb=16) == (2, 3),
           "8 cores, 16 GB: memory allows 2 workers (16*0.6=9.6 GB, app 2.5, 2.5 each)")
     check(workers.plan_workers(cores=2, memory_gb=64) == (1, 1), "2 cores: 1 worker, 1 thread")
-    check(workers.plan_workers(cores=8, memory_gb=4) == (1, 7), "little RAM: still 1 worker")
+    check(workers.plan_workers(cores=8, memory_gb=4) == (0, 7),
+          "container with too little RAM: no extra worker processes")
     check(workers.plan_workers(cores=8, memory_gb=None)[0] == 2 or workers.total_memory_gb() is not None,
           "unknown RAM: 2 workers")
     mem = workers.total_memory_gb()
